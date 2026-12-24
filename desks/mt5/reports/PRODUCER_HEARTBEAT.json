@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T22:42:35+00:00",
+ "generated_utc": "2026-12-24T00:03:31+00:00",
  "organ": "libs/ops/producer_heartbeat.py",
  "host": "vmi3571445",
  "law": "Every producer -- hourly leg, contracted box task, intelligence seat -- carries exactly one NAMED status from a closed vocabulary, with the evidence that decided it. No proof is a status (DEAD / NO_CONTRACT), never UNMEASURED.",
@@ -16,26 +16,26 @@
  ],
  "window_h": 24.0,
  "dead_after_h": 72.0,
- "n_producers": 1234,
+ "n_producers": 1235,
  "counts": {
-  "OK": 650,
-  "STALE": 142,
-  "DEAD": 240,
+  "OK": 657,
+  "STALE": 136,
+  "DEAD": 238,
   "ERROR": 37,
-  "TIMEOUT": 52,
-  "SILENT": 17,
+  "TIMEOUT": 53,
+  "SILENT": 18,
   "NO_INPUT": 1,
   "RETIRED": 16,
   "NO_CONTRACT": 79
  },
  "by_kind": {
   "leg": {
-   "OK": 398,
-   "TIMEOUT": 52,
-   "SILENT": 17,
-   "STALE": 104,
+   "OK": 405,
+   "TIMEOUT": 53,
+   "SILENT": 18,
+   "STALE": 98,
    "ERROR": 37,
-   "DEAD": 179,
+   "DEAD": 177,
    "NO_INPUT": 1
   },
   "box_task": {
@@ -54,7 +54,6 @@
  "not_ok": [
   "Claude-Bridge-Watchdog",
   "MT5-AdoptRelease",
-  "MT5-AllocatorFast",
   "MT5-AllocatorPulse",
   "MT5-AllocatorWatch",
   "MT5-AsiaMarkets",
@@ -81,6 +80,7 @@
   "MT5-Dept-Japan",
   "MT5-Dept-Macro (world lab)",
   "MT5-Dept-Mathlab (expression factory)",
+  "MT5-Dept-Mathlab (physics lab)",
   "MT5-Dept-Meta",
   "MT5-Dept-Regions",
   "MT5-Dept-Rest",
@@ -110,6 +110,7 @@
   "MT5-HourlyCore (funnel)",
   "MT5-HourlyCore (judge calibration)",
   "MT5-HourlyCore (judge reach)",
+  "MT5-HourlyCore (pr blockers)",
   "MT5-HourlyCore (producer loop)",
   "MT5-IntelShip",
   "MT5-LawGate",
@@ -121,8 +122,8 @@
   "MT5-Moat-Resurrect",
   "MT5-MoatFence",
   "MT5-MoatMiner",
+  "MT5-MoatRecorder",
   "MT5-MoatRecorder-Watchdog",
-  "MT5-MoatSilver",
   "MT5-NewsCalendar",
   "MT5-NoLog",
   "MT5-OffsiteBackup",
@@ -131,6 +132,7 @@
   "MT5-PlumbingWatchdog",
   "MT5-PrivateNetAudit",
   "MT5-ProducerCensus",
+  "MT5-QQuantGatesCertify",
   "MT5-ReapGitWriters",
   "MT5-RebootDrill",
   "MT5-RegimeMonitor",
@@ -145,6 +147,7 @@
   "MT5-TapeRecord",
   "MT5-TickIntegrity",
   "MT5-TierS",
+  "MT5-UniversalGate",
   "MT5-VolArchive",
   "Quant-BootRecord",
   "Quant-BootSession",
@@ -155,9 +158,6 @@
   "Quant-ResearchFeeds",
   "Quant-SignTrain",
   "Quant-Tier1GapMap",
-  "Quant-TradeBrain",
-  "Quant-TradeBrain (loss ledger)",
-  "Quant-TradeBrain (trade-management shadow)",
   "Quant-VideoCells",
   "adversaries",
   "allocator_join",
@@ -169,6 +169,7 @@
   "alt_proxies",
   "analyst_pipeline",
   "anomalies",
+  "arch_health",
   "archive_tape",
   "arena",
   "artifact_chain",
@@ -336,6 +337,7 @@
   "auto_run_hunt23",
   "auto_run_macro_swing_sweep",
   "auto_seat_causal_lab",
+  "auto_seat_event_graph_lab",
   "auto_seat_expression_factory",
   "auto_seat_paradigm_router",
   "auto_study_promotion_selection_bias",
@@ -345,7 +347,6 @@
   "auto_tick_recording",
   "auto_triangle_leg_backfill",
   "auto_usdjpy_asia_breakout_study",
-  "axis_proposer",
   "axis_registry",
   "axis_registry",
   "backtest",
@@ -382,7 +383,6 @@
   "cross_asset_graph",
   "cross_asset_graph",
   "cross_sectional_breadth",
-  "cross_sectional_breadth",
   "curve_strategies",
   "data_discovery",
   "data_discovery",
@@ -402,7 +402,6 @@
   "equiti_copy",
   "event_graph",
   "event_graph_lab",
-  "evidence_chain",
   "evidence_router",
   "execution",
   "execution_resolver",
@@ -414,7 +413,6 @@
   "expression_factory",
   "expression_factory",
   "fast_admission",
-  "federation_ops",
   "fill_attribution",
   "firm_lanes",
   "firm_lanes",
@@ -427,7 +425,6 @@
   "free_stack_hunt",
   "free_stack_proposer",
   "frontier",
-  "frontier",
   "frontier_map",
   "frontier_unknowns",
   "fund_playbook",
@@ -435,7 +432,6 @@
   "futures_curves",
   "futures_lead_lag",
   "futures_state",
-  "gauntlet_backpressure",
   "ge_builder",
   "global_coverage_tensor",
   "global_hf_moment",
@@ -516,7 +512,6 @@
   "paradigm_router",
   "placement_interlock",
   "plumbing",
-  "plumbing_miner",
   "portfolio",
   "preregistration",
   "probation",
@@ -546,7 +541,6 @@
   "research_artifacts",
   "research_auction",
   "research_dashboard",
-  "research_departments",
   "research_diversity_archive",
   "research_evolution",
   "research_gap_map",
@@ -569,7 +563,6 @@
   "seasonality",
   "semantic_memory",
   "session_chart_expansion",
-  "set_aside_census",
   "shadow_institutional",
   "signal_combiner",
   "silent_organs",
@@ -580,6 +573,7 @@
   "spec_door",
   "spec_repair",
   "specialist_cell",
+  "spread_provenance",
   "stamp_freshness",
   "state_admission",
   "strategy_builder",
@@ -638,15 +632,15 @@
   {
    "producer": "account_cost_truth",
    "kind": "leg",
-   "runs_window": 42,
-   "ok_window": 42,
+   "runs_window": 40,
+   "ok_window": 40,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T22:40:51+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T22:40:51+00:00",
    "status": "OK",
-   "why": "42 ok run(s) of 42 in 24 h"
+   "why": "40 ok run(s) of 40 in 24 h"
   },
   {
    "producer": "acquire_datasets",
@@ -742,41 +736,41 @@
   {
    "producer": "allocator_liveness",
    "kind": "leg",
-   "runs_window": 314,
-   "ok_window": 314,
+   "runs_window": 293,
+   "ok_window": 293,
    "rows_out_window": null,
-   "artifacts_moved_window": 314,
-   "last_run_at": "2026-12-23T22:30:39+00:00",
+   "artifacts_moved_window": 293,
+   "last_run_at": "2026-12-23T23:50:03+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T22:30:39+00:00",
+   "last_ok_at": "2026-12-23T23:50:03+00:00",
    "status": "OK",
-   "why": "314 ok run(s) of 314 in 24 h"
+   "why": "293 ok run(s) of 293 in 24 h"
   },
   {
    "producer": "allocator_scorecard",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
-   "artifacts_moved_window": 10,
+   "artifacts_moved_window": 8,
    "last_run_at": "2026-12-23T19:57:49+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T19:57:49+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "allocator_trigger",
    "kind": "leg",
-   "runs_window": 314,
-   "ok_window": 314,
+   "runs_window": 296,
+   "ok_window": 296,
    "rows_out_window": null,
-   "artifacts_moved_window": 442,
-   "last_run_at": "2026-12-23T22:42:16+00:00",
+   "artifacts_moved_window": 432,
+   "last_run_at": "2026-12-24T00:03:16+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T22:42:16+00:00",
+   "last_ok_at": "2026-12-24T00:03:16+00:00",
    "status": "OK",
-   "why": "314 ok run(s) of 314 in 24 h"
+   "why": "296 ok run(s) of 296 in 24 h"
   },
   {
    "producer": "alpha_breadth",
@@ -950,15 +944,15 @@
   {
    "producer": "arch_health",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 2,
+   "runs_window": 6,
+   "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T11:17:10+00:00",
    "last_run_status": "error",
    "last_ok_at": "2026-12-22T23:26:21+00:00",
-   "status": "OK",
-   "why": "2 ok run(s) of 8 in 24 h"
+   "status": "ERROR",
+   "why": "no ok run in 24 h; {'error': 6}"
   },
   {
    "producer": "archaeology",
@@ -1041,15 +1035,15 @@
   {
    "producer": "asia_github",
    "kind": "leg",
-   "runs_window": 2,
-   "ok_window": 2,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 2,
-   "last_run_at": "2026-12-23T06:50:31+00:00",
+   "artifacts_moved_window": 6,
+   "last_run_at": "2026-12-23T23:40:06+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T06:50:31+00:00",
+   "last_ok_at": "2026-12-23T23:40:06+00:00",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "asia_parser",
@@ -1080,15 +1074,15 @@
   {
    "producer": "attestation_remint",
    "kind": "leg",
-   "runs_window": 2,
-   "ok_window": 2,
+   "runs_window": 1,
+   "ok_window": 1,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T00:03:34+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T00:03:34+00:00",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h"
+   "why": "1 ok run(s) of 1 in 24 h"
   },
   {
    "producer": "attribution_census",
@@ -3873,6 +3867,19 @@
    "why": "no ok run in 24 h; {'timeout': 2}"
   },
   {
+   "producer": "auto_seat_event_graph_lab",
+   "kind": "leg",
+   "runs_window": 2,
+   "ok_window": 0,
+   "rows_out_window": null,
+   "artifacts_moved_window": 0,
+   "last_run_at": "2026-12-23T22:44:54+00:00",
+   "last_run_status": "timeout",
+   "last_ok_at": null,
+   "status": "TIMEOUT",
+   "why": "no ok run in 24 h; {'timeout': 2}"
+  },
+  {
    "producer": "auto_seat_expression_factory",
    "kind": "leg",
    "runs_window": 2,
@@ -4070,15 +4077,15 @@
   {
    "producer": "axis_proposer",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-21T23:11:33+00:00",
+   "artifacts_moved_window": 2,
+   "last_run_at": "2026-12-23T22:44:13+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-21T23:11:33+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-21T23:11:33+00:00 is older than 24 h"
+   "last_ok_at": "2026-12-23T22:44:13+00:00",
+   "status": "OK",
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "axis_registry",
@@ -4096,15 +4103,15 @@
   {
    "producer": "backlog_consolidated",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T17:24:33+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T17:24:33+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "backtest",
@@ -4122,15 +4129,15 @@
   {
    "producer": "bar_clock_probe",
    "kind": "leg",
-   "runs_window": 6,
-   "ok_window": 6,
+   "runs_window": 4,
+   "ok_window": 4,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T16:21:18+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T16:21:18+00:00",
    "status": "OK",
-   "why": "6 ok run(s) of 6 in 24 h"
+   "why": "4 ok run(s) of 4 in 24 h"
   },
   {
    "producer": "bar_illiquidity",
@@ -4148,28 +4155,28 @@
   {
    "producer": "bar_spread_z",
    "kind": "leg",
-   "runs_window": 28,
-   "ok_window": 28,
+   "runs_window": 30,
+   "ok_window": 30,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T18:06:02+00:00",
+   "last_run_at": "2026-12-23T23:59:31+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T18:06:02+00:00",
+   "last_ok_at": "2026-12-23T23:59:31+00:00",
    "status": "OK",
-   "why": "28 ok run(s) of 28 in 24 h"
+   "why": "30 ok run(s) of 30 in 24 h"
   },
   {
    "producer": "bars_state",
    "kind": "leg",
-   "runs_window": 34,
-   "ok_window": 32,
+   "runs_window": 32,
+   "ok_window": 30,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:32:45+00:00",
+   "last_run_at": "2026-12-23T23:38:24+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:32:45+00:00",
+   "last_ok_at": "2026-12-23T23:38:24+00:00",
    "status": "OK",
-   "why": "32 ok run(s) of 34 in 24 h"
+   "why": "30 ok run(s) of 32 in 24 h"
   },
   {
    "producer": "blas_differential",
@@ -4226,15 +4233,15 @@
   {
    "producer": "box_state_freshness",
    "kind": "leg",
-   "runs_window": 38,
-   "ok_window": 30,
+   "runs_window": 34,
+   "ok_window": 26,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:53:51+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:53:51+00:00",
    "status": "OK",
-   "why": "30 ok run(s) of 38 in 24 h"
+   "why": "26 ok run(s) of 34 in 24 h"
   },
   {
    "producer": "brain_ab",
@@ -4317,15 +4324,15 @@
   {
    "producer": "build_allocator",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T02:54:44+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T02:54:44+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "build_failure_bank",
@@ -4395,15 +4402,15 @@
   {
    "producer": "capacity_watch",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T02:54:51+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T02:54:51+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "card_explosion",
@@ -4460,15 +4467,15 @@
   {
    "producer": "cell_conversion_audit",
    "kind": "leg",
-   "runs_window": 2,
+   "runs_window": 0,
    "ok_window": 0,
    "rows_out_window": null,
-   "artifacts_moved_window": 0,
+   "artifacts_moved_window": null,
    "last_run_at": "2026-12-22T23:04:43+00:00",
    "last_run_status": "error",
    "last_ok_at": "2026-12-22T18:54:39+00:00",
-   "status": "ERROR",
-   "why": "no ok run in 24 h; {'error': 2}"
+   "status": "STALE",
+   "why": "last run 2026-12-22T23:04:43+00:00 is older than 24 h"
   },
   {
    "producer": "cell_culture_index",
@@ -4512,20 +4519,20 @@
   {
    "producer": "cert_robustness",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 6,
+   "runs_window": 6,
+   "ok_window": 4,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:43:07+00:00",
    "last_run_status": "error",
    "last_ok_at": "2026-12-23T05:16:09+00:00",
    "status": "OK",
-   "why": "6 ok run(s) of 8 in 24 h"
+   "why": "4 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "certificate_clock_law",
    "kind": "leg",
-   "runs_window": 18,
+   "runs_window": 16,
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -4533,7 +4540,7 @@
    "last_run_status": "error",
    "last_ok_at": null,
    "status": "ERROR",
-   "why": "no ok run in 24 h; {'error': 16, 'timeout': 2}"
+   "why": "no ok run in 24 h; {'error': 14, 'timeout': 2}"
   },
   {
    "producer": "certificate_truth",
@@ -4551,41 +4558,41 @@
   {
    "producer": "clock_accrual",
    "kind": "leg",
-   "runs_window": 18,
-   "ok_window": 16,
+   "runs_window": 16,
+   "ok_window": 14,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T21:42:05+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:42:05+00:00",
    "status": "OK",
-   "why": "16 ok run(s) of 18 in 24 h"
+   "why": "14 ok run(s) of 16 in 24 h"
   },
   {
    "producer": "clock_ledger",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
-   "artifacts_moved_window": 10,
+   "artifacts_moved_window": 8,
    "last_run_at": "2026-12-23T20:12:27+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:12:27+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "clock_liveness",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 32,
+   "artifacts_moved_window": 24,
    "last_run_at": "2026-12-23T21:01:32+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:01:32+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "closed_loop",
@@ -4603,15 +4610,15 @@
   {
    "producer": "cluster_judge",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
-   "artifacts_moved_window": 10,
+   "artifacts_moved_window": 8,
    "last_run_at": "2026-12-23T20:06:31+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:06:31+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "coevolution",
@@ -4629,15 +4636,15 @@
   {
    "producer": "combined_prop_risk",
    "kind": "leg",
-   "runs_window": 42,
-   "ok_window": 42,
+   "runs_window": 40,
+   "ok_window": 40,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:52:22+00:00",
+   "last_run_at": "2026-12-23T23:53:52+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:52:22+00:00",
+   "last_ok_at": "2026-12-23T23:53:52+00:00",
    "status": "OK",
-   "why": "42 ok run(s) of 42 in 24 h"
+   "why": "40 ok run(s) of 40 in 24 h"
   },
   {
    "producer": "committee_ensembles",
@@ -4668,15 +4675,15 @@
   {
    "producer": "compile_candidates",
    "kind": "leg",
-   "runs_window": 60,
-   "ok_window": 60,
+   "runs_window": 62,
+   "ok_window": 62,
    "rows_out_window": null,
-   "artifacts_moved_window": 70,
-   "last_run_at": "2026-12-23T22:10:33+00:00",
+   "artifacts_moved_window": 72,
+   "last_run_at": "2026-12-23T23:49:19+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T22:10:33+00:00",
+   "last_ok_at": "2026-12-23T23:49:19+00:00",
    "status": "OK",
-   "why": "60 ok run(s) of 60 in 24 h"
+   "why": "62 ok run(s) of 62 in 24 h"
   },
   {
    "producer": "compute_economics",
@@ -4746,15 +4753,15 @@
   {
    "producer": "control_plane",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": 4,
+   "artifacts_moved_window": 2,
    "last_run_at": "2026-12-23T15:32:49+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T15:32:49+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "control_room",
@@ -4863,15 +4870,15 @@
   {
    "producer": "cost_surfaces",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T11:18:47+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T11:18:47+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "cost_to_edge",
@@ -4880,11 +4887,11 @@
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T22:27:50+00:00",
+   "last_run_at": "2026-12-23T22:47:31+00:00",
    "last_run_status": "error",
    "last_ok_at": null,
    "status": "ERROR",
-   "why": "no ok run in 24 h; {'silent_no_op': 28, 'error': 8}"
+   "why": "no ok run in 24 h; {'silent_no_op': 26, 'error': 10}"
   },
   {
    "producer": "cost_truth",
@@ -4954,15 +4961,15 @@
   {
    "producer": "counterparty_register",
    "kind": "leg",
-   "runs_window": 5,
-   "ok_window": 5,
+   "runs_window": 7,
+   "ok_window": 7,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T07:12:32+00:00",
+   "last_run_at": "2026-12-23T22:44:14+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T07:12:32+00:00",
+   "last_ok_at": "2026-12-23T22:44:14+00:00",
    "status": "OK",
-   "why": "5 ok run(s) of 5 in 24 h"
+   "why": "7 ok run(s) of 7 in 24 h"
   },
   {
    "producer": "coverage_drain",
@@ -4993,15 +5000,15 @@
   {
    "producer": "credential_coverage",
    "kind": "leg",
-   "runs_window": 14,
-   "ok_window": 14,
+   "runs_window": 16,
+   "ok_window": 16,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T18:00:16+00:00",
+   "last_run_at": "2026-12-23T23:54:28+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T18:00:16+00:00",
+   "last_ok_at": "2026-12-23T23:54:28+00:00",
    "status": "OK",
-   "why": "14 ok run(s) of 14 in 24 h"
+   "why": "16 ok run(s) of 16 in 24 h"
   },
   {
    "producer": "credit_assignment",
@@ -5058,15 +5065,15 @@
   {
    "producer": "cross_sectional_breadth",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-21T23:18:31+00:00",
+   "artifacts_moved_window": 0,
+   "last_run_at": "2026-12-23T22:46:29+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-21T23:18:31+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-21T23:18:31+00:00 is older than 24 h"
+   "last_ok_at": "2026-12-23T22:46:29+00:00",
+   "status": "OK",
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "culture_gap_cells",
@@ -5110,7 +5117,7 @@
   {
    "producer": "daily",
    "kind": "leg",
-   "runs_window": 82,
+   "runs_window": 80,
    "ok_window": 4,
    "rows_out_window": null,
    "artifacts_moved_window": 4,
@@ -5118,20 +5125,20 @@
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:03:14+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 82 in 24 h"
+   "why": "4 ok run(s) of 80 in 24 h"
   },
   {
    "producer": "dashboard_feed",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T11:24:34+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T11:24:34+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "data_acquisition_scientist",
@@ -5214,15 +5221,15 @@
   {
    "producer": "decay_monitor",
    "kind": "leg",
-   "runs_window": 12,
+   "runs_window": 14,
    "ok_window": 10,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T20:42:19+00:00",
-   "last_run_status": "ok",
+   "last_run_at": "2026-12-23T22:49:27+00:00",
+   "last_run_status": "timeout",
    "last_ok_at": "2026-12-23T20:42:19+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 12 in 24 h"
+   "why": "10 ok run(s) of 14 in 24 h"
   },
   {
    "producer": "decay_verdicts",
@@ -5305,15 +5312,15 @@
   {
    "producer": "desk_health",
    "kind": "leg",
-   "runs_window": 38,
-   "ok_window": 38,
+   "runs_window": 34,
+   "ok_window": 34,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:54:58+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:54:58+00:00",
    "status": "OK",
-   "why": "38 ok run(s) of 38 in 24 h"
+   "why": "34 ok run(s) of 34 in 24 h"
   },
   {
    "producer": "desk_self_heal",
@@ -5344,15 +5351,15 @@
   {
    "producer": "digital_twin",
    "kind": "leg",
-   "runs_window": 2,
+   "runs_window": 4,
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T07:36:11+00:00",
+   "last_run_at": "2026-12-23T22:47:07+00:00",
    "last_run_status": "timeout",
    "last_ok_at": null,
    "status": "TIMEOUT",
-   "why": "no ok run in 24 h; {'timeout': 2}"
+   "why": "no ok run in 24 h; {'timeout': 4}"
   },
   {
    "producer": "discovery_compiler",
@@ -5409,15 +5416,15 @@
   {
    "producer": "dsr_inputs",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:04:00+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:04:00+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "duty_cycle",
@@ -5435,15 +5442,15 @@
   {
    "producer": "e8_headroom",
    "kind": "leg",
-   "runs_window": 42,
-   "ok_window": 42,
+   "runs_window": 38,
+   "ok_window": 38,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T21:59:02+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:59:02+00:00",
    "status": "OK",
-   "why": "42 ok run(s) of 42 in 24 h"
+   "why": "38 ok run(s) of 38 in 24 h"
   },
   {
    "producer": "edge_confidence",
@@ -5526,15 +5533,15 @@
   {
    "producer": "enrol_clocks",
    "kind": "leg",
-   "runs_window": 14,
+   "runs_window": 12,
    "ok_window": 10,
    "rows_out_window": null,
-   "artifacts_moved_window": 14,
+   "artifacts_moved_window": 12,
    "last_run_at": "2026-12-23T17:48:40+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T17:48:40+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 14 in 24 h"
+   "why": "10 ok run(s) of 12 in 24 h"
   },
   {
    "producer": "ensemble_optimizer",
@@ -5617,15 +5624,15 @@
   {
    "producer": "event_sleeves",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 10,
-   "last_run_at": "2026-12-23T22:23:13+00:00",
+   "artifacts_moved_window": 14,
+   "last_run_at": "2026-12-23T23:47:11+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T22:23:13+00:00",
+   "last_ok_at": "2026-12-23T23:47:11+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "event_surprise",
@@ -5643,15 +5650,15 @@
   {
    "producer": "evidence_chain",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-22T18:12:30+00:00",
+   "artifacts_moved_window": 2,
+   "last_run_at": "2026-12-23T23:40:10+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-22T18:12:30+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-22T18:12:30+00:00 is older than 24 h"
+   "last_ok_at": "2026-12-23T23:40:10+00:00",
+   "status": "OK",
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "evidence_router",
@@ -5669,15 +5676,15 @@
   {
    "producer": "evidence_watchtower",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T14:58:51+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T14:58:51+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "evig_acquisition",
@@ -5699,9 +5706,9 @@
    "ok_window": 26,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T18:03:20+00:00",
+   "last_run_at": "2026-12-24T00:01:54+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T18:03:20+00:00",
+   "last_ok_at": "2026-12-24T00:01:54+00:00",
    "status": "OK",
    "why": "26 ok run(s) of 26 in 24 h"
   },
@@ -5721,20 +5728,20 @@
   {
    "producer": "execution_alpha",
    "kind": "leg",
-   "runs_window": 28,
-   "ok_window": 24,
+   "runs_window": 26,
+   "ok_window": 22,
    "rows_out_window": null,
-   "artifacts_moved_window": 26,
-   "last_run_at": "2026-12-23T17:48:15+00:00",
-   "last_run_status": "error",
-   "last_ok_at": "2026-12-23T16:03:16+00:00",
+   "artifacts_moved_window": 24,
+   "last_run_at": "2026-12-23T23:50:51+00:00",
+   "last_run_status": "ok",
+   "last_ok_at": "2026-12-23T23:50:51+00:00",
    "status": "OK",
-   "why": "24 ok run(s) of 28 in 24 h"
+   "why": "22 ok run(s) of 26 in 24 h"
   },
   {
    "producer": "execution_resolver",
    "kind": "leg",
-   "runs_window": 10,
+   "runs_window": 8,
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -5742,20 +5749,20 @@
    "last_run_status": "silent_no_op",
    "last_ok_at": null,
    "status": "SILENT",
-   "why": "no ok run in 24 h; {'silent_no_op': 10}"
+   "why": "no ok run in 24 h; {'silent_no_op': 8}"
   },
   {
    "producer": "execution_science",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T14:59:15+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T14:59:15+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "execution_twin",
@@ -5764,16 +5771,16 @@
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T22:34:27+00:00",
+   "last_run_at": "2026-12-23T23:53:35+00:00",
    "last_run_status": "skipped_no_input",
    "last_ok_at": "2026-12-16T00:10:36+00:00",
    "status": "NO_INPUT",
-   "why": "no ok run in 24 h; {'silent_no_op': 8, 'skipped_no_input': 26}"
+   "why": "no ok run in 24 h; {'silent_no_op': 6, 'skipped_no_input': 28}"
   },
   {
    "producer": "exit_accounts",
    "kind": "leg",
-   "runs_window": 24,
+   "runs_window": 22,
    "ok_window": 12,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -5781,20 +5788,20 @@
    "last_run_status": "timeout",
    "last_ok_at": "2026-12-23T15:30:14+00:00",
    "status": "OK",
-   "why": "12 ok run(s) of 24 in 24 h"
+   "why": "12 ok run(s) of 22 in 24 h"
   },
   {
    "producer": "exit_study",
    "kind": "leg",
-   "runs_window": 0,
+   "runs_window": 2,
    "ok_window": 0,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-22T20:28:37+00:00",
+   "artifacts_moved_window": 0,
+   "last_run_at": "2026-12-23T22:53:07+00:00",
    "last_run_status": "silent_no_op",
    "last_ok_at": "2026-12-07T06:58:46+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-22T20:28:37+00:00 is older than 24 h"
+   "status": "SILENT",
+   "why": "no ok run in 24 h; {'silent_no_op': 2}"
   },
   {
    "producer": "exogenous_search",
@@ -5825,15 +5832,15 @@
   {
    "producer": "exotic_state_features",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:37:45+00:00",
+   "last_run_at": "2026-12-23T22:46:08+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:37:45+00:00",
+   "last_ok_at": "2026-12-23T22:46:08+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "exotic_transplant",
@@ -5929,15 +5936,15 @@
   {
    "producer": "exposure_decomposition",
    "kind": "leg",
-   "runs_window": 2,
-   "ok_window": 2,
+   "runs_window": 4,
+   "ok_window": 4,
    "rows_out_window": null,
-   "artifacts_moved_window": 2,
-   "last_run_at": "2026-12-23T17:37:33+00:00",
+   "artifacts_moved_window": 4,
+   "last_run_at": "2026-12-23T23:39:45+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T17:37:33+00:00",
+   "last_ok_at": "2026-12-23T23:39:45+00:00",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h"
+   "why": "4 ok run(s) of 4 in 24 h"
   },
   {
    "producer": "expression_factory",
@@ -6059,15 +6066,15 @@
   {
    "producer": "federation_ops",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-22T19:10:19+00:00",
+   "artifacts_moved_window": 4,
+   "last_run_at": "2026-12-23T22:46:32+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-22T19:10:19+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-22T19:10:19+00:00 is older than 24 h"
+   "last_ok_at": "2026-12-23T22:46:32+00:00",
+   "status": "OK",
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "feed_clock_lab",
@@ -6076,29 +6083,29 @@
    "ok_window": 29,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T17:52:33+00:00",
+   "last_run_at": "2026-12-23T23:53:25+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T17:52:33+00:00",
+   "last_ok_at": "2026-12-23T23:53:25+00:00",
    "status": "OK",
    "why": "29 ok run(s) of 29 in 24 h"
   },
   {
    "producer": "fence_battery",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": 4,
+   "artifacts_moved_window": 2,
    "last_run_at": "2026-12-23T15:09:01+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T15:09:01+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "fill_attribution",
    "kind": "leg",
-   "runs_window": 8,
+   "runs_window": 6,
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -6106,7 +6113,7 @@
    "last_run_status": "error",
    "last_ok_at": null,
    "status": "ERROR",
-   "why": "no ok run in 24 h; {'error': 8}"
+   "why": "no ok run in 24 h; {'error': 6}"
   },
   {
    "producer": "fill_markout",
@@ -6124,15 +6131,15 @@
   {
    "producer": "fill_proven",
    "kind": "leg",
-   "runs_window": 38,
-   "ok_window": 32,
+   "runs_window": 34,
+   "ok_window": 28,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T22:17:54+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T22:17:54+00:00",
    "status": "OK",
-   "why": "32 ok run(s) of 38 in 24 h"
+   "why": "28 ok run(s) of 34 in 24 h"
   },
   {
    "producer": "fill_recorder",
@@ -6176,15 +6183,15 @@
   {
    "producer": "first_print_capture",
    "kind": "leg",
-   "runs_window": 52,
-   "ok_window": 50,
+   "runs_window": 54,
+   "ok_window": 52,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T19:53:08+00:00",
-   "last_run_status": "timeout",
-   "last_ok_at": "2026-12-23T18:01:19+00:00",
+   "last_run_at": "2026-12-23T23:40:06+00:00",
+   "last_run_status": "ok",
+   "last_ok_at": "2026-12-23T23:40:06+00:00",
    "status": "OK",
-   "why": "50 ok run(s) of 52 in 24 h"
+   "why": "52 ok run(s) of 54 in 24 h"
   },
   {
    "producer": "forced_flow_calendar",
@@ -6475,28 +6482,28 @@
   {
    "producer": "forward_calibration",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T17:21:34+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T17:21:34+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "forward_enrolment",
    "kind": "leg",
-   "runs_window": 18,
-   "ok_window": 18,
+   "runs_window": 16,
+   "ok_window": 16,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T21:43:13+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:43:13+00:00",
    "status": "OK",
-   "why": "18 ok run(s) of 18 in 24 h"
+   "why": "16 ok run(s) of 16 in 24 h"
   },
   {
    "producer": "forward_evidence_tracker",
@@ -6527,15 +6534,15 @@
   {
    "producer": "forward_reconcile",
    "kind": "leg",
-   "runs_window": 38,
-   "ok_window": 36,
+   "runs_window": 36,
+   "ok_window": 34,
    "rows_out_window": null,
-   "artifacts_moved_window": 36,
+   "artifacts_moved_window": 34,
    "last_run_at": "2026-12-23T22:23:13+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T22:23:13+00:00",
    "status": "OK",
-   "why": "36 ok run(s) of 38 in 24 h"
+   "why": "34 ok run(s) of 36 in 24 h"
   },
   {
    "producer": "forward_session_mix",
@@ -6605,15 +6612,15 @@
   {
    "producer": "frontier",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-22T21:18:34+00:00",
+   "artifacts_moved_window": 0,
+   "last_run_at": "2026-12-23T22:52:30+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-22T21:18:34+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-22T21:18:34+00:00 is older than 24 h"
+   "last_ok_at": "2026-12-23T22:52:30+00:00",
+   "status": "OK",
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "frontier_ceo",
@@ -6631,15 +6638,15 @@
   {
    "producer": "frontier_implementer",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T18:49:59+00:00",
+   "last_run_at": "2026-12-23T22:53:05+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T18:49:59+00:00",
+   "last_ok_at": "2026-12-23T22:53:05+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "frontier_map",
@@ -6722,15 +6729,15 @@
   {
    "producer": "fusion_cost",
    "kind": "leg",
-   "runs_window": 44,
-   "ok_window": 44,
+   "runs_window": 42,
+   "ok_window": 42,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T19:53:36+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T19:53:36+00:00",
    "status": "OK",
-   "why": "44 ok run(s) of 44 in 24 h"
+   "why": "42 ok run(s) of 42 in 24 h"
   },
   {
    "producer": "futures_curves",
@@ -6774,28 +6781,28 @@
   {
    "producer": "gauntlet_backpressure",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-18T18:16:00+00:00",
-   "last_run_status": "timeout",
-   "last_ok_at": "2026-12-16T09:17:49+00:00",
-   "status": "DEAD",
-   "why": "no run in 72 h (last 2026-12-18T18:16:00+00:00)"
+   "artifacts_moved_window": 2,
+   "last_run_at": "2026-12-23T23:49:15+00:00",
+   "last_run_status": "ok",
+   "last_ok_at": "2026-12-23T23:49:15+00:00",
+   "status": "OK",
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "gauntlet_guard",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T15:20:06+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T15:20:06+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "generator_coverage",
@@ -6969,7 +6976,7 @@
   {
    "producer": "heal_clocks",
    "kind": "leg",
-   "runs_window": 38,
+   "runs_window": 36,
    "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 4,
@@ -6977,33 +6984,33 @@
    "last_run_status": "error",
    "last_ok_at": "2026-12-23T09:15:45+00:00",
    "status": "OK",
-   "why": "2 ok run(s) of 38 in 24 h"
+   "why": "2 ok run(s) of 36 in 24 h"
   },
   {
    "producer": "health",
    "kind": "leg",
    "runs_window": 38,
-   "ok_window": 28,
+   "ok_window": 26,
    "rows_out_window": null,
    "artifacts_moved_window": 38,
-   "last_run_at": "2026-12-23T21:37:34+00:00",
+   "last_run_at": "2026-12-23T23:38:00+00:00",
    "last_run_status": "error",
    "last_ok_at": "2026-12-23T20:26:41+00:00",
    "status": "OK",
-   "why": "28 ok run(s) of 38 in 24 h"
+   "why": "26 ok run(s) of 38 in 24 h"
   },
   {
    "producer": "health_board",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:00:15+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:00:15+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "holiday_split",
@@ -7269,14 +7276,14 @@
    "producer": "judge_alive",
    "kind": "leg",
    "runs_window": 40,
-   "ok_window": 34,
+   "ok_window": 32,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:32:57+00:00",
-   "last_run_status": "ok",
+   "last_run_at": "2026-12-23T23:37:56+00:00",
+   "last_run_status": "error",
    "last_ok_at": "2026-12-23T21:32:57+00:00",
    "status": "OK",
-   "why": "34 ok run(s) of 40 in 24 h"
+   "why": "32 ok run(s) of 40 in 24 h"
   },
   {
    "producer": "judge_calibration",
@@ -7294,7 +7301,7 @@
   {
    "producer": "judge_coverage",
    "kind": "leg",
-   "runs_window": 84,
+   "runs_window": 82,
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -7302,12 +7309,12 @@
    "last_run_status": "error",
    "last_ok_at": null,
    "status": "ERROR",
-   "why": "no ok run in 24 h; {'error': 84}"
+   "why": "no ok run in 24 h; {'error': 82}"
   },
   {
    "producer": "judge_prescreen",
    "kind": "leg",
-   "runs_window": 10,
+   "runs_window": 8,
    "ok_window": 8,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -7315,33 +7322,33 @@
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:27:46+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "judge_reach",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T17:30:26+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T17:30:26+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "judge_share",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T11:21:17+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T11:21:17+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "judge_testability_repair",
@@ -7372,15 +7379,15 @@
   {
    "producer": "judging_throughput",
    "kind": "leg",
-   "runs_window": 38,
-   "ok_window": 36,
+   "runs_window": 36,
+   "ok_window": 34,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T22:24:04+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T22:24:04+00:00",
    "status": "OK",
-   "why": "36 ok run(s) of 38 in 24 h"
+   "why": "34 ok run(s) of 36 in 24 h"
   },
   {
    "producer": "kelly_survival",
@@ -7437,15 +7444,15 @@
   {
    "producer": "lake_promote",
    "kind": "leg",
-   "runs_window": 12,
-   "ok_window": 10,
+   "runs_window": 10,
+   "ok_window": 8,
    "rows_out_window": null,
-   "artifacts_moved_window": 10,
+   "artifacts_moved_window": 8,
    "last_run_at": "2026-12-23T21:29:32+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:29:32+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 12 in 24 h"
+   "why": "8 ok run(s) of 10 in 24 h"
   },
   {
    "producer": "layer_census",
@@ -7515,15 +7522,15 @@
   {
    "producer": "llm_budget_census",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 8,
+   "artifacts_moved_window": 6,
    "last_run_at": "2026-12-23T11:34:44+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T11:34:44+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "llm_provider_census",
@@ -7554,20 +7561,20 @@
   {
    "producer": "lockbox_recert",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T17:22:48+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T17:22:48+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "loop_liveness",
    "kind": "leg",
-   "runs_window": 6,
+   "runs_window": 4,
    "ok_window": 4,
    "rows_out_window": null,
    "artifacts_moved_window": 8,
@@ -7575,7 +7582,7 @@
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T14:56:55+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 6 in 24 h"
+   "why": "4 ok run(s) of 4 in 24 h"
   },
   {
    "producer": "loss_learner",
@@ -7619,15 +7626,15 @@
   {
    "producer": "m20_screen_bar",
    "kind": "leg",
-   "runs_window": 37,
-   "ok_window": 37,
+   "runs_window": 39,
+   "ok_window": 39,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:28:52+00:00",
+   "last_run_at": "2026-12-23T22:45:08+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:28:52+00:00",
+   "last_ok_at": "2026-12-23T22:45:08+00:00",
    "status": "OK",
-   "why": "37 ok run(s) of 37 in 24 h"
+   "why": "39 ok run(s) of 39 in 24 h"
   },
   {
    "producer": "macro_conditioned_sweep",
@@ -7697,15 +7704,15 @@
   {
    "producer": "mandate_coverage",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:18:28+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:18:28+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "market_constitution",
@@ -7749,7 +7756,7 @@
   {
    "producer": "markout",
    "kind": "leg",
-   "runs_window": 14,
+   "runs_window": 12,
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -7757,7 +7764,7 @@
    "last_run_status": "silent_no_op",
    "last_ok_at": null,
    "status": "SILENT",
-   "why": "no ok run in 24 h; {'silent_no_op': 14}"
+   "why": "no ok run in 24 h; {'silent_no_op': 12}"
   },
   {
    "producer": "mass_screen",
@@ -7905,15 +7912,15 @@
   {
    "producer": "missed_moves",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:38:38+00:00",
+   "last_run_at": "2026-12-23T22:45:32+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:38:38+00:00",
+   "last_ok_at": "2026-12-23T22:45:32+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "missed_trade_archaeologist",
@@ -7931,15 +7938,15 @@
   {
    "producer": "mission_control",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:03:47+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:03:47+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "ml_layer",
@@ -8074,15 +8081,15 @@
   {
    "producer": "mt5_deepen",
    "kind": "leg",
-   "runs_window": 38,
-   "ok_window": 38,
+   "runs_window": 42,
+   "ok_window": 42,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T19:23:26+00:00",
+   "last_run_at": "2026-12-23T23:55:33+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T19:23:26+00:00",
+   "last_ok_at": "2026-12-23T23:55:33+00:00",
    "status": "OK",
-   "why": "38 ok run(s) of 38 in 24 h"
+   "why": "42 ok run(s) of 42 in 24 h"
   },
   {
    "producer": "mutation_yield",
@@ -8117,9 +8124,9 @@
    "ok_window": 36,
    "rows_out_window": null,
    "artifacts_moved_window": 36,
-   "last_run_at": "2026-12-23T19:44:11+00:00",
+   "last_run_at": "2026-12-23T23:54:25+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T19:44:11+00:00",
+   "last_ok_at": "2026-12-23T23:54:25+00:00",
    "status": "OK",
    "why": "36 ok run(s) of 36 in 24 h"
   },
@@ -8191,15 +8198,15 @@
   {
    "producer": "opportunity_cost",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 8,
+   "artifacts_moved_window": 6,
    "last_run_at": "2026-12-23T11:16:45+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T11:16:45+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "opportunity_forecast",
@@ -8256,15 +8263,15 @@
   {
    "producer": "organ_census",
    "kind": "leg",
-   "runs_window": 6,
-   "ok_window": 2,
+   "runs_window": 8,
+   "ok_window": 4,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:30:27+00:00",
+   "last_run_at": "2026-12-23T22:44:58+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:30:27+00:00",
+   "last_ok_at": "2026-12-23T22:44:58+00:00",
    "status": "OK",
-   "why": "2 ok run(s) of 6 in 24 h"
+   "why": "4 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "orthogonality",
@@ -8373,15 +8380,15 @@
   {
    "producer": "placebo_audit",
    "kind": "leg",
-   "runs_window": 12,
-   "ok_window": 12,
+   "runs_window": 14,
+   "ok_window": 14,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T17:05:31+00:00",
+   "last_run_at": "2026-12-23T23:54:33+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T17:05:31+00:00",
+   "last_ok_at": "2026-12-23T23:54:33+00:00",
    "status": "OK",
-   "why": "12 ok run(s) of 12 in 24 h"
+   "why": "14 ok run(s) of 14 in 24 h"
   },
   {
    "producer": "placement_interlock",
@@ -8390,7 +8397,7 @@
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:32:12+00:00",
+   "last_run_at": "2026-12-23T22:55:03+00:00",
    "last_run_status": "error",
    "last_ok_at": null,
    "status": "ERROR",
@@ -8399,28 +8406,28 @@
   {
    "producer": "plumbing_miner",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
-   "rows_out_window": null,
+   "runs_window": 1,
+   "ok_window": 1,
+   "rows_out_window": 72,
    "artifacts_moved_window": null,
-   "last_run_at": "2026-12-22T21:14:11+00:00",
+   "last_run_at": "2026-12-23T22:53:15+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-22T21:14:11+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-22T21:14:11+00:00 is older than 24 h"
+   "last_ok_at": "2026-12-23T22:53:15+00:00",
+   "status": "OK",
+   "why": "1 ok run(s) of 1 in 24 h"
   },
   {
    "producer": "plumbing_watchdog",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
-   "artifacts_moved_window": 20,
+   "artifacts_moved_window": 16,
    "last_run_at": "2026-12-23T22:34:07+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T22:34:07+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "pnl_explain",
@@ -8490,15 +8497,15 @@
   {
    "producer": "pr_blockers",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:15:31+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:15:31+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "prediction_markets",
@@ -8607,41 +8614,41 @@
   {
    "producer": "promoter",
    "kind": "leg",
-   "runs_window": 44,
-   "ok_window": 14,
+   "runs_window": 42,
+   "ok_window": 12,
    "rows_out_window": null,
-   "artifacts_moved_window": 24,
-   "last_run_at": "2026-12-23T21:42:22+00:00",
-   "last_run_status": "ok",
+   "artifacts_moved_window": 22,
+   "last_run_at": "2026-12-23T23:53:54+00:00",
+   "last_run_status": "silent_no_op",
    "last_ok_at": "2026-12-23T21:42:22+00:00",
    "status": "OK",
-   "why": "14 ok run(s) of 44 in 24 h"
+   "why": "12 ok run(s) of 42 in 24 h"
   },
   {
    "producer": "prop_joint_breach",
    "kind": "leg",
-   "runs_window": 42,
-   "ok_window": 42,
+   "runs_window": 40,
+   "ok_window": 40,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:34:31+00:00",
+   "last_run_at": "2026-12-23T23:37:54+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:34:31+00:00",
+   "last_ok_at": "2026-12-23T23:37:54+00:00",
    "status": "OK",
-   "why": "42 ok run(s) of 42 in 24 h"
+   "why": "40 ok run(s) of 40 in 24 h"
   },
   {
    "producer": "prop_tail_stress",
    "kind": "leg",
-   "runs_window": 40,
-   "ok_window": 40,
+   "runs_window": 38,
+   "ok_window": 38,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T22:40:54+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T22:40:54+00:00",
    "status": "OK",
-   "why": "40 ok run(s) of 40 in 24 h"
+   "why": "38 ok run(s) of 38 in 24 h"
   },
   {
    "producer": "proposer_seat",
@@ -8688,9 +8695,9 @@
    "runs_window": 30,
    "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": 12,
-   "last_run_at": "2026-12-23T22:35:51+00:00",
-   "last_run_status": "silent_no_op",
+   "artifacts_moved_window": 10,
+   "last_run_at": "2026-12-23T23:54:55+00:00",
+   "last_run_status": "error",
    "last_ok_at": "2026-12-23T17:13:58+00:00",
    "status": "OK",
    "why": "2 ok run(s) of 30 in 24 h"
@@ -8724,41 +8731,41 @@
   {
    "producer": "qquant_shadow",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T02:51:02+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T02:51:02+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "quantbench",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 4,
-   "last_run_at": "2026-12-23T21:19:53+00:00",
+   "artifacts_moved_window": 6,
+   "last_run_at": "2026-12-23T22:45:24+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:19:53+00:00",
+   "last_ok_at": "2026-12-23T22:45:24+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "queue_census",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 24,
+   "artifacts_moved_window": 18,
    "last_run_at": "2026-12-23T20:18:28+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:18:28+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "queue_compact",
@@ -8815,15 +8822,15 @@
   {
    "producer": "rebalance_trigger",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:04:42+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:04:42+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "recertify_canon",
@@ -8867,28 +8874,28 @@
   {
    "producer": "record_tape",
    "kind": "leg",
-   "runs_window": 98,
-   "ok_window": 94,
+   "runs_window": 92,
+   "ok_window": 88,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T22:15:03+00:00",
-   "last_run_status": "ok",
+   "last_run_at": "2026-12-23T23:38:33+00:00",
+   "last_run_status": "error",
    "last_ok_at": "2026-12-23T22:15:03+00:00",
    "status": "OK",
-   "why": "94 ok run(s) of 98 in 24 h"
+   "why": "88 ok run(s) of 92 in 24 h"
   },
   {
    "producer": "recovery_drills",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:39:23+00:00",
+   "last_run_at": "2026-12-23T22:48:56+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:39:23+00:00",
+   "last_ok_at": "2026-12-23T22:48:56+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "refresh_bars",
@@ -8971,15 +8978,15 @@
   {
    "producer": "registry_cost_fill",
    "kind": "leg",
-   "runs_window": 31,
-   "ok_window": 29,
+   "runs_window": 29,
+   "ok_window": 27,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T21:42:03+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:42:03+00:00",
    "status": "OK",
-   "why": "29 ok run(s) of 31 in 24 h"
+   "why": "27 ok run(s) of 29 in 24 h"
   },
   {
    "producer": "registry_sync",
@@ -9010,20 +9017,20 @@
   {
    "producer": "release_authority",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
-   "artifacts_moved_window": 10,
+   "artifacts_moved_window": 8,
    "last_run_at": "2026-12-23T20:01:01+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T20:01:01+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "release_identity",
    "kind": "leg",
-   "runs_window": 8,
+   "runs_window": 6,
    "ok_window": 0,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
@@ -9031,20 +9038,20 @@
    "last_run_status": "silent_no_op",
    "last_ok_at": null,
    "status": "SILENT",
-   "why": "no ok run in 24 h; {'silent_no_op': 8}"
+   "why": "no ok run in 24 h; {'silent_no_op': 6}"
   },
   {
    "producer": "replication_civilization",
    "kind": "leg",
-   "runs_window": 104,
-   "ok_window": 104,
+   "runs_window": 108,
+   "ok_window": 108,
    "rows_out_window": null,
-   "artifacts_moved_window": 104,
-   "last_run_at": "2026-12-23T21:23:02+00:00",
+   "artifacts_moved_window": 108,
+   "last_run_at": "2026-12-23T23:53:38+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T21:23:02+00:00",
+   "last_ok_at": "2026-12-23T23:53:38+00:00",
    "status": "OK",
-   "why": "104 ok run(s) of 104 in 24 h"
+   "why": "108 ok run(s) of 108 in 24 h"
   },
   {
    "producer": "replication_spec_entries",
@@ -9088,15 +9095,15 @@
   {
    "producer": "requeue_unrunnable",
    "kind": "leg",
-   "runs_window": 2,
-   "ok_window": 2,
+   "runs_window": 4,
+   "ok_window": 4,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T09:51:51+00:00",
+   "last_run_at": "2026-12-23T22:53:53+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T09:51:51+00:00",
+   "last_ok_at": "2026-12-23T22:53:53+00:00",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h"
+   "why": "4 ok run(s) of 4 in 24 h"
   },
   {
    "producer": "research_api_status",
@@ -9179,15 +9186,15 @@
   {
    "producer": "research_departments",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 4,
+   "ok_window": 4,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-22T16:47:25+00:00",
+   "artifacts_moved_window": 4,
+   "last_run_at": "2026-12-23T23:40:06+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-22T16:47:25+00:00",
-   "status": "STALE",
-   "why": "last run 2026-12-22T16:47:25+00:00 is older than 24 h"
+   "last_ok_at": "2026-12-23T23:40:06+00:00",
+   "status": "OK",
+   "why": "4 ok run(s) of 4 in 24 h"
   },
   {
    "producer": "research_diversity_archive",
@@ -9504,15 +9511,15 @@
   {
    "producer": "scalp_gauntlet",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T02:17:15+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T02:17:15+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "science_controller",
@@ -9647,15 +9654,15 @@
   {
    "producer": "session_capital",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
-   "artifacts_moved_window": 8,
+   "artifacts_moved_window": 6,
    "last_run_at": "2026-12-23T17:26:43+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T17:26:43+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "session_chart_expansion",
@@ -9712,15 +9719,15 @@
   {
    "producer": "set_aside_census",
    "kind": "leg",
-   "runs_window": 0,
-   "ok_window": 0,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
-   "artifacts_moved_window": null,
-   "last_run_at": "2026-12-10T05:58:18+00:00",
+   "artifacts_moved_window": 0,
+   "last_run_at": "2026-12-23T23:40:11+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-10T05:58:18+00:00",
-   "status": "DEAD",
-   "why": "no run in 72 h (last 2026-12-10T05:58:18+00:00)"
+   "last_ok_at": "2026-12-23T23:40:11+00:00",
+   "status": "OK",
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "sge_premium",
@@ -9738,15 +9745,15 @@
   {
    "producer": "shadow",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T02:49:28+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T02:49:28+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "shadow_discovery",
@@ -9842,15 +9849,15 @@
   {
    "producer": "smoke_release",
    "kind": "leg",
-   "runs_window": 40,
-   "ok_window": 18,
+   "runs_window": 38,
+   "ok_window": 16,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T22:04:46+00:00",
    "last_run_status": "error",
    "last_ok_at": "2026-12-23T20:52:02+00:00",
    "status": "OK",
-   "why": "18 ok run(s) of 40 in 24 h"
+   "why": "16 ok run(s) of 38 in 24 h"
   },
   {
    "producer": "source_civilizations",
@@ -10011,28 +10018,28 @@
   {
    "producer": "spread_provenance",
    "kind": "leg",
-   "runs_window": 2,
-   "ok_window": 2,
+   "runs_window": 0,
+   "ok_window": 0,
    "rows_out_window": null,
-   "artifacts_moved_window": 0,
+   "artifacts_moved_window": null,
    "last_run_at": "2026-12-22T23:47:11+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-22T23:47:11+00:00",
-   "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h"
+   "status": "STALE",
+   "why": "last run 2026-12-22T23:47:11+00:00 is older than 24 h"
   },
   {
    "producer": "srb_basket_judge",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T15:12:34+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T15:12:34+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "srb_uncorrelated_sweep",
@@ -10093,9 +10100,9 @@
    "ok_window": 34,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T22:34:37+00:00",
+   "last_run_at": "2026-12-23T23:53:53+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T22:34:37+00:00",
+   "last_ok_at": "2026-12-23T23:53:53+00:00",
    "status": "OK",
    "why": "34 ok run(s) of 34 in 24 h"
   },
@@ -10180,15 +10187,15 @@
   {
    "producer": "swap_rejudge",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 8,
+   "runs_window": 8,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T20:11:18+00:00",
    "last_run_status": "error",
    "last_ok_at": "2026-12-23T05:29:35+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 10 in 24 h"
+   "why": "6 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "swarm_producer",
@@ -10284,15 +10291,15 @@
   {
    "producer": "task_failure_digest",
    "kind": "leg",
-   "runs_window": 4,
-   "ok_window": 4,
+   "runs_window": 2,
+   "ok_window": 2,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T14:55:30+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T14:55:30+00:00",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h"
+   "why": "2 ok run(s) of 2 in 24 h"
   },
   {
    "producer": "telegram_exports",
@@ -10310,15 +10317,15 @@
   {
    "producer": "tick_features",
    "kind": "leg",
-   "runs_window": 44,
-   "ok_window": 44,
+   "runs_window": 42,
+   "ok_window": 42,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T21:23:31+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T21:23:31+00:00",
    "status": "OK",
-   "why": "44 ok run(s) of 44 in 24 h"
+   "why": "42 ok run(s) of 42 in 24 h"
   },
   {
    "producer": "tier1_gap",
@@ -10349,15 +10356,15 @@
   {
    "producer": "tier1_scorecard",
    "kind": "leg",
-   "runs_window": 2,
-   "ok_window": 2,
+   "runs_window": 4,
+   "ok_window": 4,
    "rows_out_window": null,
-   "artifacts_moved_window": 4,
-   "last_run_at": "2026-12-23T10:20:42+00:00",
+   "artifacts_moved_window": 6,
+   "last_run_at": "2026-12-23T22:48:26+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T10:20:42+00:00",
+   "last_ok_at": "2026-12-23T22:48:26+00:00",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h"
+   "why": "4 ok run(s) of 4 in 24 h"
   },
   {
    "producer": "tier5_acceptance",
@@ -10388,15 +10395,15 @@
   {
    "producer": "tier_s_door",
    "kind": "leg",
-   "runs_window": 27,
+   "runs_window": 29,
    "ok_window": 26,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T21:39:02+00:00",
-   "last_run_status": "ok",
+   "last_run_at": "2026-12-24T00:00:32+00:00",
+   "last_run_status": "timeout",
    "last_ok_at": "2026-12-23T21:39:02+00:00",
    "status": "OK",
-   "why": "26 ok run(s) of 27 in 24 h"
+   "why": "26 ok run(s) of 29 in 24 h"
   },
   {
    "producer": "time_joins",
@@ -10531,15 +10538,15 @@
   {
    "producer": "universe_classes",
    "kind": "leg",
-   "runs_window": 8,
-   "ok_window": 8,
+   "runs_window": 6,
+   "ok_window": 6,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
    "last_run_at": "2026-12-23T17:20:58+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T17:20:58+00:00",
    "status": "OK",
-   "why": "8 ok run(s) of 8 in 24 h"
+   "why": "6 ok run(s) of 6 in 24 h"
   },
   {
    "producer": "universe_integrity",
@@ -10717,9 +10724,9 @@
    "ok_window": 34,
    "rows_out_window": null,
    "artifacts_moved_window": 0,
-   "last_run_at": "2026-12-23T22:34:29+00:00",
+   "last_run_at": "2026-12-23T23:53:42+00:00",
    "last_run_status": "ok",
-   "last_ok_at": "2026-12-23T22:34:29+00:00",
+   "last_ok_at": "2026-12-23T23:53:42+00:00",
    "status": "OK",
    "why": "34 ok run(s) of 34 in 24 h"
   },
@@ -10856,43 +10863,43 @@
   {
    "producer": "zero_live_page",
    "kind": "leg",
-   "runs_window": 10,
-   "ok_window": 10,
+   "runs_window": 8,
+   "ok_window": 8,
    "rows_out_window": null,
-   "artifacts_moved_window": 10,
+   "artifacts_moved_window": 8,
    "last_run_at": "2026-12-23T19:59:24+00:00",
    "last_run_status": "ok",
    "last_ok_at": "2026-12-23T19:59:24+00:00",
    "status": "OK",
-   "why": "10 ok run(s) of 10 in 24 h"
+   "why": "8 ok run(s) of 8 in 24 h"
   },
   {
    "producer": "E8-Book",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/E8_BOOK.json",
    "max_age_min": 180,
-   "age_min": 27.0,
-   "mtime": "2026-12-23T22:15:35+00:00",
-   "content_ts": "2026-12-23T22:08:31+00:00",
+   "age_min": 1.5,
+   "mtime": "2026-12-24T00:01:59+00:00",
+   "content_ts": "2026-12-23T23:33:38+00:00",
    "content_key": "generated_utc",
-   "rows": 10718,
-   "bytes": 2358736,
-   "last_ok_at": "2026-12-23T22:08:31+00:00",
+   "rows": 10828,
+   "bytes": 2387850,
+   "last_ok_at": "2026-12-23T23:33:38+00:00",
    "status": "OK",
-   "why": "27 min old against a 180 min contract"
+   "why": "2 min old against a 180 min contract"
   },
   {
    "producer": "E8-Executor",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/E8_EXEC.json",
    "max_age_min": 15,
-   "age_min": 2.2,
-   "mtime": "2026-12-23T22:40:23+00:00",
-   "content_ts": "2026-12-23T22:40:05+00:00",
+   "age_min": 1.9,
+   "mtime": "2026-12-24T00:01:36+00:00",
+   "content_ts": "2026-12-24T00:00:06+00:00",
    "content_key": "at",
    "rows": 15,
-   "bytes": 6179,
-   "last_ok_at": "2026-12-23T22:40:05+00:00",
+   "bytes": 4702,
+   "last_ok_at": "2026-12-24T00:00:06+00:00",
    "status": "OK",
    "why": "2 min old against a 15 min contract"
   },
@@ -10901,66 +10908,66 @@
    "kind": "box_task",
    "artifact": "desks/mt5/reports/E8_GOLD.json",
    "max_age_min": 15,
-   "age_min": 1.1,
-   "mtime": "2026-12-23T22:41:29+00:00",
-   "content_ts": "2026-12-23T22:41:17+00:00",
+   "age_min": -0.0,
+   "mtime": "2026-12-24T00:03:31+00:00",
+   "content_ts": "2026-12-24T00:02:55+00:00",
    "content_key": "at",
    "rows": 16,
-   "bytes": 9613,
-   "last_ok_at": "2026-12-23T22:41:17+00:00",
+   "bytes": 8453,
+   "last_ok_at": "2026-12-24T00:02:55+00:00",
    "status": "OK",
-   "why": "1 min old against a 15 min contract"
+   "why": "-0 min old against a 15 min contract"
   },
   {
    "producer": "E8-Spreads",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/E8_SPREADS.json",
    "max_age_min": 120,
-   "age_min": -0.9,
-   "mtime": "2026-12-23T22:43:31+00:00",
-   "content_ts": "2026-12-23T22:43:31+00:00",
+   "age_min": 2.1,
+   "mtime": "2026-12-24T00:01:25+00:00",
+   "content_ts": "2026-12-24T00:01:25+00:00",
    "content_key": "generated_utc",
    "rows": 50,
-   "bytes": 3663093,
-   "last_ok_at": "2026-12-23T22:43:31+00:00",
+   "bytes": 3675034,
+   "last_ok_at": "2026-12-24T00:01:25+00:00",
    "status": "OK",
-   "why": "-1 min old against a 120 min contract"
+   "why": "2 min old against a 120 min contract"
   },
   {
    "producer": "MT5-AccountState",
    "kind": "box_task",
    "artifact": "desks/mt5/data/account_state.json",
    "max_age_min": 45,
-   "age_min": 12.4,
-   "mtime": "2026-12-23T22:30:10+00:00",
-   "content_ts": "2026-12-23T22:30:10+00:00",
+   "age_min": 1.8,
+   "mtime": "2026-12-24T00:01:45+00:00",
+   "content_ts": "2026-12-24T00:01:45+00:00",
    "content_key": "updated_at",
    "bytes": 501,
-   "last_ok_at": "2026-12-23T22:30:10+00:00",
+   "last_ok_at": "2026-12-24T00:01:45+00:00",
    "status": "OK",
-   "why": "12 min old against a 45 min contract"
+   "why": "2 min old against a 45 min contract"
   },
   {
    "producer": "MT5-AllocatorFast",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/pf_allocation.json",
    "max_age_min": 90,
-   "age_min": 98.2,
-   "mtime": "2026-12-23T21:04:24+00:00",
-   "content_ts": "2026-12-23T21:04:22+00:00",
+   "age_min": 11.8,
+   "mtime": "2026-12-23T23:51:44+00:00",
+   "content_ts": "2026-12-23T23:51:39+00:00",
    "content_key": "generated_utc",
-   "rows": 710,
-   "bytes": 7857169,
-   "last_ok_at": "2026-12-23T21:04:22+00:00",
-   "status": "STALE",
-   "why": "98 min old against a 90 min contract"
+   "rows": 1194,
+   "bytes": 7443011,
+   "last_ok_at": "2026-12-23T23:51:39+00:00",
+   "status": "OK",
+   "why": "12 min old against a 90 min contract"
   },
   {
    "producer": "MT5-AuditLane (research tree)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/RESEARCH_TREE.json",
    "max_age_min": 180,
-   "age_min": 20.2,
+   "age_min": 101.1,
    "mtime": "2026-12-23T22:22:22+00:00",
    "content_ts": "2026-12-23T22:20:01+00:00",
    "content_key": "at",
@@ -10968,14 +10975,14 @@
    "bytes": 49975,
    "last_ok_at": "2026-12-23T22:20:01+00:00",
    "status": "OK",
-   "why": "20 min old against a 180 min contract"
+   "why": "101 min old against a 180 min contract"
   },
   {
    "producer": "MT5-AxisIngest",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/AXIS_INGEST.json",
    "max_age_min": 1560,
-   "age_min": 148.0,
+   "age_min": 228.9,
    "mtime": "2026-12-23T20:14:37+00:00",
    "content_ts": "2026-12-23T19:51:03+00:00",
    "content_key": "at",
@@ -10983,14 +10990,14 @@
    "bytes": 4725,
    "last_ok_at": "2026-12-23T19:51:03+00:00",
    "status": "OK",
-   "why": "148 min old against a 1560 min contract"
+   "why": "229 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-CEODocket",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CEO_DOCKET.json",
    "max_age_min": 1560,
-   "age_min": 16.3,
+   "age_min": 97.2,
    "mtime": "2026-12-23T22:26:18+00:00",
    "content_ts": "2026-12-23T22:10:12+00:00",
    "content_key": "at",
@@ -10998,41 +11005,41 @@
    "bytes": 27037,
    "last_ok_at": "2026-12-23T22:10:12+00:00",
    "status": "OK",
-   "why": "16 min old against a 1560 min contract"
+   "why": "97 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-CacheWarm",
    "kind": "box_task",
    "artifact": "desks/mt5/logs/MT5-CacheWarm.log",
    "max_age_min": 180,
-   "age_min": -2.2,
-   "mtime": "2026-12-23T22:44:45+00:00",
-   "bytes": 11900296,
-   "last_ok_at": "2026-12-23T22:44:45+00:00",
+   "age_min": 18.6,
+   "mtime": "2026-12-23T23:44:57+00:00",
+   "bytes": 11907160,
+   "last_ok_at": "2026-12-23T23:44:57+00:00",
    "status": "OK",
-   "why": "-2 min old against a 180 min contract"
+   "why": "19 min old against a 180 min contract"
   },
   {
    "producer": "MT5-CertHygiene",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CERTIFICATE_HYGIENE.json",
    "max_age_min": 1560,
-   "age_min": 0.9,
-   "mtime": "2026-12-23T22:41:44+00:00",
-   "content_ts": "2026-12-23T22:36:23+00:00",
+   "age_min": 29.6,
+   "mtime": "2026-12-23T23:33:56+00:00",
+   "content_ts": "2026-12-23T23:29:30+00:00",
    "content_key": "at",
    "rows": 4,
    "bytes": 1138,
-   "last_ok_at": "2026-12-23T22:36:23+00:00",
+   "last_ok_at": "2026-12-23T23:29:30+00:00",
    "status": "OK",
-   "why": "1 min old against a 1560 min contract"
+   "why": "30 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-ConvertSwarm",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CONVERT_SWARM.json",
    "max_age_min": 360,
-   "age_min": 22.4,
+   "age_min": 103.3,
    "mtime": "2026-12-23T22:20:11+00:00",
    "content_ts": "2026-12-23T22:20:11+00:00",
    "content_key": "last_decided_utc",
@@ -11040,14 +11047,14 @@
    "bytes": 447,
    "last_ok_at": "2026-12-23T22:20:11+00:00",
    "status": "OK",
-   "why": "22 min old against a 360 min contract"
+   "why": "103 min old against a 360 min contract"
   },
   {
    "producer": "MT5-DataAxis",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/DATA_AXES.json",
    "max_age_min": 180,
-   "age_min": 211.9,
+   "age_min": 292.8,
    "mtime": "2026-12-23T19:10:44+00:00",
    "content_ts": "2026-12-23T18:18:50+00:00",
    "content_key": "at",
@@ -11055,42 +11062,42 @@
    "bytes": 33496,
    "last_ok_at": "2026-12-23T18:18:50+00:00",
    "status": "STALE",
-   "why": "212 min old against a 180 min contract"
+   "why": "293 min old against a 180 min contract"
   },
   {
    "producer": "MT5-DeepSeek",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/DEEPSEEK_RESEARCH.json",
    "max_age_min": 180,
-   "age_min": 20.8,
-   "mtime": "2026-12-23T22:21:48+00:00",
-   "rows": 6,
-   "bytes": 548,
-   "last_ok_at": "2026-12-23T22:21:48+00:00",
+   "age_min": 29.3,
+   "mtime": "2026-12-23T23:34:14+00:00",
+   "rows": 7,
+   "bytes": 2345,
+   "last_ok_at": "2026-12-23T23:34:14+00:00",
    "status": "OK",
-   "why": "21 min old against a 180 min contract"
+   "why": "29 min old against a 180 min contract"
   },
   {
    "producer": "MT5-Dept-Macro (signal combiner)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/SIGNAL_COMBINER.json",
    "max_age_min": 360,
-   "age_min": -2.2,
-   "mtime": "2026-12-23T22:44:46+00:00",
-   "content_ts": "2026-12-23T22:44:36+00:00",
+   "age_min": 70.5,
+   "mtime": "2026-12-23T22:53:01+00:00",
+   "content_ts": "2026-12-23T22:52:59+00:00",
    "content_key": "generated_at",
    "rows": 200,
-   "bytes": 564918,
-   "last_ok_at": "2026-12-23T22:44:36+00:00",
+   "bytes": 552337,
+   "last_ok_at": "2026-12-23T22:52:59+00:00",
    "status": "OK",
-   "why": "-2 min old against a 360 min contract"
+   "why": "70 min old against a 360 min contract"
   },
   {
    "producer": "MT5-Dept-Macro (world lab)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/WORLD_LAB.json",
    "max_age_min": 360,
-   "age_min": 748.1,
+   "age_min": 829.0,
    "mtime": "2026-12-23T10:14:29+00:00",
    "content_ts": "2026-12-23T10:14:07+00:00",
    "content_key": "at",
@@ -11098,14 +11105,14 @@
    "bytes": 5322,
    "last_ok_at": "2026-12-23T10:14:07+00:00",
    "status": "STALE",
-   "why": "748 min old against a 360 min contract"
+   "why": "829 min old against a 360 min contract"
   },
   {
    "producer": "MT5-Dept-Mathlab",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_mathlab.json",
    "max_age_min": 720,
-   "age_min": 21.2,
+   "age_min": 102.1,
    "mtime": "2026-12-23T22:21:24+00:00",
    "content_ts": "2026-12-23T22:21:24+00:00",
    "content_key": "at",
@@ -11113,14 +11120,14 @@
    "bytes": 478,
    "last_ok_at": "2026-12-23T22:21:24+00:00",
    "status": "OK",
-   "why": "21 min old against a 720 min contract"
+   "why": "102 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Dept-Mathlab (coevolution)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/COEVOLUTION.json",
    "max_age_min": 360,
-   "age_min": 22.7,
+   "age_min": 103.6,
    "mtime": "2026-12-23T22:19:52+00:00",
    "content_ts": "2026-12-23T22:19:51+00:00",
    "content_key": "generated_utc",
@@ -11128,14 +11135,14 @@
    "bytes": 108536,
    "last_ok_at": "2026-12-23T22:19:51+00:00",
    "status": "OK",
-   "why": "23 min old against a 360 min contract"
+   "why": "104 min old against a 360 min contract"
   },
   {
    "producer": "MT5-Dept-Mathlab (expression factory)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/EXPRESSION_FACTORY.json",
    "max_age_min": 180,
-   "age_min": 743.8,
+   "age_min": 824.8,
    "mtime": "2026-12-23T10:18:45+00:00",
    "content_ts": "2026-12-23T09:11:26+00:00",
    "content_key": "generated_at",
@@ -11143,14 +11150,14 @@
    "bytes": 125721,
    "last_ok_at": "2026-12-23T09:11:26+00:00",
    "status": "STALE",
-   "why": "744 min old against a 180 min contract"
+   "why": "825 min old against a 180 min contract"
   },
   {
    "producer": "MT5-Dept-Mathlab (math lab)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MATH_LAB.json",
    "max_age_min": 180,
-   "age_min": 77.5,
+   "age_min": 158.4,
    "mtime": "2026-12-23T21:25:07+00:00",
    "content_ts": "2026-12-23T21:25:06+00:00",
    "content_key": "at",
@@ -11158,29 +11165,29 @@
    "bytes": 1591820,
    "last_ok_at": "2026-12-23T21:25:06+00:00",
    "status": "OK",
-   "why": "77 min old against a 180 min contract"
+   "why": "158 min old against a 180 min contract"
   },
   {
    "producer": "MT5-Dept-Mathlab (physics lab)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/PHYSICS_LAB.json",
    "max_age_min": 180,
-   "age_min": 127.1,
+   "age_min": 208.0,
    "mtime": "2026-12-23T20:35:32+00:00",
    "content_ts": "2026-12-23T20:35:31+00:00",
    "content_key": "at",
    "rows": 147,
    "bytes": 973090,
    "last_ok_at": "2026-12-23T20:35:31+00:00",
-   "status": "OK",
-   "why": "127 min old against a 180 min contract"
+   "status": "STALE",
+   "why": "208 min old against a 180 min contract"
   },
   {
    "producer": "MT5-DeskState",
    "kind": "box_task",
    "artifact": "web/desk_state.json",
    "max_age_min": 45,
-   "age_min": 144.3,
+   "age_min": 225.3,
    "mtime": "2026-12-23T20:18:14+00:00",
    "content_ts": "2026-12-23T20:13:48+00:00",
    "content_key": "generated_at",
@@ -11188,20 +11195,20 @@
    "bytes": 20869796,
    "last_ok_at": "2026-12-23T20:13:48+00:00",
    "status": "STALE",
-   "why": "144 min old against a 45 min contract"
+   "why": "225 min old against a 45 min contract"
   },
   {
    "producer": "MT5-FTMO-Executor",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FTMO_EXEC.json",
    "max_age_min": 15,
-   "age_min": 2.0,
-   "mtime": "2026-12-23T22:40:34+00:00",
-   "content_ts": "2026-12-23T22:40:32+00:00",
+   "age_min": 1.9,
+   "mtime": "2026-12-24T00:01:39+00:00",
+   "content_ts": "2026-12-24T00:00:05+00:00",
    "content_key": "at",
    "rows": 12,
-   "bytes": 4386,
-   "last_ok_at": "2026-12-23T22:40:32+00:00",
+   "bytes": 4045,
+   "last_ok_at": "2026-12-24T00:00:05+00:00",
    "status": "OK",
    "why": "2 min old against a 15 min contract"
   },
@@ -11210,42 +11217,42 @@
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FTMO_FOLLOWER.json",
    "max_age_min": 15,
-   "age_min": -2.1,
-   "mtime": "2026-12-23T22:44:42+00:00",
-   "content_ts": "2026-12-23T22:44:42+00:00",
+   "age_min": -0.0,
+   "mtime": "2026-12-24T00:03:32+00:00",
+   "content_ts": "2026-12-24T00:03:31+00:00",
    "content_key": "at",
    "rows": 11,
-   "bytes": 2699,
-   "last_ok_at": "2026-12-23T22:44:42+00:00",
+   "bytes": 2530,
+   "last_ok_at": "2026-12-24T00:03:31+00:00",
    "status": "OK",
-   "why": "-2 min old against a 15 min contract"
+   "why": "-0 min old against a 15 min contract"
   },
   {
    "producer": "MT5-FTMO-TerminalBoot",
    "kind": "box_task",
    "artifact": "desks/mt5/data/ftmo_terminal_boot_ok.json",
    "max_age_min": 60,
-   "age_min": -1.1,
-   "mtime": "2026-12-23T22:43:43+00:00",
-   "content_ts": "2026-12-23T22:43:43+00:00",
+   "age_min": -0.4,
+   "mtime": "2026-12-24T00:03:54+00:00",
+   "content_ts": "2026-12-24T00:03:54+00:00",
    "content_key": "at",
    "bytes": 156,
-   "last_ok_at": "2026-12-23T22:43:43+00:00",
+   "last_ok_at": "2026-12-24T00:03:54+00:00",
    "status": "OK",
-   "why": "-1 min old against a 60 min contract"
+   "why": "-0 min old against a 60 min contract"
   },
   {
    "producer": "MT5-FTMO-VenueReader",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FTMO_ACCOUNT_STATE.json",
    "max_age_min": 15,
-   "age_min": 2.0,
-   "mtime": "2026-12-23T22:40:35+00:00",
-   "content_ts": "2026-12-23T22:40:35+00:00",
+   "age_min": 1.7,
+   "mtime": "2026-12-24T00:01:50+00:00",
+   "content_ts": "2026-12-24T00:01:49+00:00",
    "content_key": "generated_at",
    "rows": 1,
-   "bytes": 511,
-   "last_ok_at": "2026-12-23T22:40:35+00:00",
+   "bytes": 513,
+   "last_ok_at": "2026-12-24T00:01:49+00:00",
    "status": "OK",
    "why": "2 min old against a 15 min contract"
   },
@@ -11254,7 +11261,7 @@
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_africa.json",
    "max_age_min": 720,
-   "age_min": 144.2,
+   "age_min": 225.2,
    "mtime": "2026-12-23T20:18:22+00:00",
    "content_ts": "2026-12-23T20:18:22+00:00",
    "content_key": "at",
@@ -11262,14 +11269,14 @@
    "bytes": 478,
    "last_ok_at": "2026-12-23T20:18:22+00:00",
    "status": "OK",
-   "why": "144 min old against a 720 min contract"
+   "why": "225 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-Asean",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_asean.json",
    "max_age_min": 720,
-   "age_min": 63.3,
+   "age_min": 144.2,
    "mtime": "2026-12-23T21:39:17+00:00",
    "content_ts": "2026-12-23T21:39:17+00:00",
    "content_key": "at",
@@ -11277,14 +11284,14 @@
    "bytes": 478,
    "last_ok_at": "2026-12-23T21:39:17+00:00",
    "status": "OK",
-   "why": "63 min old against a 720 min contract"
+   "why": "144 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-China",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_china.json",
    "max_age_min": 720,
-   "age_min": 62.1,
+   "age_min": 143.1,
    "mtime": "2026-12-23T21:40:28+00:00",
    "content_ts": "2026-12-23T21:40:28+00:00",
    "content_key": "at",
@@ -11292,14 +11299,14 @@
    "bytes": 478,
    "last_ok_at": "2026-12-23T21:40:28+00:00",
    "status": "OK",
-   "why": "62 min old against a 720 min contract"
+   "why": "143 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-Europe",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_europe.json",
    "max_age_min": 720,
-   "age_min": 724.2,
+   "age_min": 805.1,
    "mtime": "2026-12-23T10:38:25+00:00",
    "content_ts": "2026-12-23T10:38:25+00:00",
    "content_key": "at",
@@ -11307,14 +11314,14 @@
    "bytes": 479,
    "last_ok_at": "2026-12-23T10:38:25+00:00",
    "status": "STALE",
-   "why": "724 min old against a 720 min contract"
+   "why": "805 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-GlobalData",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_global_data.json",
    "max_age_min": 720,
-   "age_min": 738.6,
+   "age_min": 819.5,
    "mtime": "2026-12-23T10:24:01+00:00",
    "content_ts": "2026-12-23T10:24:01+00:00",
    "content_key": "at",
@@ -11322,14 +11329,14 @@
    "bytes": 389,
    "last_ok_at": "2026-12-23T10:24:01+00:00",
    "status": "STALE",
-   "why": "739 min old against a 720 min contract"
+   "why": "820 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-GlobalLayers",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_global_layers.json",
    "max_age_min": 720,
-   "age_min": 43.6,
+   "age_min": 124.5,
    "mtime": "2026-12-23T21:59:02+00:00",
    "content_ts": "2026-12-23T21:59:02+00:00",
    "content_key": "at",
@@ -11337,14 +11344,14 @@
    "bytes": 391,
    "last_ok_at": "2026-12-23T21:59:02+00:00",
    "status": "OK",
-   "why": "44 min old against a 720 min contract"
+   "why": "124 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-Korea",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_korea.json",
    "max_age_min": 720,
-   "age_min": 735.3,
+   "age_min": 816.3,
    "mtime": "2026-12-23T10:27:16+00:00",
    "content_ts": "2026-12-23T10:27:16+00:00",
    "content_key": "at",
@@ -11352,14 +11359,14 @@
    "bytes": 478,
    "last_ok_at": "2026-12-23T10:27:16+00:00",
    "status": "STALE",
-   "why": "735 min old against a 720 min contract"
+   "why": "816 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-Latam",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_latam.json",
    "max_age_min": 720,
-   "age_min": 738.6,
+   "age_min": 819.5,
    "mtime": "2026-12-23T10:23:59+00:00",
    "content_ts": "2026-12-23T10:23:59+00:00",
    "content_key": "at",
@@ -11367,14 +11374,14 @@
    "bytes": 478,
    "last_ok_at": "2026-12-23T10:23:59+00:00",
    "status": "STALE",
-   "why": "739 min old against a 720 min contract"
+   "why": "820 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-Mena",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_mena.json",
    "max_age_min": 720,
-   "age_min": 86.2,
+   "age_min": 167.1,
    "mtime": "2026-12-23T21:16:25+00:00",
    "content_ts": "2026-12-23T21:16:25+00:00",
    "content_key": "at",
@@ -11382,14 +11389,14 @@
    "bytes": 475,
    "last_ok_at": "2026-12-23T21:16:25+00:00",
    "status": "OK",
-   "why": "86 min old against a 720 min contract"
+   "why": "167 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-NorthAmerica",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_north_america.json",
    "max_age_min": 720,
-   "age_min": 30.4,
+   "age_min": 111.4,
    "mtime": "2026-12-23T22:12:11+00:00",
    "content_ts": "2026-12-23T22:12:10+00:00",
    "content_key": "at",
@@ -11397,14 +11404,14 @@
    "bytes": 486,
    "last_ok_at": "2026-12-23T22:12:10+00:00",
    "status": "OK",
-   "why": "30 min old against a 720 min contract"
+   "why": "111 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-Oceania",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_oceania.json",
    "max_age_min": 720,
-   "age_min": 126.1,
+   "age_min": 207.0,
    "mtime": "2026-12-23T20:36:36+00:00",
    "content_ts": "2026-12-23T20:36:29+00:00",
    "content_key": "at",
@@ -11412,14 +11419,14 @@
    "bytes": 480,
    "last_ok_at": "2026-12-23T20:36:29+00:00",
    "status": "OK",
-   "why": "126 min old against a 720 min contract"
+   "why": "207 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-RussiaCis",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_russia_cis.json",
    "max_age_min": 720,
-   "age_min": 74.2,
+   "age_min": 155.1,
    "mtime": "2026-12-23T21:28:23+00:00",
    "content_ts": "2026-12-23T21:28:23+00:00",
    "content_key": "at",
@@ -11427,14 +11434,14 @@
    "bytes": 483,
    "last_ok_at": "2026-12-23T21:28:23+00:00",
    "status": "OK",
-   "why": "74 min old against a 720 min contract"
+   "why": "155 min old against a 720 min contract"
   },
   {
    "producer": "MT5-Forest-SouthAsia",
    "kind": "box_task",
    "artifact": "desks/mt5/data/watermarks/resident__dept_south_asia.json",
    "max_age_min": 720,
-   "age_min": 191.8,
+   "age_min": 272.7,
    "mtime": "2026-12-23T19:30:50+00:00",
    "content_ts": "2026-12-23T19:30:50+00:00",
    "content_key": "at",
@@ -11442,14 +11449,14 @@
    "bytes": 483,
    "last_ok_at": "2026-12-23T19:30:50+00:00",
    "status": "OK",
-   "why": "192 min old against a 720 min contract"
+   "why": "273 min old against a 720 min contract"
   },
   {
    "producer": "MT5-ForwardReconcile",
    "kind": "box_task",
    "artifact": "desks/mt5/data/forward_reconcile.json",
    "max_age_min": 1560,
-   "age_min": 19.7,
+   "age_min": 100.6,
    "mtime": "2026-12-23T22:22:56+00:00",
    "content_ts": "2026-12-23T22:18:00+00:00",
    "content_key": "checked_at",
@@ -11457,44 +11464,44 @@
    "bytes": 9424991,
    "last_ok_at": "2026-12-23T22:18:00+00:00",
    "status": "OK",
-   "why": "20 min old against a 1560 min contract"
+   "why": "101 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-Frontier",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FRONTIER_INTELLIGENCE.json",
    "max_age_min": 180,
-   "age_min": 17.1,
-   "mtime": "2026-12-23T22:25:31+00:00",
-   "content_ts": "2026-12-23T22:08:18+00:00",
+   "age_min": 71.0,
+   "mtime": "2026-12-23T22:52:29+00:00",
+   "content_ts": "2026-12-23T22:46:35+00:00",
    "content_key": "generated_utc",
    "rows": 20,
    "bytes": 10866,
-   "last_ok_at": "2026-12-23T22:08:18+00:00",
+   "last_ok_at": "2026-12-23T22:46:35+00:00",
    "status": "OK",
-   "why": "17 min old against a 180 min contract"
+   "why": "71 min old against a 180 min contract"
   },
   {
    "producer": "MT5-FrontierAudit",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/PIT_AUDIT.json",
    "max_age_min": 1560,
-   "age_min": 357.9,
-   "mtime": "2026-12-23T16:44:38+00:00",
-   "content_ts": "2026-12-23T16:44:18+00:00",
+   "age_min": 23.0,
+   "mtime": "2026-12-23T23:40:30+00:00",
+   "content_ts": "2026-12-23T23:36:53+00:00",
    "content_key": "at",
    "rows": 10,
    "bytes": 6492,
-   "last_ok_at": "2026-12-23T16:44:18+00:00",
+   "last_ok_at": "2026-12-23T23:36:53+00:00",
    "status": "OK",
-   "why": "358 min old against a 1560 min contract"
+   "why": "23 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (adversary evolution)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/ADVERSARY_EVOLUTION.json",
    "max_age_min": 1560,
-   "age_min": 153.6,
+   "age_min": 234.5,
    "mtime": "2026-12-23T20:09:02+00:00",
    "content_ts": "2026-12-23T20:07:35+00:00",
    "content_key": "at",
@@ -11502,29 +11509,29 @@
    "bytes": 6352,
    "last_ok_at": "2026-12-23T20:07:35+00:00",
    "status": "OK",
-   "why": "154 min old against a 1560 min contract"
+   "why": "234 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (book forensics)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/BOOK_FORENSICS.json",
    "max_age_min": 1560,
-   "age_min": 358.3,
-   "mtime": "2026-12-23T16:44:17+00:00",
-   "content_ts": "2026-12-23T16:44:17+00:00",
+   "age_min": 27.2,
+   "mtime": "2026-12-23T23:36:21+00:00",
+   "content_ts": "2026-12-23T23:36:21+00:00",
    "content_key": "at",
    "rows": 9,
    "bytes": 1470,
-   "last_ok_at": "2026-12-23T16:44:17+00:00",
+   "last_ok_at": "2026-12-23T23:36:21+00:00",
    "status": "OK",
-   "why": "358 min old against a 1560 min contract"
+   "why": "27 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (budget market)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/BUDGET_MARKET.json",
    "max_age_min": 1560,
-   "age_min": 68.5,
+   "age_min": 149.4,
    "mtime": "2026-12-23T21:34:07+00:00",
    "content_ts": "2026-12-23T21:34:01+00:00",
    "content_key": "at",
@@ -11532,14 +11539,14 @@
    "bytes": 2392,
    "last_ok_at": "2026-12-23T21:34:01+00:00",
    "status": "OK",
-   "why": "68 min old against a 1560 min contract"
+   "why": "149 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (capacity floor)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CAPACITY.json",
    "max_age_min": 1560,
-   "age_min": 136.9,
+   "age_min": 217.9,
    "mtime": "2026-12-23T20:25:39+00:00",
    "content_ts": "2026-12-23T20:25:37+00:00",
    "content_key": "generated_utc",
@@ -11547,14 +11554,14 @@
    "bytes": 73528,
    "last_ok_at": "2026-12-23T20:25:37+00:00",
    "status": "OK",
-   "why": "137 min old against a 1560 min contract"
+   "why": "218 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (capacity frontier)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CAPACITY_FRONTIER.json",
    "max_age_min": 1560,
-   "age_min": 485.2,
+   "age_min": 566.1,
    "mtime": "2026-12-23T14:37:26+00:00",
    "content_ts": "2026-12-23T14:35:57+00:00",
    "content_key": "at",
@@ -11562,14 +11569,14 @@
    "bytes": 22810,
    "last_ok_at": "2026-12-23T14:35:57+00:00",
    "status": "OK",
-   "why": "485 min old against a 1560 min contract"
+   "why": "566 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (causal discovery)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CAUSAL_DISCOVERY.json",
    "max_age_min": 1560,
-   "age_min": 478.6,
+   "age_min": 559.5,
    "mtime": "2026-12-23T14:44:01+00:00",
    "content_ts": "2026-12-23T14:43:54+00:00",
    "content_key": "at",
@@ -11577,14 +11584,14 @@
    "bytes": 37219,
    "last_ok_at": "2026-12-23T14:43:54+00:00",
    "status": "OK",
-   "why": "479 min old against a 1560 min contract"
+   "why": "559 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (chart allocation)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CHART_ALLOCATION.json",
    "max_age_min": 1560,
-   "age_min": 296.5,
+   "age_min": 377.5,
    "mtime": "2026-12-23T17:46:03+00:00",
    "content_ts": "2026-12-23T17:46:03+00:00",
    "content_key": "at",
@@ -11592,14 +11599,14 @@
    "bytes": 977,
    "last_ok_at": "2026-12-23T17:46:03+00:00",
    "status": "OK",
-   "why": "297 min old against a 1560 min contract"
+   "why": "377 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (credit assignment)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/CREDIT_ASSIGNMENT.json",
    "max_age_min": 1560,
-   "age_min": 287.0,
+   "age_min": 367.9,
    "mtime": "2026-12-23T17:55:38+00:00",
    "content_ts": "2026-12-23T17:55:31+00:00",
    "content_key": "at",
@@ -11607,14 +11614,14 @@
    "bytes": 34245,
    "last_ok_at": "2026-12-23T17:55:31+00:00",
    "status": "OK",
-   "why": "287 min old against a 1560 min contract"
+   "why": "368 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (evidence vault)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/EVIDENCE_VAULT.json",
    "max_age_min": 1560,
-   "age_min": 478.7,
+   "age_min": 559.6,
    "mtime": "2026-12-23T14:43:53+00:00",
    "content_ts": "2026-12-23T14:43:48+00:00",
    "content_key": "at",
@@ -11622,14 +11629,14 @@
    "bytes": 6747,
    "last_ok_at": "2026-12-23T14:43:48+00:00",
    "status": "OK",
-   "why": "479 min old against a 1560 min contract"
+   "why": "560 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (execution science)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/EXECUTION_SCIENCE.json",
    "max_age_min": 1560,
-   "age_min": 2.7,
+   "age_min": 83.6,
    "mtime": "2026-12-23T22:39:53+00:00",
    "content_ts": "2026-12-23T22:39:31+00:00",
    "content_key": "at",
@@ -11637,14 +11644,14 @@
    "bytes": 54278,
    "last_ok_at": "2026-12-23T22:39:31+00:00",
    "status": "OK",
-   "why": "3 min old against a 1560 min contract"
+   "why": "84 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (formal invariants)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FORMAL_INVARIANTS.json",
    "max_age_min": 1560,
-   "age_min": 325.9,
+   "age_min": 406.8,
    "mtime": "2026-12-23T17:16:40+00:00",
    "content_ts": "2026-12-23T17:13:53+00:00",
    "content_key": "at",
@@ -11652,29 +11659,29 @@
    "bytes": 5486,
    "last_ok_at": "2026-12-23T17:13:53+00:00",
    "status": "OK",
-   "why": "326 min old against a 1560 min contract"
+   "why": "407 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (forward null)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FORWARD_CALIBRATION.json",
    "max_age_min": 1560,
-   "age_min": 321.1,
-   "mtime": "2026-12-23T17:21:30+00:00",
-   "content_ts": "2026-12-23T17:21:25+00:00",
+   "age_min": 21.1,
+   "mtime": "2026-12-23T23:42:25+00:00",
+   "content_ts": "2026-12-23T23:42:20+00:00",
    "content_key": "at",
-   "rows": 11,
-   "bytes": 925,
-   "last_ok_at": "2026-12-23T17:21:25+00:00",
+   "rows": 12,
+   "bytes": 2055,
+   "last_ok_at": "2026-12-23T23:42:20+00:00",
    "status": "OK",
-   "why": "321 min old against a 1560 min contract"
+   "why": "21 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (frontier map)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FRONTIER_MAP.json",
    "max_age_min": 1560,
-   "age_min": 16964.9,
+   "age_min": 17045.8,
    "mtime": "2026-12-12T03:57:42+00:00",
    "content_ts": "2026-12-12T03:45:49+00:00",
    "content_key": "at",
@@ -11682,14 +11689,14 @@
    "bytes": 80235,
    "last_ok_at": "2026-12-12T03:45:49+00:00",
    "status": "DEAD",
-   "why": "283 h old against a 1560 min contract"
+   "why": "284 h old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (independent verifier)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/INDEPENDENT_VERIFIER.json",
    "max_age_min": 1560,
-   "age_min": 441.1,
+   "age_min": 522.0,
    "mtime": "2026-12-23T15:21:28+00:00",
    "content_ts": "2026-12-23T15:21:20+00:00",
    "content_key": "measured_at",
@@ -11697,14 +11704,14 @@
    "bytes": 6053267,
    "last_ok_at": "2026-12-23T15:21:20+00:00",
    "status": "OK",
-   "why": "441 min old against a 1560 min contract"
+   "why": "522 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (information value)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/INFORMATION_VALUE.json",
    "max_age_min": 1560,
-   "age_min": 549.7,
+   "age_min": 630.6,
    "mtime": "2026-12-23T13:32:56+00:00",
    "content_ts": "2026-12-23T13:16:20+00:00",
    "content_key": "at",
@@ -11712,14 +11719,14 @@
    "bytes": 227825,
    "last_ok_at": "2026-12-23T13:16:20+00:00",
    "status": "OK",
-   "why": "550 min old against a 1560 min contract"
+   "why": "631 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (joint evolution)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/JOINT_EVOLUTION.json",
    "max_age_min": 1560,
-   "age_min": 11.3,
+   "age_min": 92.3,
    "mtime": "2026-12-23T22:31:15+00:00",
    "content_ts": "2026-12-23T22:31:15+00:00",
    "content_key": "at",
@@ -11727,14 +11734,14 @@
    "bytes": 4914,
    "last_ok_at": "2026-12-23T22:31:15+00:00",
    "status": "OK",
-   "why": "11 min old against a 1560 min contract"
+   "why": "92 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (market ecology)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MARKET_ECOLOGY.json",
    "max_age_min": 1560,
-   "age_min": 64.4,
+   "age_min": 145.3,
    "mtime": "2026-12-23T21:38:14+00:00",
    "content_ts": "2026-12-23T21:37:41+00:00",
    "content_key": "at",
@@ -11742,29 +11749,29 @@
    "bytes": 60175,
    "last_ok_at": "2026-12-23T21:37:41+00:00",
    "status": "OK",
-   "why": "64 min old against a 1560 min contract"
+   "why": "145 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (market posteriors)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MARKET_POSTERIORS.json",
    "max_age_min": 1560,
-   "age_min": 343.9,
-   "mtime": "2026-12-23T16:58:43+00:00",
-   "content_ts": "2026-12-23T16:58:23+00:00",
+   "age_min": -0.4,
+   "mtime": "2026-12-24T00:03:54+00:00",
+   "content_ts": "2026-12-24T00:03:27+00:00",
    "content_key": "at",
-   "rows": 17,
-   "bytes": 61727,
-   "last_ok_at": "2026-12-23T16:58:23+00:00",
+   "rows": 20,
+   "bytes": 65560,
+   "last_ok_at": "2026-12-24T00:03:27+00:00",
    "status": "OK",
-   "why": "344 min old against a 1560 min contract"
+   "why": "-0 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (meta R&D)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/META_RND.json",
    "max_age_min": 1560,
-   "age_min": 74.8,
+   "age_min": 155.7,
    "mtime": "2026-12-23T21:27:48+00:00",
    "content_ts": "2026-12-23T21:26:29+00:00",
    "content_key": "at",
@@ -11772,14 +11779,14 @@
    "bytes": 6124,
    "last_ok_at": "2026-12-23T21:26:29+00:00",
    "status": "OK",
-   "why": "75 min old against a 1560 min contract"
+   "why": "156 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (meta controller)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/META_CONTROLLER.json",
    "max_age_min": 1560,
-   "age_min": 481.8,
+   "age_min": 562.7,
    "mtime": "2026-12-23T14:40:48+00:00",
    "content_ts": "2026-12-23T14:37:42+00:00",
    "content_key": "at",
@@ -11787,14 +11794,14 @@
    "bytes": 61880,
    "last_ok_at": "2026-12-23T14:37:42+00:00",
    "status": "OK",
-   "why": "482 min old against a 1560 min contract"
+   "why": "563 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (missed growth)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MISSED_GROWTH.json",
    "max_age_min": 1560,
-   "age_min": 473.2,
+   "age_min": 554.1,
    "mtime": "2026-12-23T14:49:25+00:00",
    "content_ts": "2026-12-23T14:48:09+00:00",
    "content_key": "generated_utc",
@@ -11802,14 +11809,14 @@
    "bytes": 538202,
    "last_ok_at": "2026-12-23T14:48:09+00:00",
    "status": "OK",
-   "why": "473 min old against a 1560 min contract"
+   "why": "554 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (modifier counterfactuals)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MODIFIER_COUNTERFACTUALS.json",
    "max_age_min": 1560,
-   "age_min": 472.1,
+   "age_min": 553.0,
    "mtime": "2026-12-23T14:50:28+00:00",
    "content_ts": "2026-12-23T14:49:38+00:00",
    "content_key": "at",
@@ -11817,14 +11824,14 @@
    "bytes": 8792,
    "last_ok_at": "2026-12-23T14:49:38+00:00",
    "status": "OK",
-   "why": "472 min old against a 1560 min contract"
+   "why": "553 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (negative knowledge)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/NEGATIVE_KNOWLEDGE.json",
    "max_age_min": 1560,
-   "age_min": 22459.2,
+   "age_min": 22540.1,
    "mtime": "2026-12-08T08:23:23+00:00",
    "content_ts": "2026-12-08T07:44:26+00:00",
    "content_key": "at",
@@ -11832,29 +11839,29 @@
    "bytes": 23697,
    "last_ok_at": "2026-12-08T07:44:26+00:00",
    "status": "DEAD",
-   "why": "374 h old against a 1560 min contract"
+   "why": "376 h old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (orthogonality)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/ORTHOGONALITY.json",
    "max_age_min": 1560,
-   "age_min": 357.6,
-   "mtime": "2026-12-23T16:45:01+00:00",
-   "content_ts": "2026-12-23T16:44:57+00:00",
+   "age_min": 21.0,
+   "mtime": "2026-12-23T23:42:33+00:00",
+   "content_ts": "2026-12-23T23:42:28+00:00",
    "content_key": "at",
    "rows": 15,
    "bytes": 5284,
-   "last_ok_at": "2026-12-23T16:44:57+00:00",
+   "last_ok_at": "2026-12-23T23:42:28+00:00",
    "status": "OK",
-   "why": "358 min old against a 1560 min contract"
+   "why": "21 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (quantbench)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/QUANTBENCH.json",
    "max_age_min": 1560,
-   "age_min": -2.0,
+   "age_min": 78.9,
    "mtime": "2026-12-23T22:44:34+00:00",
    "content_ts": "2026-12-23T22:44:34+00:00",
    "content_key": "at",
@@ -11862,14 +11869,14 @@
    "bytes": 4621,
    "last_ok_at": "2026-12-23T22:44:34+00:00",
    "status": "OK",
-   "why": "-2 min old against a 1560 min contract"
+   "why": "79 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (representations)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/REPRESENTATION_DISCOVERY.json",
    "max_age_min": 1560,
-   "age_min": 258.1,
+   "age_min": 339.1,
    "mtime": "2026-12-23T18:24:27+00:00",
    "content_ts": "2026-12-23T17:46:09+00:00",
    "content_key": "at",
@@ -11877,64 +11884,64 @@
    "bytes": 147844,
    "last_ok_at": "2026-12-23T17:46:09+00:00",
    "status": "OK",
-   "why": "258 min old against a 1560 min contract"
+   "why": "339 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (sub-hour replay)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/SUBHOUR_COUNTERFACTUALS.json",
    "max_age_min": 1560,
-   "age_min": 1.6,
+   "age_min": 82.5,
    "mtime": "2026-12-23T22:40:59+00:00",
    "content_ts": "2026-12-23T22:40:37+00:00",
    "content_key": "at",
    "bytes": 199,
    "last_ok_at": "2026-12-23T22:40:37+00:00",
    "status": "OK",
-   "why": "2 min old against a 1560 min contract"
+   "why": "83 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (unknown unknowns)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/UNKNOWN_UNKNOWNS.json",
    "max_age_min": 1560,
-   "age_min": 248.8,
-   "mtime": "2026-12-23T18:33:45+00:00",
-   "content_ts": "2026-12-23T18:31:39+00:00",
+   "age_min": 9.7,
+   "mtime": "2026-12-23T23:53:47+00:00",
+   "content_ts": "2026-12-23T23:42:37+00:00",
    "content_key": "at",
    "rows": 1715,
-   "bytes": 124461,
-   "last_ok_at": "2026-12-23T18:31:39+00:00",
+   "bytes": 124462,
+   "last_ok_at": "2026-12-23T23:42:37+00:00",
    "status": "OK",
-   "why": "249 min old against a 1560 min contract"
+   "why": "10 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FrontierAudit (world model)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/WORLD_MODEL.json",
    "max_age_min": 1560,
-   "age_min": 347.1,
-   "mtime": "2026-12-23T16:55:32+00:00",
-   "content_ts": "2026-12-23T16:54:36+00:00",
+   "age_min": 2.1,
+   "mtime": "2026-12-24T00:01:23+00:00",
+   "content_ts": "2026-12-24T00:01:14+00:00",
    "content_key": "at",
    "rows": 8,
-   "bytes": 6493,
-   "last_ok_at": "2026-12-23T16:54:36+00:00",
+   "bytes": 6468,
+   "last_ok_at": "2026-12-24T00:01:14+00:00",
    "status": "OK",
-   "why": "347 min old against a 1560 min contract"
+   "why": "2 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-FusionDeadman",
    "kind": "box_task",
    "artifact": "desks/mt5/data/fusion_deadman_state.json",
    "max_age_min": 90,
-   "age_min": 1.9,
-   "mtime": "2026-12-23T22:40:41+00:00",
-   "content_ts": "2026-12-23T22:40:41+00:00",
+   "age_min": 1.8,
+   "mtime": "2026-12-24T00:01:45+00:00",
+   "content_ts": "2026-12-24T00:01:45+00:00",
    "content_key": "checked_at",
    "rows": 10,
-   "bytes": 1619,
-   "last_ok_at": "2026-12-23T22:40:41+00:00",
+   "bytes": 1621,
+   "last_ok_at": "2026-12-24T00:01:45+00:00",
    "status": "OK",
    "why": "2 min old against a 90 min contract"
   },
@@ -11943,68 +11950,68 @@
    "kind": "box_task",
    "artifact": "desks/mt5/data/gateway_state.json",
    "max_age_min": 10,
-   "age_min": -2.5,
-   "mtime": "2026-12-23T22:45:08+00:00",
+   "age_min": -0.5,
+   "mtime": "2026-12-24T00:04:03+00:00",
    "rows": 183,
    "bytes": 19329,
-   "last_ok_at": "2026-12-23T22:45:08+00:00",
+   "last_ok_at": "2026-12-24T00:04:03+00:00",
    "status": "OK",
-   "why": "-3 min old against a 10 min contract"
+   "why": "-1 min old against a 10 min contract"
   },
   {
    "producer": "MT5-Gauntlet",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/UNIVERSAL_SURVIVORS.json",
    "max_age_min": 240,
-   "age_min": 45.3,
+   "age_min": 126.3,
    "mtime": "2026-12-23T21:57:15+00:00",
    "bytes": 154621350,
    "last_ok_at": "2026-12-23T21:57:15+00:00",
    "status": "OK",
-   "why": "45 min old against a 240 min contract"
+   "why": "126 min old against a 240 min contract"
   },
   {
    "producer": "MT5-Gauntlet (rotation)",
    "kind": "box_task",
    "artifact": "desks/mt5/data/hypotheses/gauntlet_build_cursor.json",
    "max_age_min": 240,
-   "age_min": 49.1,
+   "age_min": 130.0,
    "mtime": "2026-12-23T21:53:30+00:00",
    "bytes": 10447,
    "last_ok_at": "2026-12-23T21:53:30+00:00",
    "status": "OK",
-   "why": "49 min old against a 240 min contract"
+   "why": "130 min old against a 240 min contract"
   },
   {
    "producer": "MT5-Healers",
    "kind": "box_task",
    "artifact": "desks/mt5/logs/MT5-Healers.log",
    "max_age_min": 180,
-   "age_min": 5.1,
-   "mtime": "2026-12-23T22:37:32+00:00",
-   "bytes": 186044014,
-   "last_ok_at": "2026-12-23T22:37:32+00:00",
+   "age_min": 10.2,
+   "mtime": "2026-12-23T23:53:18+00:00",
+   "bytes": 186046179,
+   "last_ok_at": "2026-12-23T23:53:18+00:00",
    "status": "OK",
-   "why": "5 min old against a 180 min contract"
+   "why": "10 min old against a 180 min contract"
   },
   {
    "producer": "MT5-Hourly",
    "kind": "box_task",
    "artifact": "desks/mt5/data/events.jsonl",
    "max_age_min": 180,
-   "age_min": -2.5,
-   "mtime": "2026-12-23T22:45:08+00:00",
-   "bytes": 145481013,
-   "last_ok_at": "2026-12-23T22:45:08+00:00",
+   "age_min": 0.6,
+   "mtime": "2026-12-24T00:02:52+00:00",
+   "bytes": 145510062,
+   "last_ok_at": "2026-12-24T00:02:52+00:00",
    "status": "OK",
-   "why": "-3 min old against a 180 min contract"
+   "why": "1 min old against a 180 min contract"
   },
   {
    "producer": "MT5-Hourly (asia bracket refill)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/ASIA_BRACKET_REFILL.json",
    "max_age_min": 1500,
-   "age_min": 2535.5,
+   "age_min": 2616.4,
    "mtime": "2026-12-22T04:27:06+00:00",
    "content_ts": "2026-12-22T04:27:06+00:00",
    "content_key": "measured_at",
@@ -12012,14 +12019,14 @@
    "bytes": 691,
    "last_ok_at": "2026-12-22T04:27:06+00:00",
    "status": "STALE",
-   "why": "2535 min old against a 1500 min contract"
+   "why": "2616 min old against a 1500 min contract"
   },
   {
    "producer": "MT5-Hourly (entry timing probe)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/ENTRY_TIMING_PROBE.json",
    "max_age_min": 1500,
-   "age_min": 2535.8,
+   "age_min": 2616.7,
    "mtime": "2026-12-22T04:26:50+00:00",
    "content_ts": "2026-12-22T04:26:50+00:00",
    "content_key": "measured_at",
@@ -12027,14 +12034,14 @@
    "bytes": 667,
    "last_ok_at": "2026-12-22T04:26:50+00:00",
    "status": "STALE",
-   "why": "2536 min old against a 1500 min contract"
+   "why": "2617 min old against a 1500 min contract"
   },
   {
    "producer": "MT5-Hourly (exotic state features)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/EXOTIC_STATE_FEATURES.json",
    "max_age_min": 1440,
-   "age_min": -2.3,
+   "age_min": 78.6,
    "mtime": "2026-12-23T22:44:53+00:00",
    "content_ts": "2026-12-23T22:44:48+00:00",
    "content_key": "at",
@@ -12042,14 +12049,14 @@
    "bytes": 3478,
    "last_ok_at": "2026-12-23T22:44:48+00:00",
    "status": "OK",
-   "why": "-2 min old against a 1440 min contract"
+   "why": "79 min old against a 1440 min contract"
   },
   {
    "producer": "MT5-Hourly (source breadth floor)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/SOURCE_BREADTH_FLOOR.json",
    "max_age_min": 360,
-   "age_min": 4025.4,
+   "age_min": 4106.3,
    "mtime": "2026-12-21T03:37:10+00:00",
    "content_ts": "2026-12-21T03:36:55+00:00",
    "content_key": "at",
@@ -12057,14 +12064,14 @@
    "bytes": 830,
    "last_ok_at": "2026-12-21T03:36:55+00:00",
    "status": "STALE",
-   "why": "4025 min old against a 360 min contract"
+   "why": "4106 min old against a 360 min contract"
   },
   {
    "producer": "MT5-Hourly (swarm producer)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/SWARM_PRODUCER.json",
    "max_age_min": 360,
-   "age_min": 815.4,
+   "age_min": 896.3,
    "mtime": "2026-12-23T09:07:12+00:00",
    "content_ts": "2026-12-23T09:02:58+00:00",
    "content_key": "at",
@@ -12072,59 +12079,59 @@
    "bytes": 67759,
    "last_ok_at": "2026-12-23T09:02:58+00:00",
    "status": "STALE",
-   "why": "815 min old against a 360 min contract"
+   "why": "896 min old against a 360 min contract"
   },
   {
    "producer": "MT5-Hourly (tick features)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/TICK_FEATURES.json",
    "max_age_min": 360,
-   "age_min": 30.0,
-   "mtime": "2026-12-23T22:12:35+00:00",
-   "content_ts": "2026-12-23T21:03:00+00:00",
+   "age_min": 0.0,
+   "mtime": "2026-12-24T00:03:29+00:00",
+   "content_ts": "2026-12-23T23:59:07+00:00",
    "content_key": "generated_at",
    "rows": 289,
-   "bytes": 1111334,
-   "last_ok_at": "2026-12-23T21:03:00+00:00",
+   "bytes": 1116203,
+   "last_ok_at": "2026-12-23T23:59:07+00:00",
    "status": "OK",
-   "why": "30 min old against a 360 min contract"
+   "why": "0 min old against a 360 min contract"
   },
   {
    "producer": "MT5-HourlyCore (effective breadth)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/EFFECTIVE_BREADTH.json",
    "max_age_min": 180,
-   "age_min": 9.9,
-   "mtime": "2026-12-23T22:32:41+00:00",
-   "content_ts": "2026-12-23T22:32:40+00:00",
+   "age_min": 75.8,
+   "mtime": "2026-12-23T22:47:48+00:00",
+   "content_ts": "2026-12-23T22:47:41+00:00",
    "content_key": "generated_utc",
-   "rows": 12479,
-   "bytes": 2223278,
-   "last_ok_at": "2026-12-23T22:32:40+00:00",
+   "rows": 13068,
+   "bytes": 2337086,
+   "last_ok_at": "2026-12-23T22:47:41+00:00",
    "status": "OK",
-   "why": "10 min old against a 180 min contract"
+   "why": "76 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (exotic archive)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/EXOTIC_ARCHIVE.json",
    "max_age_min": 180,
-   "age_min": 19.1,
-   "mtime": "2026-12-23T22:23:31+00:00",
-   "content_ts": "2026-12-23T22:22:42+00:00",
+   "age_min": 68.7,
+   "mtime": "2026-12-23T22:54:50+00:00",
+   "content_ts": "2026-12-23T22:52:53+00:00",
    "content_key": "generated_at",
    "rows": 8,
    "bytes": 4176,
-   "last_ok_at": "2026-12-23T22:22:42+00:00",
+   "last_ok_at": "2026-12-23T22:52:53+00:00",
    "status": "OK",
-   "why": "19 min old against a 180 min contract"
+   "why": "69 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (forward session mix)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/shadow/FORWARD_SESSION_MIX.json",
    "max_age_min": 180,
-   "age_min": 1357.2,
+   "age_min": 1438.1,
    "mtime": "2026-12-23T00:05:23+00:00",
    "content_ts": "2026-12-23T00:05:22+00:00",
    "content_key": "generated_at",
@@ -12132,14 +12139,14 @@
    "bytes": 5516455,
    "last_ok_at": "2026-12-23T00:05:22+00:00",
    "status": "STALE",
-   "why": "1357 min old against a 180 min contract"
+   "why": "1438 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (free model routes)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FREE_MODEL_ROUTES.json",
    "max_age_min": 180,
-   "age_min": 8.2,
+   "age_min": 89.1,
    "mtime": "2026-12-23T22:34:25+00:00",
    "content_ts": "2026-12-23T22:33:08+00:00",
    "content_key": "generated_at",
@@ -12147,14 +12154,14 @@
    "bytes": 34166,
    "last_ok_at": "2026-12-23T22:33:08+00:00",
    "status": "OK",
-   "why": "8 min old against a 180 min contract"
+   "why": "89 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (funnel)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FUNNEL.json",
    "max_age_min": 180,
-   "age_min": 1339.8,
+   "age_min": 1420.8,
    "mtime": "2026-12-23T00:22:45+00:00",
    "content_ts": "2026-12-23T00:12:16+00:00",
    "content_key": "generated_utc",
@@ -12162,14 +12169,14 @@
    "bytes": 10817654,
    "last_ok_at": "2026-12-23T00:12:16+00:00",
    "status": "STALE",
-   "why": "1340 min old against a 180 min contract"
+   "why": "1421 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (judge calibration)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/JUDGE_CALIBRATION.json",
    "max_age_min": 180,
-   "age_min": 314.6,
+   "age_min": 395.5,
    "mtime": "2026-12-23T17:28:02+00:00",
    "content_ts": "2026-12-23T17:27:32+00:00",
    "content_key": "generated_at",
@@ -12177,14 +12184,14 @@
    "bytes": 71391,
    "last_ok_at": "2026-12-23T17:27:32+00:00",
    "status": "STALE",
-   "why": "315 min old against a 180 min contract"
+   "why": "395 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (judge reach)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/JUDGE_REACH.json",
    "max_age_min": 180,
-   "age_min": 312.6,
+   "age_min": 393.5,
    "mtime": "2026-12-23T17:30:01+00:00",
    "content_ts": "2026-12-23T17:25:42+00:00",
    "content_key": "generated_at",
@@ -12192,14 +12199,14 @@
    "bytes": 1568127,
    "last_ok_at": "2026-12-23T17:25:42+00:00",
    "status": "STALE",
-   "why": "313 min old against a 180 min contract"
+   "why": "393 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (missed moves)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MISSED_MOVES.json",
    "max_age_min": 180,
-   "age_min": -2.2,
+   "age_min": 78.7,
    "mtime": "2026-12-23T22:44:47+00:00",
    "content_ts": "2026-12-23T22:44:43+00:00",
    "content_key": "generated_at",
@@ -12207,14 +12214,14 @@
    "bytes": 156638,
    "last_ok_at": "2026-12-23T22:44:43+00:00",
    "status": "OK",
-   "why": "-2 min old against a 180 min contract"
+   "why": "79 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (non-exotic supply)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/NON_EXOTIC_SUPPLY.json",
    "max_age_min": 180,
-   "age_min": 19.9,
+   "age_min": 100.8,
    "mtime": "2026-12-23T22:22:44+00:00",
    "content_ts": "2026-12-23T22:22:35+00:00",
    "content_key": "generated_at",
@@ -12222,29 +12229,29 @@
    "bytes": 10960,
    "last_ok_at": "2026-12-23T22:22:35+00:00",
    "status": "OK",
-   "why": "20 min old against a 180 min contract"
+   "why": "101 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (pr blockers)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/PR_BLOCKERS.json",
    "max_age_min": 180,
-   "age_min": 147.8,
+   "age_min": 228.7,
    "mtime": "2026-12-23T20:14:48+00:00",
    "content_ts": "2026-12-23T20:14:00+00:00",
    "content_key": "at",
    "rows": 619,
    "bytes": 231346,
    "last_ok_at": "2026-12-23T20:14:00+00:00",
-   "status": "OK",
-   "why": "148 min old against a 180 min contract"
+   "status": "STALE",
+   "why": "229 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (producer loop)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/PRODUCER_LOOP.json",
    "max_age_min": 180,
-   "age_min": 1703.2,
+   "age_min": 1784.1,
    "mtime": "2026-12-22T18:19:22+00:00",
    "content_ts": "2026-12-22T18:18:34+00:00",
    "content_key": "generated_at",
@@ -12252,56 +12259,56 @@
    "bytes": 5122208,
    "last_ok_at": "2026-12-22T18:18:34+00:00",
    "status": "STALE",
-   "why": "1703 min old against a 180 min contract"
+   "why": "1784 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (registry cost fill)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/REGISTRY_COST_FILL.json",
    "max_age_min": 180,
-   "age_min": 61.9,
-   "mtime": "2026-12-23T21:40:40+00:00",
-   "content_ts": "2026-12-23T21:40:18+00:00",
+   "age_min": 9.8,
+   "mtime": "2026-12-23T23:53:41+00:00",
+   "content_ts": "2026-12-23T23:50:41+00:00",
    "content_key": "generated_at",
    "rows": 6,
    "bytes": 939,
-   "last_ok_at": "2026-12-23T21:40:18+00:00",
+   "last_ok_at": "2026-12-23T23:50:41+00:00",
    "status": "OK",
-   "why": "62 min old against a 180 min contract"
+   "why": "10 min old against a 180 min contract"
   },
   {
    "producer": "MT5-HourlyCore (replication)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/REPLICATION.json",
    "max_age_min": 180,
-   "age_min": 63.2,
-   "mtime": "2026-12-23T21:39:22+00:00",
-   "content_ts": "2026-12-23T21:39:17+00:00",
+   "age_min": -0.9,
+   "mtime": "2026-12-24T00:04:23+00:00",
+   "content_ts": "2026-12-24T00:04:23+00:00",
    "content_key": "at",
    "rows": 16,
-   "bytes": 38067,
-   "last_ok_at": "2026-12-23T21:39:17+00:00",
+   "bytes": 49366,
+   "last_ok_at": "2026-12-24T00:04:23+00:00",
    "status": "OK",
-   "why": "63 min old against a 180 min contract"
+   "why": "-1 min old against a 180 min contract"
   },
   {
    "producer": "MT5-IdentityHealer",
    "kind": "box_task",
    "artifact": "desks/mt5/logs/MT5-IdentityHealer.log",
    "max_age_min": 180,
-   "age_min": 8.6,
-   "mtime": "2026-12-23T22:34:00+00:00",
-   "bytes": 18342265,
-   "last_ok_at": "2026-12-23T22:34:00+00:00",
+   "age_min": 2.6,
+   "mtime": "2026-12-24T00:00:54+00:00",
+   "bytes": 18343042,
+   "last_ok_at": "2026-12-24T00:00:54+00:00",
    "status": "OK",
-   "why": "9 min old against a 180 min contract"
+   "why": "3 min old against a 180 min contract"
   },
   {
    "producer": "MT5-LocalConvert",
    "kind": "box_task",
    "artifact": "desks/mt5/data/hypotheses/local_candidates.json",
    "max_age_min": 180,
-   "age_min": 6403.2,
+   "age_min": 6484.1,
    "mtime": "2026-12-19T11:59:25+00:00",
    "content_ts": "2026-12-19T11:52:25+00:00",
    "content_key": "built_at",
@@ -12309,131 +12316,131 @@
    "bytes": 8770923,
    "last_ok_at": "2026-12-19T11:52:25+00:00",
    "status": "DEAD",
-   "why": "107 h old against a 180 min contract"
+   "why": "108 h old against a 180 min contract"
   },
   {
    "producer": "MT5-MoatCapture",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MOAT_CAPTURE.json",
    "max_age_min": 90,
-   "age_min": 12.2,
-   "mtime": "2026-12-23T22:30:26+00:00",
-   "content_ts": "2026-12-23T22:30:26+00:00",
+   "age_min": 1.9,
+   "mtime": "2026-12-24T00:01:38+00:00",
+   "content_ts": "2026-12-24T00:01:38+00:00",
    "content_key": "at",
-   "rows": 10,
-   "bytes": 343623,
-   "last_ok_at": "2026-12-23T22:30:26+00:00",
+   "rows": 3,
+   "bytes": 348844,
+   "last_ok_at": "2026-12-24T00:01:38+00:00",
    "status": "OK",
-   "why": "12 min old against a 90 min contract"
+   "why": "2 min old against a 90 min contract"
   },
   {
    "producer": "MT5-MoatMiner",
    "kind": "box_task",
    "artifact": "desks/mt5/data/moat_miner_state.json",
    "max_age_min": 180,
-   "age_min": 192.0,
+   "age_min": 273.0,
    "mtime": "2026-12-23T19:30:33+00:00",
    "bytes": 452,
    "last_ok_at": "2026-12-23T19:30:33+00:00",
    "status": "STALE",
-   "why": "192 min old against a 180 min contract"
+   "why": "273 min old against a 180 min contract"
   },
   {
    "producer": "MT5-MoatRecorder",
    "kind": "box_task",
    "artifact": "desks/mt5/data/moat_coverage.json",
    "max_age_min": 180,
-   "age_min": 145.1,
+   "age_min": 226.0,
    "mtime": "2026-12-23T20:17:32+00:00",
    "content_ts": "2026-12-23T20:13:48+00:00",
    "content_key": "built_at",
    "rows": 241,
    "bytes": 4398,
    "last_ok_at": "2026-12-23T20:13:48+00:00",
-   "status": "OK",
-   "why": "145 min old against a 180 min contract"
+   "status": "STALE",
+   "why": "226 min old against a 180 min contract"
   },
   {
    "producer": "MT5-MoatSilver",
    "kind": "box_task",
    "artifact": "desks/mt5/logs/MT5-MoatSilver.log",
    "max_age_min": 180,
-   "age_min": 257.6,
-   "mtime": "2026-12-23T18:25:02+00:00",
-   "bytes": 215771,
-   "last_ok_at": "2026-12-23T18:25:02+00:00",
-   "status": "STALE",
-   "why": "258 min old against a 180 min contract"
+   "age_min": 13.4,
+   "mtime": "2026-12-23T23:50:05+00:00",
+   "bytes": 216804,
+   "last_ok_at": "2026-12-23T23:50:05+00:00",
+   "status": "OK",
+   "why": "13 min old against a 180 min contract"
   },
   {
    "producer": "MT5-NeverStale",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/NEVER_STALE.json",
    "max_age_min": 60,
-   "age_min": 2.5,
-   "mtime": "2026-12-23T22:40:07+00:00",
-   "content_ts": "2026-12-23T22:40:07+00:00",
+   "age_min": 14.9,
+   "mtime": "2026-12-23T23:48:35+00:00",
+   "content_ts": "2026-12-23T23:48:35+00:00",
    "content_key": "at",
-   "rows": 132,
-   "bytes": 11832,
-   "last_ok_at": "2026-12-23T22:40:07+00:00",
+   "rows": 1,
+   "bytes": 1189,
+   "last_ok_at": "2026-12-23T23:48:35+00:00",
    "status": "OK",
-   "why": "2 min old against a 60 min contract"
+   "why": "15 min old against a 60 min contract"
   },
   {
    "producer": "MT5-NewsDesk",
    "kind": "box_task",
    "artifact": "desks/mt5/logs/MT5-NewsDesk.log",
    "max_age_min": 1440,
-   "age_min": 146.9,
+   "age_min": 227.8,
    "mtime": "2026-12-23T20:15:41+00:00",
    "bytes": 268795,
    "last_ok_at": "2026-12-23T20:15:41+00:00",
    "status": "OK",
-   "why": "147 min old against a 1440 min contract"
+   "why": "228 min old against a 1440 min contract"
   },
   {
    "producer": "MT5-ProcessHealth",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/process_health.json",
    "max_age_min": 60,
-   "age_min": 4.1,
-   "mtime": "2026-12-23T22:38:27+00:00",
-   "content_ts": "2026-12-23T22:36:32+00:00",
+   "age_min": 1.3,
+   "mtime": "2026-12-24T00:02:11+00:00",
+   "content_ts": "2026-12-24T00:00:55+00:00",
    "content_key": "at",
-   "rows": 306,
-   "bytes": 162663,
-   "last_ok_at": "2026-12-23T22:36:32+00:00",
+   "rows": 130,
+   "bytes": 84992,
+   "last_ok_at": "2026-12-24T00:00:55+00:00",
    "status": "OK",
-   "why": "4 min old against a 60 min contract"
+   "why": "1 min old against a 60 min contract"
   },
   {
    "producer": "MT5-QQuantGatesCertify",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/QQUANT_GATES.json",
    "max_age_min": 180,
-   "age_min": 151.9,
+   "age_min": 232.8,
    "mtime": "2026-12-23T20:10:42+00:00",
    "content_ts": "2026-12-23T20:10:41+00:00",
    "content_key": "swept_at",
    "rows": 2208,
    "bytes": 3700821,
    "last_ok_at": "2026-12-23T20:10:41+00:00",
-   "status": "OK",
-   "why": "152 min old against a 180 min contract"
+   "status": "STALE",
+   "why": "233 min old against a 180 min contract"
   },
   {
    "producer": "MT5-QQuantShadow",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/shadow/qquant_shadow_state.json",
    "max_age_min": 180,
-   "age_min": 0.7,
-   "mtime": "2026-12-23T22:41:54+00:00",
-   "content_ts": "2026-12-23T22:41:51+00:00",
+   "age_min": 1.5,
+   "mtime": "2026-12-24T00:02:02+00:00",
+   "content_ts": "2026-12-24T00:02:02+00:00",
    "content_key": "updated_at",
    "rows": 0,
    "bytes": 186,
-   "last_ok_at": "2026-12-23T22:41:51+00:00",
+   "last_ok_at": "2026-12-24T00:02:02+00:00",
    "status": "OK",
    "why": "1 min old against a 180 min contract"
   },
@@ -12442,22 +12449,22 @@
    "kind": "box_task",
    "artifact": "desks/mt5/reports/RELEASE_AUTHORITY_AUDIT.json",
    "max_age_min": 45,
-   "age_min": 10.4,
-   "mtime": "2026-12-23T22:32:13+00:00",
-   "content_ts": "2026-12-23T22:30:06+00:00",
+   "age_min": 31.6,
+   "mtime": "2026-12-23T23:31:56+00:00",
+   "content_ts": "2026-12-23T23:30:09+00:00",
    "content_key": "at",
    "rows": 7,
-   "bytes": 1844,
-   "last_ok_at": "2026-12-23T22:30:06+00:00",
+   "bytes": 1306,
+   "last_ok_at": "2026-12-23T23:30:09+00:00",
    "status": "OK",
-   "why": "10 min old against a 45 min contract"
+   "why": "32 min old against a 45 min contract"
   },
   {
    "producer": "MT5-ResearchReports",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/RESEARCH_REPORT_CLOCK.json",
    "max_age_min": 1560,
-   "age_min": 25.9,
+   "age_min": 106.8,
    "mtime": "2026-12-23T22:16:43+00:00",
    "content_ts": "2026-12-23T22:16:31+00:00",
    "content_key": "generated_utc",
@@ -12465,41 +12472,41 @@
    "bytes": 20856,
    "last_ok_at": "2026-12-23T22:16:31+00:00",
    "status": "OK",
-   "why": "26 min old against a 1560 min contract"
+   "why": "107 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-ResearchSupervisor",
    "kind": "box_task",
    "artifact": "desks/mt5/logs/supervisor.log",
    "max_age_min": 60,
-   "age_min": 8.0,
-   "mtime": "2026-12-23T22:34:33+00:00",
-   "bytes": 9031601,
-   "last_ok_at": "2026-12-23T22:34:33+00:00",
+   "age_min": 0.5,
+   "mtime": "2026-12-24T00:02:58+00:00",
+   "bytes": 9034012,
+   "last_ok_at": "2026-12-24T00:02:58+00:00",
    "status": "OK",
-   "why": "8 min old against a 60 min contract"
+   "why": "1 min old against a 60 min contract"
   },
   {
    "producer": "MT5-RiskUnitsFence",
    "kind": "box_task",
    "artifact": "data/risk_units.json",
    "max_age_min": 180,
-   "age_min": 40.2,
-   "mtime": "2026-12-23T22:02:23+00:00",
-   "content_ts": "2026-12-23T22:02:23+00:00",
+   "age_min": 0.2,
+   "mtime": "2026-12-24T00:03:18+00:00",
+   "content_ts": "2026-12-24T00:03:18+00:00",
    "content_key": "generated_utc",
    "rows": 145,
-   "bytes": 28918,
-   "last_ok_at": "2026-12-23T22:02:23+00:00",
+   "bytes": 28917,
+   "last_ok_at": "2026-12-24T00:03:18+00:00",
    "status": "OK",
-   "why": "40 min old against a 180 min contract"
+   "why": "0 min old against a 180 min contract"
   },
   {
    "producer": "MT5-ScientistTournament",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/SCIENTIST_TOURNAMENT.json",
    "max_age_min": 1560,
-   "age_min": 1040.9,
+   "age_min": 1121.8,
    "mtime": "2026-12-23T05:21:43+00:00",
    "content_ts": "2026-12-23T04:56:24+00:00",
    "content_key": "at",
@@ -12507,14 +12514,14 @@
    "bytes": 15410,
    "last_ok_at": "2026-12-23T04:56:24+00:00",
    "status": "OK",
-   "why": "1041 min old against a 1560 min contract"
+   "why": "1122 min old against a 1560 min contract"
   },
   {
    "producer": "MT5-Shadow",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/shadow/shadow_health.json",
    "max_age_min": 180,
-   "age_min": 18.9,
+   "age_min": 99.9,
    "mtime": "2026-12-23T22:23:38+00:00",
    "content_ts": "2026-12-23T22:23:38+00:00",
    "content_key": "updated_at",
@@ -12522,14 +12529,14 @@
    "bytes": 1448345,
    "last_ok_at": "2026-12-23T22:23:38+00:00",
    "status": "OK",
-   "why": "19 min old against a 180 min contract"
+   "why": "100 min old against a 180 min contract"
   },
   {
    "producer": "MT5-ShiftWatch",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/DIST_SHIFT.json",
    "max_age_min": 180,
-   "age_min": 311.3,
+   "age_min": 392.2,
    "mtime": "2026-12-23T17:31:17+00:00",
    "content_ts": "2026-12-23T17:31:10+00:00",
    "content_key": "at",
@@ -12537,29 +12544,29 @@
    "bytes": 22853,
    "last_ok_at": "2026-12-23T17:31:10+00:00",
    "status": "STALE",
-   "why": "311 min old against a 180 min contract"
+   "why": "392 min old against a 180 min contract"
   },
   {
    "producer": "MT5-StallWatch",
    "kind": "box_task",
    "artifact": "desks/mt5/data/stall_watch.json",
    "max_age_min": 90,
-   "age_min": -1.6,
-   "mtime": "2026-12-23T22:44:13+00:00",
-   "content_ts": "2026-12-23T22:43:59+00:00",
+   "age_min": 34.4,
+   "mtime": "2026-12-23T23:29:09+00:00",
+   "content_ts": "2026-12-23T23:28:57+00:00",
    "content_key": "checked_at",
-   "rows": 15,
-   "bytes": 6021,
-   "last_ok_at": "2026-12-23T22:43:59+00:00",
+   "rows": 5,
+   "bytes": 4199,
+   "last_ok_at": "2026-12-23T23:28:57+00:00",
    "status": "OK",
-   "why": "-2 min old against a 90 min contract"
+   "why": "34 min old against a 90 min contract"
   },
   {
    "producer": "MT5-TapeFeatures",
    "kind": "box_task",
    "artifact": "desks/mt5/data/cost_surface_tick.json",
    "max_age_min": 150,
-   "age_min": 55.2,
+   "age_min": 136.1,
    "mtime": "2026-12-23T21:47:25+00:00",
    "content_ts": "2026-12-23T21:47:24+00:00",
    "content_key": "built_at",
@@ -12567,28 +12574,28 @@
    "bytes": 25165,
    "last_ok_at": "2026-12-23T21:47:24+00:00",
    "status": "OK",
-   "why": "55 min old against a 150 min contract"
+   "why": "136 min old against a 150 min contract"
   },
   {
    "producer": "MT5-TerminalBoot",
    "kind": "box_task",
    "artifact": "desks/mt5/data/terminal_boot_ok.json",
    "max_age_min": 180,
-   "age_min": 1.6,
-   "mtime": "2026-12-23T22:41:01+00:00",
-   "content_ts": "2026-12-23T22:41:01+00:00",
+   "age_min": 0.5,
+   "mtime": "2026-12-24T00:03:02+00:00",
+   "content_ts": "2026-12-24T00:03:02+00:00",
    "content_key": "at",
    "bytes": 117,
-   "last_ok_at": "2026-12-23T22:41:01+00:00",
+   "last_ok_at": "2026-12-24T00:03:02+00:00",
    "status": "OK",
-   "why": "2 min old against a 180 min contract"
+   "why": "0 min old against a 180 min contract"
   },
   {
    "producer": "MT5-TickIntegrity",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/TICK_INTEGRITY.json",
    "max_age_min": 360,
-   "age_min": 22575.5,
+   "age_min": 22656.4,
    "mtime": "2026-12-08T06:27:04+00:00",
    "content_ts": "2026-12-08T06:27:01+00:00",
    "content_key": "generated_utc",
@@ -12596,7 +12603,7 @@
    "bytes": 3511674,
    "last_ok_at": "2026-12-08T06:27:01+00:00",
    "status": "DEAD",
-   "why": "376 h old against a 360 min contract"
+   "why": "378 h old against a 360 min contract"
   },
   {
    "producer": "MT5-TickRecorder",
@@ -12604,12 +12611,12 @@
    "artifact": "desks/mt5/reports/TAPE_RECORDER.json",
    "max_age_min": 120,
    "age_min": 0.0,
-   "mtime": "2026-12-23T22:44:58+00:00",
-   "content_ts": "2026-12-23T22:44:58+00:00",
+   "mtime": "2026-12-24T00:04:44+00:00",
+   "content_ts": "2026-12-24T00:04:44+00:00",
    "content_key": "at",
    "rows": 145,
-   "bytes": 5013,
-   "last_ok_at": "2026-12-23T22:44:58+00:00",
+   "bytes": 5014,
+   "last_ok_at": "2026-12-24T00:04:44+00:00",
    "status": "OK",
    "why": "0 min old against a 120 min contract"
   },
@@ -12618,38 +12625,38 @@
    "kind": "box_task",
    "artifact": "desks/mt5/logs/MT5-UniversalGate.log",
    "max_age_min": 180,
-   "age_min": 152.2,
+   "age_min": 233.1,
    "mtime": "2026-12-23T20:10:23+00:00",
    "bytes": 1419598,
    "last_ok_at": "2026-12-23T20:10:23+00:00",
-   "status": "OK",
-   "why": "152 min old against a 180 min contract"
+   "status": "STALE",
+   "why": "233 min old against a 180 min contract"
   },
   {
    "producer": "MT5-Universe",
    "kind": "box_task",
    "artifact": "desks/mt5/data/universe/universe.json",
    "max_age_min": 1440,
-   "age_min": 246.8,
+   "age_min": 327.7,
    "mtime": "2026-12-23T18:35:50+00:00",
    "rows": 34,
    "bytes": 792521,
    "last_ok_at": "2026-12-23T18:35:50+00:00",
    "status": "OK",
-   "why": "247 min old against a 1440 min contract"
+   "why": "328 min old against a 1440 min contract"
   },
   {
    "producer": "Quant-AllocatorInputs",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/ALLOCATOR_INPUTS.json",
    "max_age_min": 60,
-   "age_min": 3.4,
-   "mtime": "2026-12-23T22:39:11+00:00",
-   "content_ts": "2026-12-23T22:39:11+00:00",
+   "age_min": 3.1,
+   "mtime": "2026-12-24T00:00:22+00:00",
+   "content_ts": "2026-12-24T00:00:22+00:00",
    "content_key": "at",
    "rows": 19,
-   "bytes": 3386,
-   "last_ok_at": "2026-12-23T22:39:11+00:00",
+   "bytes": 3477,
+   "last_ok_at": "2026-12-24T00:00:22+00:00",
    "status": "OK",
    "why": "3 min old against a 60 min contract"
   },
@@ -12658,118 +12665,118 @@
    "kind": "box_task",
    "artifact": "desks/mt5/reports/EXIT_BRAIN.json",
    "max_age_min": 150,
-   "age_min": 10.9,
-   "mtime": "2026-12-23T22:31:41+00:00",
-   "content_ts": "2026-12-23T21:54:16+00:00",
+   "age_min": 8.3,
+   "mtime": "2026-12-23T23:55:11+00:00",
+   "content_ts": "2026-12-23T23:54:39+00:00",
    "content_key": "generated_at",
    "rows": 14,
-   "bytes": 90119,
-   "last_ok_at": "2026-12-23T21:54:16+00:00",
+   "bytes": 59183,
+   "last_ok_at": "2026-12-23T23:54:39+00:00",
    "status": "OK",
-   "why": "11 min old against a 150 min contract"
+   "why": "8 min old against a 150 min contract"
   },
   {
    "producer": "Quant-LimitFillCalibration",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/LIMIT_FILL_CALIBRATION.json",
    "max_age_min": 150,
-   "age_min": 84.0,
-   "mtime": "2026-12-23T21:18:37+00:00",
-   "content_ts": "2026-12-23T21:18:37+00:00",
+   "age_min": 11.4,
+   "mtime": "2026-12-23T23:52:16+00:00",
+   "content_ts": "2026-12-23T23:52:08+00:00",
    "content_key": "generated_at",
    "rows": 267,
-   "bytes": 125640,
-   "last_ok_at": "2026-12-23T21:18:37+00:00",
+   "bytes": 125639,
+   "last_ok_at": "2026-12-23T23:52:08+00:00",
    "status": "OK",
-   "why": "84 min old against a 150 min contract"
+   "why": "11 min old against a 150 min contract"
   },
   {
    "producer": "Quant-SideChannelMiners",
    "kind": "box_task",
    "artifact": "desks/mt5/data/intelligence/latest_discoveries.json",
    "max_age_min": 300,
-   "age_min": 30.6,
+   "age_min": 111.5,
    "mtime": "2026-12-23T22:11:58+00:00",
    "rows": 7,
    "bytes": 179485,
    "last_ok_at": "2026-12-23T22:11:58+00:00",
    "status": "OK",
-   "why": "31 min old against a 300 min contract"
+   "why": "112 min old against a 300 min contract"
   },
   {
    "producer": "Quant-TradeBrain",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/TRADE_BRAIN.json",
    "max_age_min": 25,
-   "age_min": 38.4,
-   "mtime": "2026-12-23T22:04:14+00:00",
-   "content_ts": "2026-12-23T22:04:06+00:00",
+   "age_min": -1.0,
+   "mtime": "2026-12-24T00:04:30+00:00",
+   "content_ts": "2026-12-24T00:04:30+00:00",
    "content_key": "at",
    "rows": 5,
-   "bytes": 489,
-   "last_ok_at": "2026-12-23T22:04:06+00:00",
-   "status": "STALE",
-   "why": "38 min old against a 25 min contract"
+   "bytes": 490,
+   "last_ok_at": "2026-12-24T00:04:30+00:00",
+   "status": "OK",
+   "why": "-1 min old against a 25 min contract"
   },
   {
    "producer": "Quant-TradeBrain (fill-to-size latency)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/FILL_TO_SIZE_LATENCY.json",
    "max_age_min": 25,
-   "age_min": 14.9,
-   "mtime": "2026-12-23T22:27:44+00:00",
-   "content_ts": "2026-12-23T22:11:35+00:00",
+   "age_min": -1.0,
+   "mtime": "2026-12-24T00:04:30+00:00",
+   "content_ts": "2026-12-24T00:04:19+00:00",
    "content_key": "generated_at",
    "rows": 200,
    "bytes": 60805,
-   "last_ok_at": "2026-12-23T22:11:35+00:00",
+   "last_ok_at": "2026-12-24T00:04:19+00:00",
    "status": "OK",
-   "why": "15 min old against a 25 min contract"
+   "why": "-1 min old against a 25 min contract"
   },
   {
    "producer": "Quant-TradeBrain (loss ledger)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/LOSS_LEDGER.json",
    "max_age_min": 25,
-   "age_min": 31.0,
-   "mtime": "2026-12-23T22:11:34+00:00",
-   "content_ts": "2026-12-23T22:11:12+00:00",
+   "age_min": -0.8,
+   "mtime": "2026-12-24T00:04:19+00:00",
+   "content_ts": "2026-12-24T00:04:19+00:00",
    "content_key": "generated_at",
    "rows": 150,
    "bytes": 104520,
-   "last_ok_at": "2026-12-23T22:11:12+00:00",
-   "status": "STALE",
-   "why": "31 min old against a 25 min contract"
+   "last_ok_at": "2026-12-24T00:04:19+00:00",
+   "status": "OK",
+   "why": "-1 min old against a 25 min contract"
   },
   {
    "producer": "Quant-TradeBrain (trade-management shadow)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/TRADE_MGMT_SHADOW.json",
    "max_age_min": 25,
-   "age_min": 31.4,
-   "mtime": "2026-12-23T22:11:11+00:00",
-   "content_ts": "2026-12-23T22:05:21+00:00",
+   "age_min": -0.8,
+   "mtime": "2026-12-24T00:04:19+00:00",
+   "content_ts": "2026-12-24T00:04:13+00:00",
    "content_key": "generated_at",
    "rows": 400,
-   "bytes": 336515,
-   "last_ok_at": "2026-12-23T22:05:21+00:00",
-   "status": "STALE",
-   "why": "31 min old against a 25 min contract"
+   "bytes": 336512,
+   "last_ok_at": "2026-12-24T00:04:13+00:00",
+   "status": "OK",
+   "why": "-1 min old against a 25 min contract"
   },
   {
    "producer": "Quant-WorkflowGate (merge pipeline)",
    "kind": "box_task",
    "artifact": "desks/mt5/reports/MERGE_PIPELINE.json",
    "max_age_min": 45,
-   "age_min": -0.7,
-   "mtime": "2026-12-23T22:43:15+00:00",
-   "content_ts": "2026-12-23T22:43:15+00:00",
+   "age_min": 24.7,
+   "mtime": "2026-12-23T23:38:48+00:00",
+   "content_ts": "2026-12-23T23:38:43+00:00",
    "content_key": "at",
    "rows": 1,
    "bytes": 241,
-   "last_ok_at": "2026-12-23T22:43:15+00:00",
+   "last_ok_at": "2026-12-23T23:38:43+00:00",
    "status": "OK",
-   "why": "-1 min old against a 45 min contract"
+   "why": "25 min old against a 45 min contract"
   },
   {
    "producer": "Claude-Bridge-Watchdog",
@@ -13287,7 +13294,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 340 h ago; writer leg STALE",
+   "why": "last write 341 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-08T08:35:57+00:00",
@@ -13304,7 +13311,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 100 h ago; writer leg OK",
+   "why": "last write 102 h ago; writer leg OK",
    "writer_leg": {
     "status": "OK",
     "last_ok_at": "2026-12-23T05:42:43+00:00",
@@ -13365,7 +13372,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 516 h ago; writer leg OK",
+   "why": "last write 518 h ago; writer leg OK",
    "writer_leg": {
     "status": "OK",
     "last_ok_at": "2026-12-23T05:29:12+00:00",
@@ -13382,7 +13389,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 976 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 977 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -13400,13 +13407,13 @@
   {
    "producer": "asia",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:37:36+00:00",
-   "last_ok_at": "2026-12-23T22:37:36+00:00",
-   "files_window": 5,
-   "rows_window": 89645,
+   "last_write_at": "2026-12-23T23:46:27+00:00",
+   "last_ok_at": "2026-12-23T23:46:27+00:00",
+   "files_window": 6,
+   "rows_window": 107574,
    "rows_exact": true,
    "status": "OK",
-   "why": "5 file(s) written in 24 h"
+   "why": "6 file(s) written in 24 h"
   },
   {
    "producer": "asia_endpoints",
@@ -13422,13 +13429,13 @@
   {
    "producer": "asia_markets",
    "kind": "seat",
-   "last_write_at": "2026-12-23T18:45:18+00:00",
-   "last_ok_at": "2026-12-23T18:45:18+00:00",
-   "files_window": 2,
-   "rows_window": 2820,
+   "last_write_at": "2026-12-23T23:57:45+00:00",
+   "last_ok_at": "2026-12-23T23:57:45+00:00",
+   "files_window": 3,
+   "rows_window": 3972,
    "rows_exact": true,
    "status": "OK",
-   "why": "2 file(s) written in 24 h"
+   "why": "3 file(s) written in 24 h"
   },
   {
    "producer": "asia_transmission",
@@ -13439,7 +13446,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 1592 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 1593 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -13485,7 +13492,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 30 h ago; writer leg TIMEOUT",
+   "why": "last write 31 h ago; writer leg TIMEOUT",
    "writer_leg": {
     "status": "TIMEOUT",
     "last_ok_at": "2026-12-22T16:49:43+00:00",
@@ -13520,11 +13527,11 @@
    "kind": "seat",
    "last_write_at": "2026-12-23T22:27:26+00:00",
    "last_ok_at": "2026-12-23T22:27:26+00:00",
-   "files_window": 13,
-   "rows_window": 873,
+   "files_window": 12,
+   "rows_window": 408,
    "rows_exact": true,
    "status": "OK",
-   "why": "13 file(s) written in 24 h"
+   "why": "12 file(s) written in 24 h"
   },
   {
    "producer": "brain",
@@ -13535,7 +13542,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2154 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 2155 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -13548,7 +13555,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 68 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 69 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -13599,13 +13606,13 @@
   {
    "producer": "broker_swaps",
    "kind": "seat",
-   "last_write_at": "2026-12-23T10:15:42+00:00",
-   "last_ok_at": "2026-12-23T10:15:42+00:00",
-   "files_window": 3,
-   "rows_window": 10271,
+   "last_write_at": "2026-12-23T23:34:11+00:00",
+   "last_ok_at": "2026-12-23T23:34:11+00:00",
+   "files_window": 4,
+   "rows_window": 13374,
    "rows_exact": true,
    "status": "OK",
-   "why": "3 file(s) written in 24 h"
+   "why": "4 file(s) written in 24 h"
   },
   {
    "producer": "builder_triage",
@@ -13643,24 +13650,24 @@
   {
    "producer": "cell_emitter",
    "kind": "seat",
-   "last_write_at": "2026-12-23T09:35:07+00:00",
-   "last_ok_at": "2026-12-23T09:35:07+00:00",
-   "files_window": 3,
-   "rows_window": 81,
+   "last_write_at": "2026-12-23T23:29:50+00:00",
+   "last_ok_at": "2026-12-23T23:29:50+00:00",
+   "files_window": 4,
+   "rows_window": 108,
    "rows_exact": true,
    "status": "OK",
-   "why": "3 file(s) written in 24 h"
+   "why": "4 file(s) written in 24 h"
   },
   {
    "producer": "central_banks",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:28:59+00:00",
-   "last_ok_at": "2026-12-23T22:28:59+00:00",
-   "files_window": 7,
-   "rows_window": 759,
+   "last_write_at": "2026-12-23T23:52:44+00:00",
+   "last_ok_at": "2026-12-23T23:52:44+00:00",
+   "files_window": 8,
+   "rows_window": 785,
    "rows_exact": true,
    "status": "OK",
-   "why": "7 file(s) written in 24 h"
+   "why": "8 file(s) written in 24 h"
   },
   {
    "producer": "china",
@@ -13676,13 +13683,13 @@
   {
    "producer": "cn_ensemble",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:32:12+00:00",
-   "last_ok_at": "2026-12-23T22:32:12+00:00",
-   "files_window": 1,
-   "rows_window": 338,
+   "last_write_at": "2026-12-23T23:39:56+00:00",
+   "last_ok_at": "2026-12-23T23:39:56+00:00",
+   "files_window": 2,
+   "rows_window": 559,
    "rows_exact": true,
    "status": "OK",
-   "why": "1 file(s) written in 24 h"
+   "why": "2 file(s) written in 24 h"
   },
   {
    "producer": "cohorts",
@@ -13770,7 +13777,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 266 h ago; writer leg OK",
+   "why": "last write 267 h ago; writer leg OK",
    "writer_leg": {
     "status": "OK",
     "last_ok_at": "2026-12-23T21:23:31+00:00",
@@ -13814,13 +13821,13 @@
   {
    "producer": "correlations",
    "kind": "seat",
-   "last_write_at": "2026-12-23T21:51:23+00:00",
-   "last_ok_at": "2026-12-23T21:51:23+00:00",
-   "files_window": 5,
-   "rows_window": 5,
+   "last_write_at": "2026-12-23T22:47:44+00:00",
+   "last_ok_at": "2026-12-23T22:47:44+00:00",
+   "files_window": 6,
+   "rows_window": 6,
    "rows_exact": true,
    "status": "OK",
-   "why": "5 file(s) written in 24 h"
+   "why": "6 file(s) written in 24 h"
   },
   {
    "producer": "cot",
@@ -13842,7 +13849,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 931 h ago; writer leg STALE",
+   "why": "last write 932 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-21T06:27:27+00:00",
@@ -13859,13 +13866,13 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 274 h ago; writer leg STALE",
+   "why": "last write 276 h ago; writer leg OK",
    "writer_leg": {
-    "status": "STALE",
-    "last_ok_at": "2026-12-21T23:18:31+00:00",
-    "why": "last run 2026-12-21T23:18:31+00:00 is older than 24 h"
+    "status": "OK",
+    "last_ok_at": "2026-12-23T22:46:29+00:00",
+    "why": "2 ok run(s) of 2 in 24 h"
    },
-   "root_class": "WRITER_NOT_RUN_24H"
+   "root_class": "WRITER_RUNS_DONATES_NOTHING"
   },
   {
    "producer": "culture_gap",
@@ -13909,7 +13916,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 343 h ago; writer leg TIMEOUT",
+   "why": "last write 344 h ago; writer leg TIMEOUT",
    "writer_leg": {
     "status": "TIMEOUT",
     "last_ok_at": "2026-12-22T00:41:03+00:00",
@@ -13931,10 +13938,10 @@
   {
    "producer": "deepening_rule_based",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:05:16+00:00",
-   "last_ok_at": "2026-12-23T22:05:16+00:00",
+   "last_write_at": "2026-12-23T23:34:00+00:00",
+   "last_ok_at": "2026-12-23T23:34:00+00:00",
    "files_window": 1,
-   "rows_window": 1,
+   "rows_window": 9,
    "rows_exact": true,
    "status": "OK",
    "why": "1 file(s) written in 24 h"
@@ -13948,7 +13955,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 35 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 36 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -13966,13 +13973,13 @@
   {
    "producer": "discovery_compiler",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:16:43+00:00",
-   "last_ok_at": "2026-12-23T22:16:43+00:00",
-   "files_window": 12,
-   "rows_window": 798258,
+   "last_write_at": "2026-12-23T23:44:20+00:00",
+   "last_ok_at": "2026-12-23T23:44:20+00:00",
+   "files_window": 13,
+   "rows_window": 815349,
    "rows_exact": true,
    "status": "OK",
-   "why": "12 file(s) written in 24 h"
+   "why": "13 file(s) written in 24 h"
   },
   {
    "producer": "discretionary",
@@ -13994,7 +14001,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 42 h ago; writer leg STALE",
+   "why": "last write 43 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-22T05:04:21+00:00",
@@ -14016,13 +14023,13 @@
   {
    "producer": "earnings",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:34:45+00:00",
-   "last_ok_at": "2026-12-23T22:34:45+00:00",
-   "files_window": 9,
-   "rows_window": 934,
+   "last_write_at": "2026-12-24T00:04:19+00:00",
+   "last_ok_at": "2026-12-24T00:04:19+00:00",
+   "files_window": 10,
+   "rows_window": 1052,
    "rows_exact": true,
    "status": "OK",
-   "why": "9 file(s) written in 24 h"
+   "why": "10 file(s) written in 24 h"
   },
   {
    "producer": "ensemble_single_rule",
@@ -14033,7 +14040,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 170 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 171 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14046,7 +14053,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2029 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 2031 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14059,7 +14066,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 144 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 146 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14077,13 +14084,13 @@
   {
    "producer": "event_sleeves",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:21:46+00:00",
-   "last_ok_at": "2026-12-23T22:21:46+00:00",
-   "files_window": 2,
-   "rows_window": 1290,
+   "last_write_at": "2026-12-23T23:45:10+00:00",
+   "last_ok_at": "2026-12-23T23:45:10+00:00",
+   "files_window": 3,
+   "rows_window": 1806,
    "rows_exact": true,
    "status": "OK",
-   "why": "2 file(s) written in 24 h"
+   "why": "3 file(s) written in 24 h"
   },
   {
    "producer": "event_surprise",
@@ -14099,13 +14106,13 @@
   {
    "producer": "evolution",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:08:14+00:00",
-   "last_ok_at": "2026-12-23T22:08:14+00:00",
-   "files_window": 23,
-   "rows_window": 4968,
+   "last_write_at": "2026-12-23T23:47:14+00:00",
+   "last_ok_at": "2026-12-23T23:47:14+00:00",
+   "files_window": 24,
+   "rows_window": 5184,
    "rows_exact": true,
    "status": "OK",
-   "why": "23 file(s) written in 24 h"
+   "why": "24 file(s) written in 24 h"
   },
   {
    "producer": "expression_factory",
@@ -14116,7 +14123,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 293 h ago; writer leg DEAD",
+   "why": "last write 294 h ago; writer leg DEAD",
    "writer_leg": {
     "status": "DEAD",
     "last_ok_at": "2026-12-12T01:47:20+00:00",
@@ -14199,7 +14206,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 434 h ago; writer leg STALE",
+   "why": "last write 436 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-22T14:14:49+00:00",
@@ -14238,7 +14245,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2029 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 2031 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14256,13 +14263,13 @@
   {
    "producer": "forexfactory",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:30:55+00:00",
-   "last_ok_at": "2026-12-23T22:30:55+00:00",
-   "files_window": 7,
-   "rows_window": 14,
+   "last_write_at": "2026-12-23T23:54:51+00:00",
+   "last_ok_at": "2026-12-23T23:54:51+00:00",
+   "files_window": 8,
+   "rows_window": 15,
    "rows_exact": true,
    "status": "OK",
-   "why": "7 file(s) written in 24 h"
+   "why": "8 file(s) written in 24 h"
   },
   {
    "producer": "forexpeacearmy",
@@ -14317,21 +14324,21 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 1905 h ago; writer leg STALE",
+   "why": "last write 1906 h ago; writer leg OK",
    "writer_leg": {
-    "status": "STALE",
-    "last_ok_at": "2026-12-22T21:18:34+00:00",
-    "why": "last run 2026-12-22T21:18:34+00:00 is older than 24 h"
+    "status": "OK",
+    "last_ok_at": "2026-12-23T22:52:30+00:00",
+    "why": "2 ok run(s) of 2 in 24 h"
    },
-   "root_class": "WRITER_NOT_RUN_24H"
+   "root_class": "WRITER_RUNS_DONATES_NOTHING"
   },
   {
    "producer": "ftmo_allocator",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:16:59+00:00",
-   "last_ok_at": "2026-12-23T22:16:59+00:00",
+   "last_write_at": "2026-12-24T00:02:15+00:00",
+   "last_ok_at": "2026-12-24T00:02:15+00:00",
    "files_window": 1,
-   "rows_window": 2704,
+   "rows_window": 2592,
    "rows_exact": true,
    "status": "OK",
    "why": "1 file(s) written in 24 h"
@@ -14345,7 +14352,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 372 h ago; writer leg DEAD",
+   "why": "last write 373 h ago; writer leg DEAD",
    "writer_leg": {
     "status": "DEAD",
     "last_ok_at": "2026-12-07T05:24:59+00:00",
@@ -14384,7 +14391,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 28 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 30 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14435,13 +14442,13 @@
   {
    "producer": "github",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:15:48+00:00",
-   "last_ok_at": "2026-12-23T22:15:48+00:00",
-   "files_window": 6,
-   "rows_window": 1276,
+   "last_write_at": "2026-12-23T23:37:56+00:00",
+   "last_ok_at": "2026-12-23T23:37:56+00:00",
+   "files_window": 7,
+   "rows_window": 1501,
    "rows_exact": true,
    "status": "OK",
-   "why": "6 file(s) written in 24 h"
+   "why": "7 file(s) written in 24 h"
   },
   {
    "producer": "github_depth",
@@ -14518,7 +14525,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 110 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 112 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14536,13 +14543,13 @@
   {
    "producer": "gplearn_factory",
    "kind": "seat",
-   "last_write_at": "2026-12-23T21:51:22+00:00",
-   "last_ok_at": "2026-12-23T21:51:22+00:00",
-   "files_window": 23,
-   "rows_window": 23922,
+   "last_write_at": "2026-12-23T23:34:02+00:00",
+   "last_ok_at": "2026-12-23T23:34:02+00:00",
+   "files_window": 26,
+   "rows_window": 25266,
    "rows_exact": true,
    "status": "OK",
-   "why": "23 file(s) written in 24 h"
+   "why": "26 file(s) written in 24 h"
   },
   {
    "producer": "graveyard_resurrection",
@@ -14553,7 +14560,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2233 h ago; writer leg OK",
+   "why": "last write 2235 h ago; writer leg OK",
    "writer_leg": {
     "status": "OK",
     "last_ok_at": "2026-12-23T21:28:52+00:00",
@@ -14570,7 +14577,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 252 h ago; writer leg STALE",
+   "why": "last write 254 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-21T09:16:52+00:00",
@@ -14587,7 +14594,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2029 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 2031 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14690,7 +14697,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 50 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 52 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14703,7 +14710,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 795 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 797 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14738,7 +14745,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 526 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 527 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14751,7 +14758,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 544 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 545 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14764,7 +14771,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 536 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 537 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14777,7 +14784,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 773 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 775 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14812,7 +14819,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 1957 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 1959 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14825,7 +14832,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 25 h ago; writer leg TIMEOUT",
+   "why": "last write 26 h ago; writer leg TIMEOUT",
    "writer_leg": {
     "status": "TIMEOUT",
     "last_ok_at": "2026-12-17T13:48:22+00:00",
@@ -14836,13 +14843,13 @@
   {
    "producer": "macro_state_engine",
    "kind": "seat",
-   "last_write_at": "2026-12-23T16:09:36+00:00",
-   "last_ok_at": "2026-12-23T16:09:36+00:00",
-   "files_window": 97,
-   "rows_window": 582,
+   "last_write_at": "2026-12-24T00:01:07+00:00",
+   "last_ok_at": "2026-12-24T00:01:07+00:00",
+   "files_window": 87,
+   "rows_window": 522,
    "rows_exact": true,
    "status": "OK",
-   "why": "97 file(s) written in 24 h"
+   "why": "87 file(s) written in 24 h"
   },
   {
    "producer": "market_constitution",
@@ -14853,7 +14860,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 855 h ago; writer leg STALE",
+   "why": "last write 857 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-22T19:25:08+00:00",
@@ -14897,13 +14904,13 @@
   {
    "producer": "method_graveyard_mutation",
    "kind": "seat",
-   "last_write_at": "2026-12-23T20:00:57+00:00",
-   "last_ok_at": "2026-12-23T20:00:57+00:00",
-   "files_window": 5,
-   "rows_window": 3250,
+   "last_write_at": "2026-12-23T23:40:26+00:00",
+   "last_ok_at": "2026-12-23T23:40:26+00:00",
+   "files_window": 6,
+   "rows_window": 3331,
    "rows_exact": true,
    "status": "OK",
-   "why": "5 file(s) written in 24 h"
+   "why": "6 file(s) written in 24 h"
   },
   {
    "producer": "method_intraday_momentum",
@@ -14925,7 +14932,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 149 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 150 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14960,7 +14967,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 335 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 337 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -14984,7 +14991,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 315 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 316 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15074,7 +15081,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 107 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 109 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15087,7 +15094,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2029 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 2031 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15111,7 +15118,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 25 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 26 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15124,7 +15131,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 449 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 450 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15142,13 +15149,13 @@
   {
    "producer": "mql5",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:20:59+00:00",
-   "last_ok_at": "2026-12-23T22:20:59+00:00",
-   "files_window": 26,
-   "rows_window": 2134,
+   "last_write_at": "2026-12-23T23:41:30+00:00",
+   "last_ok_at": "2026-12-23T23:41:30+00:00",
+   "files_window": 30,
+   "rows_window": 2584,
    "rows_exact": true,
    "status": "OK",
-   "why": "26 file(s) written in 24 h"
+   "why": "30 file(s) written in 24 h"
   },
   {
    "producer": "mql5_catalog",
@@ -15219,13 +15226,13 @@
   {
    "producer": "mql_code_github",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:21:49+00:00",
-   "last_ok_at": "2026-12-23T22:21:49+00:00",
-   "files_window": 6,
-   "rows_window": 13155,
+   "last_write_at": "2026-12-23T23:44:20+00:00",
+   "last_ok_at": "2026-12-23T23:44:20+00:00",
+   "files_window": 7,
+   "rows_window": 14678,
    "rows_exact": true,
    "status": "OK",
-   "why": "6 file(s) written in 24 h"
+   "why": "7 file(s) written in 24 h"
   },
   {
    "producer": "myfxbook_outlook",
@@ -15258,7 +15265,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 29 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 30 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15282,7 +15289,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2029 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 2031 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15295,7 +15302,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 335 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 336 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15308,7 +15315,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 345 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 346 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15343,7 +15350,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 401 h ago; writer leg TIMEOUT",
+   "why": "last write 403 h ago; writer leg TIMEOUT",
    "writer_leg": {
     "status": "TIMEOUT",
     "last_ok_at": "2026-12-07T05:15:44+00:00",
@@ -15371,7 +15378,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 26 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 27 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15400,13 +15407,13 @@
   {
    "producer": "qd_frontier",
    "kind": "seat",
-   "last_write_at": "2026-12-23T21:41:46+00:00",
-   "last_ok_at": "2026-12-23T21:41:46+00:00",
-   "files_window": 9,
-   "rows_window": 12792,
+   "last_write_at": "2026-12-23T23:40:10+00:00",
+   "last_ok_at": "2026-12-23T23:40:10+00:00",
+   "files_window": 10,
+   "rows_window": 14043,
    "rows_exact": true,
    "status": "OK",
-   "why": "9 file(s) written in 24 h"
+   "why": "10 file(s) written in 24 h"
   },
   {
    "producer": "quant_se",
@@ -15422,13 +15429,13 @@
   {
    "producer": "quantconnect",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:24:31+00:00",
-   "last_ok_at": "2026-12-23T22:24:31+00:00",
-   "files_window": 9,
-   "rows_window": 486,
+   "last_write_at": "2026-12-23T23:48:52+00:00",
+   "last_ok_at": "2026-12-23T23:48:52+00:00",
+   "files_window": 10,
+   "rows_window": 487,
    "rows_exact": true,
    "status": "OK",
-   "why": "9 file(s) written in 24 h"
+   "why": "10 file(s) written in 24 h"
   },
   {
    "producer": "rank_learner",
@@ -15450,7 +15457,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 35 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 36 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15479,13 +15486,13 @@
   {
    "producer": "reddit",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:26:53+00:00",
-   "last_ok_at": "2026-12-23T22:26:53+00:00",
-   "files_window": 7,
-   "rows_window": 978,
+   "last_write_at": "2026-12-23T23:51:14+00:00",
+   "last_ok_at": "2026-12-23T23:51:14+00:00",
+   "files_window": 8,
+   "rows_window": 1140,
    "rows_exact": true,
    "status": "OK",
-   "why": "7 file(s) written in 24 h"
+   "why": "8 file(s) written in 24 h"
   },
   {
    "producer": "redteam_claude",
@@ -15496,7 +15503,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 153 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 154 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15509,7 +15516,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 353 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 355 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15518,11 +15525,11 @@
    "kind": "seat",
    "last_write_at": "2026-12-23T00:55:02+00:00",
    "last_ok_at": "2026-12-23T00:55:02+00:00",
-   "files_window": 2,
-   "rows_window": 9,
+   "files_window": 1,
+   "rows_window": 1,
    "rows_exact": true,
    "status": "OK",
-   "why": "2 file(s) written in 24 h"
+   "why": "1 file(s) written in 24 h"
   },
   {
    "producer": "regional_survivors",
@@ -15544,7 +15551,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 289 h ago; writer leg OK",
+   "why": "last write 290 h ago; writer leg OK",
    "writer_leg": {
     "status": "OK",
     "last_ok_at": "2026-12-23T18:07:01+00:00",
@@ -15568,11 +15575,11 @@
    "kind": "seat",
    "last_write_at": "2026-12-23T15:52:51+00:00",
    "last_ok_at": "2026-12-23T15:52:51+00:00",
-   "files_window": 5,
-   "rows_window": 225,
+   "files_window": 4,
+   "rows_window": 219,
    "rows_exact": true,
    "status": "OK",
-   "why": "5 file(s) written in 24 h"
+   "why": "4 file(s) written in 24 h"
   },
   {
    "producer": "residual_queue",
@@ -15594,7 +15601,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 229 h ago; writer leg STALE",
+   "why": "last write 230 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-22T14:46:14+00:00",
@@ -15611,7 +15618,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 339 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 340 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15624,7 +15631,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 285 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 287 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15637,7 +15644,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 339 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 340 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15661,7 +15668,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 1905 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 1906 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15674,7 +15681,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 266 h ago; writer leg STALE",
+   "why": "last write 268 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-12T20:31:34+00:00",
@@ -15691,20 +15698,20 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 85 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 86 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
   {
    "producer": "sec_edgar",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:33:10+00:00",
-   "last_ok_at": "2026-12-23T22:33:10+00:00",
-   "files_window": 6,
-   "rows_window": 13236,
+   "last_write_at": "2026-12-24T00:01:11+00:00",
+   "last_ok_at": "2026-12-24T00:01:11+00:00",
+   "files_window": 7,
+   "rows_window": 15882,
    "rows_exact": true,
    "status": "OK",
-   "why": "6 file(s) written in 24 h"
+   "why": "7 file(s) written in 24 h"
   },
   {
    "producer": "session_structure",
@@ -15742,13 +15749,13 @@
   {
    "producer": "signal_combiner",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:43:53+00:00",
-   "last_ok_at": "2026-12-23T22:43:53+00:00",
-   "files_window": 28,
-   "rows_window": 1600,
+   "last_write_at": "2026-12-23T22:52:47+00:00",
+   "last_ok_at": "2026-12-23T22:52:47+00:00",
+   "files_window": 24,
+   "rows_window": 482,
    "rows_exact": true,
    "status": "OK",
-   "why": "28 file(s) written in 24 h"
+   "why": "24 file(s) written in 24 h"
   },
   {
    "producer": "spec_door",
@@ -15759,7 +15766,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 44 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 45 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15772,7 +15779,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 201 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 202 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15823,13 +15830,13 @@
   {
    "producer": "strategy_builder",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:11:24+00:00",
-   "last_ok_at": "2026-12-23T22:11:24+00:00",
-   "files_window": 5,
-   "rows_window": 30,
+   "last_write_at": "2026-12-24T00:05:24+00:00",
+   "last_ok_at": "2026-12-24T00:05:24+00:00",
+   "files_window": 6,
+   "rows_window": 36,
    "rows_exact": true,
    "status": "OK",
-   "why": "5 file(s) written in 24 h"
+   "why": "6 file(s) written in 24 h"
   },
   {
    "producer": "survivor_distiller",
@@ -15840,7 +15847,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 1220 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 1221 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15864,7 +15871,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 30 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 31 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15877,7 +15884,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 335 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 337 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -15928,13 +15935,13 @@
   {
    "producer": "tradingview",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:23:01+00:00",
-   "last_ok_at": "2026-12-23T22:23:01+00:00",
-   "files_window": 8,
-   "rows_window": 1157,
+   "last_write_at": "2026-12-23T23:47:03+00:00",
+   "last_ok_at": "2026-12-23T23:47:03+00:00",
+   "files_window": 9,
+   "rows_window": 1406,
    "rows_exact": true,
    "status": "OK",
-   "why": "8 file(s) written in 24 h"
+   "why": "9 file(s) written in 24 h"
   },
   {
    "producer": "tradingview_scripts",
@@ -15956,7 +15963,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 309 h ago; writer leg OK",
+   "why": "last write 311 h ago; writer leg OK",
    "writer_leg": {
     "status": "OK",
     "last_ok_at": "2026-12-23T22:29:11+00:00",
@@ -15969,11 +15976,11 @@
    "kind": "seat",
    "last_write_at": "2026-12-23T21:00:49+00:00",
    "last_ok_at": "2026-12-23T21:00:49+00:00",
-   "files_window": 20,
-   "rows_window": 14994,
+   "files_window": 19,
+   "rows_window": 12994,
    "rows_exact": true,
    "status": "OK",
-   "why": "20 file(s) written in 24 h"
+   "why": "19 file(s) written in 24 h"
   },
   {
    "producer": "trend_core",
@@ -15995,7 +16002,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "STALE",
-   "why": "last write 27 h ago; writer leg STALE",
+   "why": "last write 28 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-22T19:56:21+00:00",
@@ -16023,7 +16030,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 712 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 714 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
@@ -16058,7 +16065,7 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 2164 h ago; writer leg STALE",
+   "why": "last write 2165 h ago; writer leg STALE",
    "writer_leg": {
     "status": "STALE",
     "last_ok_at": "2026-12-22T15:36:41+00:00",
@@ -16075,21 +16082,21 @@
    "rows_window": 0,
    "rows_exact": true,
    "status": "DEAD",
-   "why": "last write 274 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
+   "why": "last write 275 h ago; no hourly leg of this name writes it (a box task, a retired organ or a renamed seat)",
    "writer_leg": null,
    "root_class": "NO_WRITER_LEG"
   },
   {
    "producer": "youtube",
    "kind": "seat",
-   "last_write_at": "2026-12-23T22:14:17+00:00",
-   "last_ok_at": "2026-12-23T22:14:17+00:00",
-   "files_window": 6,
-   "rows_window": 6,
+   "last_write_at": "2026-12-23T23:36:37+00:00",
+   "last_ok_at": "2026-12-23T23:36:37+00:00",
+   "files_window": 7,
+   "rows_window": 7,
    "rows_exact": true,
    "status": "OK",
-   "why": "6 file(s) written in 24 h"
+   "why": "7 file(s) written in 24 h"
   }
  ],
- "elapsed_s": 463.5
+ "elapsed_s": 157.79
 }
