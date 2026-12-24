@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T22:26:57+00:00",
+ "generated_utc": "2026-12-24T11:47:55+00:00",
  "trees": [
   "desks/mt5/research",
   "desks/mt5/mt5desk",
@@ -30,10 +30,11 @@
   "wgc_goldhub",
   "xauusd_scalp_bars"
  ],
- "readers": 88,
+ "readers": 91,
  "routed": {
   "desks/mt5/research/alt_proxies.py": [
    "gdelt",
+   "lbma_vaults",
    "spdr_gld_holdings"
   ],
   "desks/mt5/research/causal_lab.py": [
@@ -54,11 +55,17 @@
    "cot_fx",
    "macro_state"
   ],
+  "desks/mt5/research/engines/cause.py": [
+   "lbma_vaults"
+  ],
   "desks/mt5/research/event_response_atlas.py": [
    "cot"
   ],
   "desks/mt5/research/exposure_decomposition.py": [
    "fred_macro"
+  ],
+  "desks/mt5/research/first_readings.py": [
+   "lbma_vaults"
   ],
   "desks/mt5/research/free_shadows.py": [
    "cot_fx",
@@ -66,6 +73,9 @@
   ],
   "desks/mt5/research/futures_state.py": [
    "cot_fx"
+  ],
+  "desks/mt5/research/implied_vol_cache.py": [
+   "spdr_gld_holdings"
   ],
   "desks/mt5/research/macro_state_engine.py": [
    "lbma_vaults",
@@ -252,6 +262,10 @@
    "desks/mt5/research/scout_roster.py": [
     "event_calendar"
    ],
+   "desks/mt5/research/series_intake.py": [
+    "gdelt",
+    "shfe_gold"
+   ],
    "desks/mt5/research/source_registry.py": [
     "event_calendar"
    ],
@@ -400,17 +414,14 @@
     "gdelt",
     "shfe_gold"
    ],
-   "desks/mt5/research/labs/scientists.py": [
-    "fred_macro"
-   ],
    "desks/mt5/research/method_rings.py": [
     "cot_fx"
    ],
-   "desks/mt5/research/science_labs.py": [
-    "fred_macro"
-   ],
    "desks/mt5/research/shfe_curve_axis.py": [
     "shfe_gold"
+   ],
+   "desks/mt5/research/world_sources.py": [
+    "fred_macro"
    ],
    "libs/research/holdout_seal.py": [
     "cot_fx"
@@ -421,14 +432,14 @@
   ]
  },
  "accounting": {
-  "readers": 88,
-  "joining": 23,
-  "joining_routed": 23,
-  "no_join_routed_in_code": 44,
+  "readers": 91,
+  "joining": 26,
+  "joining_routed": 26,
+  "no_join_routed_in_code": 45,
   "no_join_declared": 15,
-  "undeclared": 6,
+  "undeclared": 5,
   "offenders": 0,
-  "routed_or_declared": 82
+  "routed_or_declared": 86
  },
  "floor": [],
  "arrived": [],
