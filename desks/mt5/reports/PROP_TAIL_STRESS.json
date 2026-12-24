@@ -1,33 +1,33 @@
 {
- "generated_utc": "2026-12-24T00:22:43+00:00",
+ "generated_utc": "2026-12-24T05:51:11+00:00",
  "idea_queue_row": 13,
  "report_only": true,
  "inputs": {
-  "gold_price": 3617.25,
-  "atr_h1_now": 13.336,
+  "gold_price": 3634.67,
+  "atr_h1_now": 13.549,
   "stop_dist_median_recent": 41.845,
   "stop_dist_p10_recent": 29.268,
   "recent_days": 60,
-  "eurusd": 1.06725,
-  "audchf": 0.56271,
-  "eurchf": 0.9237,
+  "eurusd": 1.0689,
+  "audchf": 0.56261,
+  "eurchf": 0.92347,
   "legs": 2,
-  "e8_risk_per_leg": 0.0098,
-  "ftmo_risk_per_leg": 0.0145,
+  "e8_risk_per_leg": 0.0075,
+  "ftmo_risk_per_leg": 0.012466286730524927,
   "fusion_lot": 0.01,
   "slip_points": 24.13,
   "slip_basis": "1 measured E8 stop exit; placeholder until 20+ (books.sim_v3 absent)",
   "flash_crash": {
    "atr_mult": 17.556758255423894,
    "at": "2021-08-09T01:00:00+00:00",
-   "p999_atr_mult": 5.827200986772455,
-   "n_bars": 43284
+   "p999_atr_mult": 5.8611376799212636,
+   "n_bars": 42840
   },
   "weekend_gap": {
    "pct": 0.02391509063799724,
    "at": "2020-03-16T01:00:00+00:00",
-   "p99_pct": 0.012269396461314211,
-   "n_weekends": 470
+   "p99_pct": 0.01314337812486264,
+   "n_weekends": 378
   },
   "snb_gap_pct": {
    "fill_near_close": 0.144,
@@ -35,47 +35,47 @@
   },
   "snb_basis": "EXTERNAL (repo bars start 2018)",
   "xau_bars": [
-   "2018-01-02T00:00:00+00:00",
-   "2026-12-24T01:00:00+00:00"
+   "2019-09-25T00:00:00+00:00",
+   "2026-12-24T04:00:00+00:00"
   ],
   "risk_basis": {
-   "E8": "MEASURED E8_ALLOCATOR.json generated_at=2026-12-24T00:18:01+00:00",
-   "FTMO": "MEASURED FTMO_ALLOCATOR.json generated_at=2026-12-24T00:20:34+00:00"
+   "E8": "MEASURED E8_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T05:46:55+00:00",
+   "FTMO": "MEASURED FTMO_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T05:46:00+00:00"
   }
  },
  "accounts": {
   "E8": {
    "name": "E8",
    "currency": "USD",
-   "daily_limit_frac_of_start": 0.025,
-   "max_room_frac_of_start": 0.13974,
-   "state_basis": "MEASURED E8_EXEC.json at=2026-12-24T00:20:16+00:00"
+   "daily_limit_frac_of_start": 0.02529,
+   "max_room_frac_of_start": 0.13999,
+   "state_basis": "MEASURED E8_EXEC.json at=2026-12-24T05:45:03+00:00"
   },
   "FTMO": {
    "name": "FTMO",
    "currency": "USD",
-   "daily_limit_frac_of_start": 0.05181,
-   "max_room_frac_of_start": 0.06935,
-   "state_basis": "MEASURED FTMO_ACCOUNT_STATE.json at=2026-12-24T00:20:53+00:00"
+   "daily_limit_frac_of_start": 0.05231,
+   "max_room_frac_of_start": 0.06984,
+   "state_basis": "MEASURED FTMO_ACCOUNT_STATE.json at=2026-12-24T05:50:32+00:00"
   },
   "Fusion": "UNMEASURED"
  },
  "scenarios": {
   "snb_2015_fill_near_close": {
-   "adverse_points_per_leg": 520.88,
+   "adverse_points_per_leg": 523.39,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.24398,
-     "pct_of_daily_limit": 975.9,
-     "pct_of_max_room": 174.6,
+     "loss_frac_of_start": 0.18762,
+     "pct_of_daily_limit": 741.8,
+     "pct_of_max_room": 134.0,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.36099,
-     "pct_of_daily_limit": 696.8,
-     "pct_of_max_room": 520.6,
+     "loss_frac_of_start": 0.31185,
+     "pct_of_daily_limit": 596.2,
+     "pct_of_max_room": 446.5,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -83,20 +83,20 @@
    }
   },
   "snb_2015_fill_at_low": {
-   "adverse_points_per_leg": 1056.24,
+   "adverse_points_per_leg": 1061.32,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.49474,
-     "pct_of_daily_limit": 1978.9,
-     "pct_of_max_room": 354.1,
+     "loss_frac_of_start": 0.38045,
+     "pct_of_daily_limit": 1504.3,
+     "pct_of_max_room": 271.8,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.73201,
-     "pct_of_daily_limit": 1413.0,
-     "pct_of_max_room": 1055.6,
+     "loss_frac_of_start": 0.63237,
+     "pct_of_daily_limit": 1208.9,
+     "pct_of_max_room": 905.4,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -104,20 +104,20 @@
    }
   },
   "flash_crash": {
-   "adverse_points_per_leg": 258.27,
+   "adverse_points_per_leg": 262.0,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.12097,
-     "pct_of_daily_limit": 483.9,
-     "pct_of_max_room": 86.6,
+     "loss_frac_of_start": 0.09392,
+     "pct_of_daily_limit": 371.4,
+     "pct_of_max_room": 67.1,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.17899,
-     "pct_of_daily_limit": 345.5,
-     "pct_of_max_room": 258.1,
+     "loss_frac_of_start": 0.15611,
+     "pct_of_daily_limit": 298.4,
+     "pct_of_max_room": 223.5,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -125,22 +125,22 @@
    }
   },
   "weekend_gap": {
-   "adverse_points_per_leg": 110.64,
+   "adverse_points_per_leg": 111.05,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.05182,
-     "pct_of_daily_limit": 207.3,
-     "pct_of_max_room": 37.1,
+     "loss_frac_of_start": 0.03981,
+     "pct_of_daily_limit": 157.4,
+     "pct_of_max_room": 28.4,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.07668,
-     "pct_of_daily_limit": 148.0,
-     "pct_of_max_room": 110.6,
-     "verdict_vs_full_room": "BREACH_MAX",
-     "verdict_vs_current_room": "BREACH_MAX"
+     "loss_frac_of_start": 0.06617,
+     "pct_of_daily_limit": 126.5,
+     "pct_of_max_room": 94.7,
+     "verdict_vs_full_room": "BREACH_DAILY",
+     "verdict_vs_current_room": "BREACH_DAILY"
     },
     "Fusion": "UNMEASURED"
    }
@@ -151,16 +151,16 @@
    "n_legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.06409,
-     "pct_of_daily_limit": 256.4,
-     "pct_of_max_room": 45.9,
+     "loss_frac_of_start": 0.04905,
+     "pct_of_daily_limit": 193.9,
+     "pct_of_max_room": 35.0,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.09483,
-     "pct_of_daily_limit": 183.0,
-     "pct_of_max_room": 136.7,
+     "loss_frac_of_start": 0.08153,
+     "pct_of_daily_limit": 155.9,
+     "pct_of_max_room": 116.7,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -173,16 +173,16 @@
    "n_legs": 1,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.03321,
-     "pct_of_daily_limit": 132.8,
-     "pct_of_max_room": 23.8,
+     "loss_frac_of_start": 0.02542,
+     "pct_of_daily_limit": 100.5,
+     "pct_of_max_room": 18.2,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.04914,
-     "pct_of_daily_limit": 94.9,
-     "pct_of_max_room": 70.9,
+     "loss_frac_of_start": 0.04225,
+     "pct_of_daily_limit": 80.8,
+     "pct_of_max_room": 60.5,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
      "verdict_vs_current_room": "SURVIVES_FULL_ROOM"
     },
@@ -192,29 +192,29 @@
  },
  "breakeven": {
   "E8": {
-   "adverse_points_per_leg_to_daily": 53.37,
-   "adverse_points_per_leg_to_max": 298.33,
-   "as_pct_of_price_to_daily": 1.476
+   "adverse_points_per_leg_to_daily": 70.55,
+   "adverse_points_per_leg_to_max": 390.53,
+   "as_pct_of_price_to_daily": 1.941
   },
   "FTMO": {
-   "adverse_points_per_leg_to_daily": 74.75,
-   "adverse_points_per_leg_to_max": 100.06,
-   "as_pct_of_price_to_daily": 2.067
+   "adverse_points_per_leg_to_daily": 87.79,
+   "adverse_points_per_leg_to_max": 117.22,
+   "as_pct_of_price_to_daily": 2.415
   },
   "Fusion": "UNMEASURED"
  },
  "replay_summary": {
   "replay_worst_day_oco_fail": {
-   "days": 1871,
+   "days": 1869,
    "worst_day_r": -6.54,
    "p01_day_r": -5.67,
-   "mean_day_r": -0.5557
+   "mean_day_r": -0.5562
   },
   "replay_worst_day_oco": {
-   "days": 1871,
+   "days": 1869,
    "worst_day_r": -3.389,
    "p01_day_r": -2.925,
-   "mean_day_r": -0.3924
+   "mean_day_r": -0.3927
   }
  }
 }

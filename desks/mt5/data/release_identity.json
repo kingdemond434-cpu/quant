@@ -1,24 +1,27 @@
 {
- "ok": true,
- "running_sha": "7d6e93812b1d952a8397535d33b1fced09256d54",
- "release_sha": "6c8105d218c46ef18c8bbd4a89f3e57900fd1dba",
- "reason": "running 7d6e93812b1d is the sealed code 6c8105d218c4 plus seal/state commits only (1 path(s))",
- "age_h": 0.019,
+ "ok": false,
+ "running_sha": "6a99a25273a6203d68810e915f083e0b5559e422",
+ "release_sha": "df5a675a87249792dccb46e88eb4dad47171ed8b",
+ "reason": "running 6a99a25273a6 carries 2 path(s) the sealed release df5a675a8724 never named: ['desks/mt5/side_channels/world_crawler.py', 'tests/data/test_refused_hosts.py']",
+ "age_h": 0.022,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
- "release_id": "8cb835a27e65",
- "changed_paths": [],
+ "release_id": "114dceb516ff",
+ "changed_paths": [
+  "desks/mt5/side_channels/world_crawler.py",
+  "tests/data/test_refused_hosts.py"
+ ],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-24T05:50:18+00:00",
+ "at": "2026-12-24T06:01:00+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
  "allocator_certificate": "d3712b0867502438@2026-12-24T00:43:59.882262+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": true,
- "verdict": "OK"
+ "allows_new_risk": false,
+ "verdict": "REFUSED"
 }
