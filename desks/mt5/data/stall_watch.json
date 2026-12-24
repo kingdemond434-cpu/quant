@@ -1,72 +1,80 @@
 {
-    "state_flow":  "STALLED",
+    "state_flow":  "FLOWING",
     "actions":  [
+                    "STACKED universal_gate: killed duplicate pid 16028 (kept oldest 8336)",
+                    "STACKED universal_gate: killed duplicate pid 26812 (kept oldest 8336)",
                     "HELD MT5-Hourly: TASK_HOLD marker, left off",
-                    "HELD MT5-MoatSilver: TASK_HOLD marker, left off",
+                    "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
                     "HELD MT5-QQuantGatesCertify: TASK_HOLD marker, left off",
                     "HELD MT5-ResearchSupervisor: TASK_HOLD marker, left off",
-                    "STATE FLOW STALLED: local state is 0.0h old but origin\u0027s newest box-published state is 836.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 4439 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-24T02:11:19.5364759+01:00 DEFER: origin/claude/llm-auto-upgrade-verify-gcjac3 requires canonical adoption (3 inbound commit(s)); publisher will not merge code or hold the git-writer lock through adoption",
-                    "STATE FLOW PAGED: BOX STATE METER SILENT (verdict changed; delivered 1 of  armed)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 4.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 5.0h old -- delivery is broken, the desk is not idle"
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "moat_silver.tree2.25204":  {
+                                                  "cpu":  0.265625,
+                                                  "at":  "2026-12-24T07:55:58.4882180+01:00"
+                                              },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-24T06:45:32.3986006+01:00"
+                                                "at":  "2026-12-24T07:55:58.4882180+01:00"
                                             },
-                  "fail.MT5-Shadow":  {
-                                          "cpu":  15,
-                                          "at":  "2026-12-24T06:45:32.3986006+01:00"
-                                      }
+                  "universal_gate.tree2.8336":  {
+                                                    "cpu":  0.4375,
+                                                    "at":  "2026-12-24T07:55:58.4882180+01:00"
+                                                },
+                  "shadow_cycle.tree2.28860":  {
+                                                   "cpu":  236.328125,
+                                                   "at":  "2026-12-24T07:55:58.4882180+01:00"
+                                               }
               },
     "alerts_line":  null,
-    "free_gb":  147.4,
+    "free_gb":  130.6,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  83936,
+                   "free_phys_mb":  38204,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  5344,
-                                          "name":  "ticks_unique.py",
-                                          "commit_mb":  1786,
-                                          "rss_mb":  905
+                                          "pid":  21360,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  7312,
+                                          "rss_mb":  6207
                                       },
                                       {
-                                          "pid":  6888,
-                                          "name":  "ticks_unique.py",
-                                          "commit_mb":  1411,
-                                          "rss_mb":  567
+                                          "pid":  11512,
+                                          "name":  "gh_parts.py",
+                                          "commit_mb":  4695,
+                                          "rss_mb":  4622
                                       },
                                       {
-                                          "pid":  4132,
-                                          "name":  "pt.py",
-                                          "commit_mb":  1395,
-                                          "rss_mb":  247
+                                          "pid":  22268,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3442,
+                                          "rss_mb":  1961
                                       },
                                       {
-                                          "pid":  12552,
-                                          "name":  "test_push_gate.py",
-                                          "commit_mb":  1242,
-                                          "rss_mb":  189
+                                          "pid":  10660,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3362,
+                                          "rss_mb":  1969
                                       },
                                       {
-                                          "pid":  1684,
-                                          "name":  "ticks_unique.py",
-                                          "commit_mb":  1222,
-                                          "rss_mb":  386
+                                          "pid":  28728,
+                                          "name":  "shadow_cycle.py",
+                                          "commit_mb":  3029,
+                                          "rss_mb":  1488
                                       },
                                       {
-                                          "pid":  12504,
-                                          "name":  "ticks_unique.py",
-                                          "commit_mb":  1219,
-                                          "rss_mb":  382
+                                          "pid":  21364,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2778,
+                                          "rss_mb":  1195
                                       }
                                   ],
-                   "free_commit_mb":  233325
+                   "free_commit_mb":  159630
                },
-    "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-24T05:46:38.8323505Z"
+    "state_flow_watch":  "FLOWING",
+    "checked_at":  "2026-12-24T06:57:21.4804554Z"
 }

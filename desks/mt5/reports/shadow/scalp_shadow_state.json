@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:46:47+00:00",
+  "updated_at": "2026-12-24T07:03:56+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
@@ -22,7 +22,7 @@
     "xau_m5_anti_breakout_overlap": {
       "forward_start": "2026-08-22T18:00:00+00:00",
       "first_trade_at": null,
-      "status": "KILL",
+      "status": "STALE_SOURCE",
       "symbol": "XAUUSD",
       "timeframe": "M5",
       "choice": {
@@ -67,19 +67,17 @@
       },
       "forward_t": 1.7367660633923496,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-24T02:20:00+00:00",
+      "last_source_bar": "2026-12-24T05:25:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
-      "source_stale": false,
+      "source_trading_lag_hours": 2.0,
+      "source_stale": true,
       "promotion_authority": true,
-      "note": "Fusion-native forward shadow.",
-      "canonical_identity": "xauusd|anti_donchian_breakout|overlap",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "note": "Fusion-native forward shadow."
     },
     "xau_m5_anti_momentum_ny": {
       "forward_start": "2026-08-22T18:00:00+00:00",
       "first_trade_at": null,
-      "status": "KILL",
+      "status": "STALE_SOURCE",
       "symbol": "XAUUSD",
       "timeframe": "M5",
       "choice": {
@@ -124,14 +122,12 @@
       },
       "forward_t": 0.9409144892746413,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-24T02:20:00+00:00",
+      "last_source_bar": "2026-12-24T05:25:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
-      "source_stale": false,
+      "source_trading_lag_hours": 2.0,
+      "source_stale": true,
       "promotion_authority": true,
-      "note": "Fusion-native forward shadow.",
-      "canonical_identity": "xauusd|anti_three_bar_momentum|new_york",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "note": "Fusion-native forward shadow."
     },
     "xau_m15_anti_breakout": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -146,19 +142,19 @@
         "target_atr": 1.5,
         "max_hold": 6
       },
-      "n": 711,
+      "n": 712,
       "n_historical": 0,
       "days": 124,
       "ledger_append": {
         "mode": "append",
-        "kept": 711,
+        "kept": 712,
         "appended": 0,
         "drift": 703,
         "drift_fields": {
           "r": 703,
           "closed_at": 27,
-          "risk_allocated_r": 1,
-          "depth": 1
+          "depth": 1,
+          "risk_allocated_r": 1
         },
         "derived_not_recorded": 0,
         "recorded_not_derived": 0,
@@ -166,31 +162,29 @@
       },
       "days_active": 124,
       "forward_empty_reason": "",
-      "expectancy_r": 0.03896667589855992,
+      "expectancy_r": 0.039043978779795964,
       "max_drawdown_r": -9.887935426240665,
       "forward_verdict": {
-        "n_eff": 693.55,
-        "n_eff_basis": "acf_adjusted(rho_sum=0.013)",
-        "seq_lower_bound": -0.314266,
+        "n_eff": 694.77,
+        "n_eff_basis": "acf_adjusted(rho_sum=0.012)",
+        "seq_lower_bound": -0.313958,
         "significant": false,
         "independent": true,
-        "reason": "711 trades (n_eff 693.6), 124d, always-valid lower bound -0.3143R > 0",
-        "e_value": 0.0571,
+        "reason": "712 trades (n_eff 694.8), 124d, always-valid lower bound -0.3140R > 0",
+        "e_value": 0.0567,
         "e_crossed_at": null,
-        "e_n": 711,
+        "e_n": 712,
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 2.135281120274388,
+      "forward_t": 2.1425091430567424,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-24T02:00:00+00:00",
+      "last_source_bar": "2026-12-24T05:15:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
+      "source_trading_lag_hours": 2.0,
       "source_stale": false,
       "promotion_authority": true,
-      "note": "Fusion-native forward shadow.",
-      "canonical_identity": "xauusd|anti_donchian_breakout|all",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "note": "Fusion-native forward shadow."
     },
     "xau_m15_anti_momentum": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -205,19 +199,19 @@
         "target_atr": 1.5,
         "max_hold": 6
       },
-      "n": 1155,
+      "n": 1159,
       "n_historical": 0,
       "days": 124,
       "ledger_append": {
         "mode": "append",
-        "kept": 1155,
+        "kept": 1159,
         "appended": 0,
         "drift": 1143,
         "drift_fields": {
           "r": 1143,
           "closed_at": 35,
-          "risk_allocated_r": 4,
-          "depth": 4
+          "depth": 4,
+          "risk_allocated_r": 4
         },
         "derived_not_recorded": 0,
         "recorded_not_derived": 0,
@@ -225,35 +219,31 @@
       },
       "days_active": 124,
       "forward_empty_reason": "",
-      "expectancy_r": 0.003877896319011564,
+      "expectancy_r": 0.00355978652312776,
       "max_drawdown_r": -11.520521181084487,
       "forward_verdict": {
-        "n_eff": 1155.0,
+        "n_eff": 1159.0,
         "n_eff_basis": "acf_adjusted(rho_sum=0.000)",
-        "seq_lower_bound": -0.130109,
+        "seq_lower_bound": -0.130214,
         "significant": false,
         "independent": true,
-        "reason": "1155 trades (n_eff 1155.0), 124d, always-valid lower bound -0.1301R > 0",
-        "e_value": 0.0879,
+        "reason": "1159 trades (n_eff 1159.0), 124d, always-valid lower bound -0.1302R > 0",
+        "e_value": 0.0902,
         "e_crossed_at": null,
-        "e_n": 1155,
+        "e_n": 1159,
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 0.3292056959204829,
+      "forward_t": 0.3028125529359692,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-24T02:00:00+00:00",
+      "last_source_bar": "2026-12-24T05:15:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
+      "source_trading_lag_hours": 2.0,
       "source_stale": false,
       "promotion_authority": true,
-      "note": "Fusion-native forward shadow.",
-      "canonical_identity_why": "row declares no symbol or family, its key has no shape this desk writes, and no other store declares one for its name; recorded so it is auditable later and excluded from the join denominator by declaration rather than by silence",
-      "canonical_identity_declared_at": "2026-12-24T05:46:27+00:00",
-      "canonical_identity": "UNIDENTIFIABLE"
+      "note": "Fusion-native forward shadow."
     }
   },
   "quarantined_candidates": {},
-  "represented_sleeves": 4,
-  "identity_stamped_at": "2026-12-24T05:46:27+00:00"
+  "represented_sleeves": 4
 }

@@ -1,6 +1,6 @@
 ﻿{
-    "at":  "2026-12-24T05:55:13.0232155Z",
-    "verdict":  "ESCALATED",
+    "at":  "2026-12-24T07:00:16.5970944Z",
+    "verdict":  "CLEAR",
     "watchdog_session":  1,
     "gateway_terminal":  [
                              {
@@ -10,13 +10,8 @@
                              }
                          ],
     "twins":  [
-                  {
-                      "pid":  19896,
-                      "session":  0,
-                      "owner":  "NT AUTHORITY\\SYSTEM",
-                      "started_utc":  "2026-12-24T05:55:07.9225579Z"
-                  }
+
               ],
-    "note":  "gateway terminal pid 10464 in session 1; twin left running for an operator",
+    "note":  "one Fusion terminal",
     "action":  "report and escalate only; the watchdog never ends a terminal"
 }
