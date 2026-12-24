@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-24T05:51:47+00:00",
+ "generated_utc": "2026-12-24T07:16:08+00:00",
  "fence": "judge_alive",
  "verdict": "PASS",
  "state": "PASS",
- "why": "heartbeat DONE (phase done, last beat 2026-12-24T02:03:34+00:00); stall record CLEAR",
+ "why": "heartbeat RUNNING (phase plan, last beat 2026-12-24T07:08:42+00:00); stall record CLEAR",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "PASS",
-   "why": "heartbeat DONE (phase done, last beat 2026-12-24T02:03:34+00:00); stall record CLEAR"
+   "why": "heartbeat RUNNING (phase plan, last beat 2026-12-24T07:08:42+00:00); stall record CLEAR"
   },
   {
    "metric": "judge_stop",
    "state": "PASS",
-   "stop_age_h": 5.01,
-   "why": "RESIDENT_STOP has held the judge for 5.0h since 2026-12-24T00:51:21+00:00 (WARN 12h, FAIL 24h): RESIDENT_STOP present: timed stop until 2026-12-24T06:15:00+00:00 (honoured for 5.0h). Delete the file to resume."
+   "stop_age_h": 0.11,
+   "why": "RESIDENT_STOP has held the judge for 0.1h since 2026-12-24T07:09:16+00:00 (WARN 12h, FAIL 24h): RESIDENT_STOP present: HOLD until the file is deleted (honoured for 0.1h). Delete the file to resume."
   }
  ]
 }

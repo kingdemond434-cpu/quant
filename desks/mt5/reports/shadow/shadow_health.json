@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-24T06:56:41+00:00",
-  "configured_sleeves": 8682,
-  "represented_sleeves": 8682,
+  "updated_at": "2026-12-24T07:20:05+00:00",
+  "configured_sleeves": 8686,
+  "represented_sleeves": 8686,
   "certified_sleeves_total": 146,
-  "certified_canon_total": 11011,
+  "certified_canon_total": 11014,
   "certified_excluded": {
     "out_of_focus": {
-      "n": 10865,
+      "n": 10868,
       "why": "unfunded and outside gold, metals, major indices and oil in London and New York (zuck 2026-12-23); research/forward_focus.py"
     }
   },
-  "certified_non_exotic_total": 11011,
+  "certified_non_exotic_total": 11014,
   "clock_rotation": {
-    "at": "2026-12-24T06:54:08+00:00",
-    "n_clocks": 186,
-    "reached_this_pass": 186,
-    "rows_reached": 186,
+    "at": "2026-12-24T07:17:45+00:00",
+    "n_clocks": 188,
+    "reached_this_pass": 188,
+    "rows_reached": 188,
     "pass_complete": true,
     "never_evaluated": 1,
     "budget_s": 600.0,
-    "elapsed_s": 201.5,
+    "elapsed_s": 426.4,
     "est_passes_per_full_rotation": 1,
-    "oldest_age_h": 4.572,
-    "median_age_h": 0.02,
+    "oldest_age_h": 4.966,
+    "median_age_h": 0.04,
     "next_cursor_symbol": null,
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-24T06:05:57.409429+00:00 (110 ranked clocks)",
     "excluded": {
@@ -50,29 +50,29 @@
       "ENROL-GAP": 1
     }
   },
-  "forward_clocks_total": 8682,
+  "forward_clocks_total": 8686,
   "certificate_basis": "reports/UNIVERSAL_SURVIVORS.json exact ten-gate policy",
-  "n_distinct_param_hashes": 2681,
-  "n_mechanisms": 35,
-  "retired_shadow_sleeves": 589,
+  "n_distinct_param_hashes": 2683,
+  "n_mechanisms": 39,
+  "retired_shadow_sleeves": 587,
   "quarantined_uncertified_candidates": 0,
-  "sleeves_with_forward_trades": 6315,
+  "sleeves_with_forward_trades": 6317,
   "zero_trade_clocks": {
-    "count": 2367,
+    "count": 2369,
     "by_status": {
       "ACTIVE": 2,
       "BLOCKED_NO_BARS": 1,
       "HELD_REVIVED_UNCERTIFIED": 6,
       "HELD_SPREAD_UNMEASURED": 15,
-      "IDENTITY_BROKEN": 6,
-      "PROMOTION CANDIDATE": 2337
+      "IDENTITY_BROKEN": 5,
+      "PROMOTION CANDIDATE": 2340
     },
-    "age_measured": 2367,
-    "median_age_days": 2.089,
+    "age_measured": 2369,
+    "median_age_days": 2.105,
     "mature_14d_without_trade": 66,
-    "fresh_attempts": 49,
+    "fresh_attempts": 54,
     "naturally_inactive": 0,
-    "suppressed_or_unproven": 2367,
+    "suppressed_or_unproven": 2369,
     "suppressed_examples": [
       "UNKNOWN",
       "UNKNOWN",
@@ -117,145 +117,147 @@
     ],
     "rule": "zero trades is not automatically a plumbing failure: blocked statuses name a repair; only ACTIVE + fresh attempt + valid bar source + no current error is natural inactivity. An ACTIVE clock older than 14 days is a low-frequency/selection finding routed to forward exploitation; no synthetic or backdated trade is ever created"
   },
-  "evidence_blocked_sleeves": 2367,
+  "evidence_blocked_sleeves": 2369,
   "missing_sleeves": [],
   "errors": {
     "scalp_bar_refresh": "RuntimeError: no MT5 history source: C:/Program Files/Fusion Markets MetaTrader 5/terminal64.exe: initialize failed: (0, '') | C:\\Program Files\\Fusion Markets MetaTrader 5\\terminal64.exe: initialize failed: (0, '')"
   },
-  "seconds": 378.985,
+  "seconds": 590.785,
   "stage_seconds": {
-    "scalp_bar_refresh": 0.1,
-    "external_state_reconcile": 3.1,
-    "legacy_shadow": 223.0,
-    "scalp_shadow": 9.0,
-    "qquant_shadow": 2.8,
-    "exotic_archive": 38.9,
-    "promoter": 95.3
+    "scalp_bar_refresh": 0.0,
+    "external_state_reconcile": 2.4,
+    "legacy_shadow": 448.4,
+    "scalp_shadow": 17.4,
+    "qquant_shadow": 2.6,
+    "exotic_archive": 73.0,
+    "promoter": 0.0
   },
   "engine_profile": {
-    "seconds": 210.9,
-    "rows_timed": 186,
+    "seconds": 442.9,
+    "rows_timed": 188,
     "phase_seconds": {
-      "backtest": 14.9,
-      "before_the_rows": 17.7,
-      "enrolment": 0.3,
-      "fetch": 20.5,
-      "ledger": 30.8,
-      "resolve": 4.6,
-      "save": 32.8,
-      "signals": 60.9
+      "backtest": 31.3,
+      "before_the_rows": 19.1,
+      "enrolment": 2.7,
+      "fetch": 88.9,
+      "ledger": 39.3,
+      "resolve": 13.1,
+      "save": 58.1,
+      "signals": 130.1
     },
     "phase_calls": {
-      "backtest": 172,
-      "fetch": 91,
-      "resolve": 172,
-      "save": 2,
-      "signals": 172
+      "backtest": 174,
+      "fetch": 92,
+      "resolve": 174,
+      "save": 5,
+      "signals": 174
     },
     "reused": {},
     "family_seconds": {
-      "exogenous_conditioner": 30.5,
-      "session_range_breakout": 29.8,
-      "clock_transition": 21.9,
-      "formula": 12.6,
-      "cross_asset_residual": 12.2,
-      "jump": 10.1,
-      "ensemble": 9.2,
-      "entry_conditioned": 7.9,
-      "volume_spike": 6.3,
-      "triangle": 6.1,
-      "correlation_regime": 5.2,
-      "event_reaction": 5.0,
-      "trend_break_sma": 4.3,
-      "mass_screen_clock": 4.1,
-      "stop_cluster_cascade": 3.4,
-      "overnight_gap_decay": 2.9,
-      "style_premia": 2.9,
-      "usd_session_shock": 2.7,
-      "mean_reversion_bollinger": 2.3,
-      "mean_reversion_rsi": 2.3,
-      "session_exit_overlay": 1.7,
-      "macro_conditional": 1.6,
-      "lead_lag": 1.6,
-      "cross_sectional_class_momentum": 1.5,
-      "joint_genome": 1.4,
-      "ny_opening_candle": 1.1,
-      "carry": 1.0,
-      "mass_screen_lead": 0.7,
-      "relative_value": 0.6,
+      "clock_transition": 75.9,
+      "session_range_breakout": 40.0,
+      "formula": 39.8,
+      "entry_conditioned": 27.8,
+      "jump": 23.2,
+      "volume_spike": 21.6,
+      "usd_session_shock": 21.5,
+      "ensemble": 17.1,
+      "cross_asset_residual": 15.6,
+      "event_reaction": 14.9,
+      "relative_value": 14.1,
+      "overnight_gap_decay": 12.6,
+      "trend_break_sma": 12.4,
+      "carry": 11.0,
+      "correlation_regime": 9.7,
+      "triangle": 7.6,
+      "style_premia": 7.6,
+      "exogenous_conditioner": 6.7,
+      "mass_screen_clock": 6.3,
+      "stop_cluster_cascade": 5.6,
+      "trend_break_noise": 4.4,
+      "mean_reversion_rsi": 3.8,
+      "mean_reversion_bollinger": 3.5,
+      "lead_lag": 3.5,
+      "trend_ma_cross": 3.1,
+      "session_exit_overlay": 2.3,
+      "ny_opening_candle": 2.3,
+      "mass_screen_lead": 1.9,
+      "macro_conditional": 1.8,
+      "joint_genome": 1.8,
+      "cross_sectional_class_momentum": 1.3,
+      "carry_risk_off": 0.2,
       "turn_of_month": 0.1,
-      "carry_risk_off": 0.0,
       "retail_overlap_reversal": 0.0
     },
     "chart_seconds": {
-      "H1": 65.6,
-      "M30": 42.0,
-      "M15": 36.7,
-      "H4": 31.4,
-      "M5": 9.0,
-      "M1": 8.2,
-      "D1": 0.0
+      "H1": 187.1,
+      "M30": 104.3,
+      "M15": 64.7,
+      "M5": 24.9,
+      "M1": 20.1,
+      "H4": 19.7,
+      "D1": 0.2
     },
     "slowest_rows": [
       {
-        "key": "XAUAUD.exogenous_conditioner.asia@H4#lag_hours=24_session=london_side_when_high=1_signal=value_source=ks_bis_policy_rates__policy_rate_US_threshold=1.0_transform=level_z",
-        "seconds": 28.11
+        "key": "XAUUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1",
+        "seconds": 27.9
       },
       {
         "key": "EURCHF.ensemble.asia@M30#hold_bars=12_members=[{'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=79c92792aa23d9bc', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6056b1c689844a47', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['decay', 'spread', 12], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=050f3252434ab473', 'sharpe': 0.2107}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=e3afd8baf1c7003b', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=96077f66ef5330a3', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=02a130abf24c0b3a', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=5706b4f8f132404a', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6e1609299a9f76e7', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=92874672324c0380', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=a53eedef818f3ca1', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=c13459f4f084e890', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=30694ca7a22bf540', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=3175a6097d785c81', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=49a9a96547df0067', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'mass_screen_clock', 'params': {'atr_n': 20, 'cond_feat': '', 'cond_hi': 1e+300, 'cond_lo': -1e+300, 'direction': -1, 'feat': '', 'gv': 1, 'hold': 2, 'hour': 21, 'leader': '', 'op': 'gt', 'stop_atr': 2.5, 'thr': 0.0, 'weekday': 0}, 'cell': 'GBPCAD.mass_screen_clock.p=f0b3e02916f98b97', 'sharpe': 0.1833}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=2d13954f8826c160', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9fa9e7c5c93564a0', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['ts_backfill', ['std', 'spread', 12], 3], 'hold_bars': 64, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=984ac056d8cf0309', 'sharpe': 0.1751}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9c4c89ddfecd2512', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=f6beabd0b6869252', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=812150eb7e693724', 'sharpe': 0.1746}]_session=asia_threshold=0.5_weights=[0.055669, 0.055669, 0.044519, 0.044322, 0.044322, 0.044322, 0.057431, 0.057431, 0.046513, 0.046513, 0.046513, 0.044322, 0.044322, 0.044322, 0.018304, 0.057431, 0.057431, 0.042427, 0.049406, 0.049406, 0.049406]",
-        "seconds": 9.25
+        "seconds": 17.08
       },
       {
-        "key": "GER40.jump.continuous@M15#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_representation=macro_session=ny",
-        "seconds": 7.65
+        "key": "NAS100.relative_value.continuous#conditioner=alt:cot_nasdaq:legacy_noncomm_net_oi_pct:gt:0.5_peer_symbol=USDX_regime=low_vol_representation=positioning_session=ny",
+        "seconds": 14.11
       },
       {
-        "key": "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
-        "seconds": 6.63
+        "key": "US30.volume_spike.continuous@M30#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5_representation=cross_asset_session=london",
+        "seconds": 13.58
       },
       {
-        "key": "GBPNZD.triangle.asia@M30#conditioner=alt:cz_season_GBPNZD:season_pct:gt:0.5_leg_b_symbol=GBPUSD_leg_c_symbol=NZDUSD_representation=seasonality_session=ny_sign_b=1_sign_c=-1",
-        "seconds": 6.06
+        "key": "XCUUSD.usd_session_shock.continuous@M30#conditioner=alt:xfer_policy_vs_duration_lev:x_pct:gt:0.5_fx=USDX_representation=cross_asset_session=ny",
+        "seconds": 10.76
+      },
+      {
+        "key": "XPTUSD.carry.continuous@H4#entry_timing=delayed_execution_style=market_session=london",
+        "seconds": 9.78
+      },
+      {
+        "key": "GBPUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23",
+        "seconds": 9.12
+      },
+      {
+        "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=cash_equity_close_lead_bars=2_mode=out_of_stamp_hour=23",
+        "seconds": 8.67
       },
       {
         "key": "NAS100.event_reaction.continuous#atr_n=20_cooldown_bars=1_hold_bars=1_mode=fade_representation=microstructure_rr=1.5_session=ny_side=1_stop_atr=2.0_ttl_bars=2",
-        "seconds": 4.16
+        "seconds": 8.63
       },
       {
-        "key": "XAGEUR.volume_spike.continuous@M5#conditioner=alt:cz_season_XAGEUR:season_pct:gt:0.5_session=ny",
-        "seconds": 3.5
+        "key": "GER40.jump.continuous@M15#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_representation=macro_session=ny",
+        "seconds": 8.31
       },
       {
-        "key": "XAGUSD.stop_cluster_cascade.continuous#asia_end_h=8_atr_n=14_buffer_atr=0.1_hold_bars=8_k_swing=3_max_dist_atr=0.5_min_confluence=2_momentum_atr=0.4_n_swings=12_regime=low_vol_rr=2.0_session=ldn_ny_stop_atr=1.2_tol_atr=0.2",
-        "seconds": 3.41
+        "key": "XPDUSD.cross_asset_residual.continuous@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=london_side_mode=revert_ttl_bars=72",
+        "seconds": 8.23
       },
       {
-        "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=576",
-        "seconds": 2.51
+        "key": "UK100.entry_conditioned.continuous#base_family=spread_state_base_params={'hold_bars': 4, 'min_move_atr': 0.5, 'mode': 'spike_reversion', 'spike_pct': 0.98}_cond_lookback_d=5_cond_sign=1_cond_symbol=XAUUSD_session=london_side_mode=revert_symbol=EURCHF",
+        "seconds": 8.18
       },
       {
-        "key": "XPTUSD.mean_reversion_bollinger.continuous@M1#atr_n=20_bb_k=2.0_bb_n=20_conditioner=alt:cz_event_US:intensity_pct:gt:0.5_rr=1.8_session=ny_ttl_bars=12",
-        "seconds": 2.35
+        "key": "XPDUSD.usd_session_shock.continuous#conditioner=alt:xfer_policy_vs_duration_lev:x_pct:gt:0.5_fx=XAUUSD_session=ny",
+        "seconds": 8.12
       },
       {
-        "key": "XAGUSD.mean_reversion_rsi.continuous@M1#oversold=15_representation=price_only_session=london",
-        "seconds": 2.34
-      },
-      {
-        "key": "NAS100.trend_break_sma.asia@M5#atr=wilder_exit=trail_session=ny",
-        "seconds": 2.19
+        "key": "JPN225.jump.continuous@M1#selector=ny_session=london",
+        "seconds": 8.02
       },
       {
         "key": "NAS100.trend_break_sma.asia@M5#exit=close_session=ny",
-        "seconds": 2.06
-      },
-      {
-        "key": "XAUUSD.asia#rr=2.5_wait_bars=8",
-        "seconds": 1.88
-      },
-      {
-        "key": "US2000.formula.continuous@M1#atr_n=40_entry_z=1.5_expr=['zscore', ['delay', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=london_side_mode=follow_stop_atr=2.0",
-        "seconds": 1.79
+        "seconds": 7.72
       }
     ]
   },

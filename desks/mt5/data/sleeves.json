@@ -210972,13 +210972,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'gbpnzd|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'gbpnzd|asia' prices 'usd_session_shock', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpnzd.overnight_gap_decay.asia@m15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128', 'gbpnzd|overnight_gap_decay|asia', 'gbpnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpnzd.overnight_gap_decay.asia@m15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128', 'gbpnzd|overnight_gap_decay|asia', 'gbpnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-09T05:52:47+00:00",
@@ -211001,14 +211001,14 @@
       "exec": "family_market",
       "admit_streak": 0,
       "admit_scan": "2026-12-23T23:43:31.709249+00:00",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpnzd|asia' prices 'usd_session_shock', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-24T06:55:31+00:00",
+      "current_standby_reason": "no allocator row answers to any of ['gbpnzd.overnight_gap_decay.asia@m15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128', 'gbpnzd|overnight_gap_decay|asia', 'gbpnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-24T07:05:24+00:00",
       "cell_id": null,
       "cert_key": null,
       "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
       "canonical_identity": "gbpnzd|overnight_gap_decay|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "XAUUSD.asia#session=asia_vol_filter=high",
@@ -725834,6 +725834,87 @@
       "excluded_at": "2026-12-24T06:27:11+00:00",
       "excluded_class": "clock_broken",
       "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+    },
+    {
+      "name": "XTIUSD.trend_ma_cross.asia@H4#fast_ema=9_session=london_slow_ema=10",
+      "symbol": "XTIUSD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['xtiusd.trend_ma_cross.asia@h4#fast_ema=9_session=london_slow_ema=10', 'xtiusd|trend_ma_cross|asia', 'xtiusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['xtiusd.trend_ma_cross.asia@h4#fast_ema=9_session=london_slow_ema=10', 'xtiusd|trend_ma_cross|asia', 'xtiusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-24T07:05:19+00:00",
+      "shadow_exp": 0.0,
+      "family": "trend_ma_cross",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "XTIUSD.trend_ma_cross.asia@H4#fast_ema=9_session=london_slow_ema=10",
+      "sleeve_id": "0334335624d656e7013f",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "fast_ema": 9,
+        "slow_ema": 10,
+        "timeframe": "H4",
+        "session": "london"
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['xtiusd.trend_ma_cross.asia@h4#fast_ema=9_session=london_slow_ema=10', 'xtiusd|trend_ma_cross|asia', 'xtiusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-24T07:05:24+00:00",
+      "cell_id": "XTIUSD@H4.trend_ma_cross.p=c7a5efc1315d5c1d",
+      "cert_key": "external.XTIUSD@H4.trend_ma_cross.p=c7a5efc1315d5c1d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
+    },
+    {
+      "name": "NAS100.trend_break_noise.asia@M5#session=ny_side=1",
+      "symbol": "NAS100",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'nas100|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'nas100|asia' prices 'mass_screen_lead', not 'trend_break_noise'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-24T07:05:21+00:00",
+      "shadow_exp": 0.0,
+      "family": "trend_break_noise",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NAS100.trend_break_noise.asia@M5#session=ny_side=1",
+      "sleeve_id": "70a4370b1818bb1d2fa6",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "side": 1,
+        "timeframe": "M5",
+        "session": "ny"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nas100|asia' prices 'mass_screen_lead', not 'trend_break_noise'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-24T07:05:24+00:00",
+      "cell_id": "NAS100@M5.trend_break_noise.p=db8cab2fb495d38c",
+      "cert_key": "external.NAS100@M5.trend_break_noise.p=db8cab2fb495d38c",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
     }
   ]
 }

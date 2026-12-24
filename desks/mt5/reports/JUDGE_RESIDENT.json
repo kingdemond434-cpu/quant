@@ -1,84 +1,28 @@
 {
- "pid": 4784,
- "started_utc": "2026-12-24T06:11:07+00:00",
+ "pid": 18464,
+ "started_utc": "2026-12-24T07:19:45+00:00",
  "task_limit_s": 0.0,
- "sweeps": 1,
+ "sweeps": 0,
  "failures": 0,
  "lane_held": 0,
  "hung_kills": 10,
- "busy_seconds": 2863.7,
- "status": "SWEEPING",
+ "busy_seconds": 0.0,
+ "status": "STOPPED",
  "longest_sweep_s": 305023.5,
  "consecutive_hangs": 0,
- "sweep_started_utc": "2026-12-24T06:58:51+00:00",
- "hang_limit_s": 64800.0,
- "last_rc": 0,
- "last_sweep_s": 2863.7,
- "uptime_s": 2864.3,
- "last_sweep_ended_utc": "2026-12-24T06:58:51+00:00",
- "heartbeat_utc": "2026-12-24T07:05:11+00:00",
- "sweep_phase": {
-  "pid": 25636,
-  "sweep_started_utc": "2026-12-24T06:59:03+00:00",
-  "phases": {},
-  "phase": "plan",
-  "phase_started_utc": "2026-12-24T06:59:03+00:00",
-  "plan_steps": {
-   "lane_and_docket": 144.8,
-   "docket_grouping": 0.0
-  },
-  "plan_step": "gate0",
-  "plan_step_started_utc": "2026-12-24T07:01:28+00:00",
-  "wall_profile": {
-   "every_s": 10.0,
-   "depth": 6,
-   "authority": "report_only",
-   "phases": {
-    "plan": {
-     "samples": 36,
-     "top": [
-      {
-       "stack": "algorithms.py:factorize_array:595 < base.py:factorize:1486 < datetimelike.py:factorize:2356 < algorithms.py:factorize:779 < base.py:factorize:1199 < algorithms.py:factorize:763",
-       "n": 4,
-       "share": 0.111
-      },
-      {
-       "stack": "judge_plan_bank.py:_write:85 < judge_plan_bank.py:load:167 < external_gauntlet.py:_plan_bank_load:1752 < external_gauntlet.py:main:5048 < external_gauntlet.py:run_sharded:7376 < run_sharded_gauntlet.py:_sweep_logged:4809",
-       "n": 3,
-       "share": 0.083
-      },
-      {
-       "stack": "job_lock.py:_median_free:925 < job_lock.py:exclusive_job:946 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:7365 < run_sharded_gauntlet.py:_sweep_logged:4809 < run_sharded_gauntlet.py:_sweep_once:4530",
-       "n": 2,
-       "share": 0.056
-      },
-      {
-       "stack": "<frozen abc>:__new__:107 < _model_construction.py:__new__:156 < gate.py:<module>:71 < <frozen importlib._bootstrap>:_call_with_frames_removed:491 < <frozen importlib._bootstrap_external>:exec_module:762 < <frozen importlib._bootstrap>:_load_unlocked:938",
-       "n": 1,
-       "share": 0.028
-      },
-      {
-       "stack": "<frozen importlib._bootstrap_external>:_path_join:109 < <frozen importlib._bootstrap_external>:cache_from_source:310 < <frozen importlib._bootstrap_external>:get_code:843 < <frozen importlib._bootstrap_external>:exec_module:758 < <frozen importlib._bootstrap>:_load_unlocked:938 < <frozen importlib._",
-       "n": 1,
-       "share": 0.028
-      }
-     ],
-     "process": {
-      "cpu_s": 87.2,
-      "page_faults": 7749098.0,
-      "read_bytes": 1253711770.0,
-      "write_bytes": 105089309.0,
-      "sampled_s": 350.0,
-      "rss_mb_max": 1553.5,
-      "cpu_share_of_wall": 0.249
-     }
-    }
-   }
-  },
-  "plan_counts": {
-   "docket_rows": 3754968,
-   "unique_cells": 247315
-  },
-  "plan_last_marker": "Unique cells to evaluate: 247315"
- }
+ "why": "RESIDENT_STOP present: HOLD until the file is deleted (honoured for 0.2h)",
+ "stop": {
+  "stopped": true,
+  "basis": "hold",
+  "first_honoured_epoch": 1798096156.108,
+  "ino": 1970324846349078,
+  "born": 1798095576.3188486,
+  "first_honoured_utc": "2026-12-24T07:09:16+00:00",
+  "stop_age_s": 633.9,
+  "text": "publish slot of 24 Dec: landing the closed-hour look-ahead fix and what waits wi",
+  "why": "RESIDENT_STOP present: HOLD until the file is deleted (honoured for 0.2h)"
+ },
+ "stop_age_s": 633.9,
+ "uptime_s": 4.8,
+ "heartbeat_utc": "2026-12-24T07:19:49+00:00"
 }
