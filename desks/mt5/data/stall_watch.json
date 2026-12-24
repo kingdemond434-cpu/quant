@@ -1,74 +1,88 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "FAILING MT5-Hourly: last result -2147020576, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
                     "DISABLED MT5-UniversalGate: re-enabled",
-                    "DISABLED MT5-QQuantGatesCertify: re-enabled",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
-                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 833.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 4354 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T23:25:29.8365858+01:00 DEFER: origin/claude/llm-auto-upgrade-verify-gcjac3 requires canonical adoption (1 inbound commit(s)); publisher will not merge code or hold the git-writer lock through adoption"
+                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 835.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 4374 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-24T01:19:05.1356049+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
+                    "FEED LAG: 2 CLOCKED symbol(s) \u003e6h stale: GBPCAD,XAUAUD",
+                    "FEED LAG fixer: re-selected 2 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "fail.MT5-MoatRecorder":  {
-                                                "cpu":  -2147020576,
-                                                "at":  "2026-12-24T00:26:58.1019934+01:00"
-                                            },
-                  "fail.MT5-Shadow":  {
-                                          "cpu":  -2147020576,
-                                          "at":  "2026-12-24T00:26:58.1019934+01:00"
-                                      },
                   "fail.MT5-Hourly":  {
                                           "cpu":  -2147020576,
-                                          "at":  "2026-12-24T00:26:58.1019934+01:00"
-                                      }
+                                          "at":  "2026-12-24T01:31:18.7716815+01:00"
+                                      },
+                  "external_gauntlet.tree2.4876":  {
+                                                       "cpu":  1737.78125,
+                                                       "at":  "2026-12-24T01:31:18.7716815+01:00"
+                                                   },
+                  "qquant_gates.tree2.10404":  {
+                                                   "cpu":  1015.953125,
+                                                   "at":  "2026-12-24T01:31:18.7716815+01:00"
+                                               },
+                  "shadow_cycle.tree2.31432":  {
+                                                   "cpu":  20.796875,
+                                                   "at":  "2026-12-24T01:31:18.7716815+01:00"
+                                               },
+                  "moat_silver.tree2.24116":  {
+                                                  "cpu":  1.046875,
+                                                  "at":  "2026-12-24T01:31:18.7716815+01:00"
+                                              }
               },
     "alerts_line":  null,
-    "free_gb":  164.3,
+    "free_gb":  174,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  86132,
+                   "free_phys_mb":  40112,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
+                                          "pid":  27836,
+                                          "name":  "python.exe",
+                                          "commit_mb":  4486,
+                                          "rss_mb":  3181
+                                      },
+                                      {
                                           "pid":  7224,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  1713,
-                                          "rss_mb":  659
+                                          "commit_mb":  4225,
+                                          "rss_mb":  3114
                                       },
                                       {
-                                          "pid":  7948,
-                                          "name":  "allocator_evolution.py",
-                                          "commit_mb":  1444,
-                                          "rss_mb":  260
+                                          "pid":  3316,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3672,
+                                          "rss_mb":  2373
                                       },
                                       {
-                                          "pid":  11956,
-                                          "name":  "promoter.py",
-                                          "commit_mb":  1363,
-                                          "rss_mb":  840
+                                          "pid":  21436,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3590,
+                                          "rss_mb":  2154
                                       },
                                       {
-                                          "pid":  12612,
-                                          "name":  "judge_lookahead.py",
-                                          "commit_mb":  1272,
-                                          "rss_mb":  219
+                                          "pid":  26760,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3371,
+                                          "rss_mb":  1809
                                       },
                                       {
-                                          "pid":  14244,
-                                          "name":  "build_zentech_state.py",
-                                          "commit_mb":  1005,
-                                          "rss_mb":  471
-                                      },
-                                      {
-                                          "pid":  13572,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  927,
-                                          "rss_mb":  878
+                                          "pid":  10564,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3321,
+                                          "rss_mb":  1787
                                       }
                                   ],
-                   "free_commit_mb":  234997
+                   "free_commit_mb":  139153
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T23:28:57.8206037Z"
+    "checked_at":  "2026-12-24T00:39:37.6760017Z"
 }

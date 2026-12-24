@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-24T00:04:19+00:00",
+  "at": "2026-12-24T01:00:11+00:00",
   "status": "RED",
   "red": [
-    "CI_QUEUED #1368: a check queued 50127 min on b41ca6bff",
-    "CI_QUEUED #1363: a check queued 50430 min on a1824911c",
-    "CI_QUEUED #1360: a check queued 50093 min on 36f3b291c",
-    "SIGN_TRAIN_STALE: the sign train last beat 1544.1 min ago",
+    "CI_QUEUED #1368: a check queued 50183 min on b41ca6bff",
+    "CI_QUEUED #1363: a check queued 50486 min on a1824911c",
+    "CI_QUEUED #1360: a check queued 50149 min on 36f3b291c",
+    "SIGN_TRAIN_STALE: the sign train last beat 1600.0 min ago",
     "SIGN_TRAIN_FAILING: 6000 runs in a row failed",
-    "WATCH_PARTIAL: 111 ready, CLEARed or queued PR(s) unread inside the budget (#133, #166, #192, #204, #232, #246, #258, #260)"
+    "WATCH_PARTIAL: 107 ready, CLEARed or queued PR(s) unread inside the budget (#133, #166, #192, #204, #232, #246, #258, #260)"
   ],
   "queue": {
     "queued_runs": 0,
@@ -17,20 +17,20 @@
     "superseded_run_ids": []
   },
   "reviewer": {
-    "fails": 4,
+    "fails": 8,
     "cleared_fails": [],
     "fp_rate": 0.0
   },
   "sweep": {
-    "at": "2026-12-24T00:04:05.3323141Z",
-    "age_min": 0.2,
+    "at": "2026-12-24T01:00:11.0169547Z",
+    "age_min": 0.0,
     "rc": 3,
     "note": "gh not logged in",
     "mutex_held_runs": 0
   },
   "sign_train": {
     "at": "2026-12-22T22:20:13.8452123Z",
-    "age_min": 1544.1,
+    "age_min": 1600.0,
     "rc": 1,
     "note": "FAILED: no desk Python at C:\\opt\\quant\\.venv\\Scripts\\python.exe",
     "fail_runs": 6000,
@@ -39,11 +39,11 @@
     "waiting_min": null
   },
   "live": {
-    "last_code_commit": "9605de4ab",
-    "last_code_at": "2026-12-23T23:45:37Z",
-    "hours_since_code": 0.31,
+    "last_code_commit": "c89e49ed6",
+    "last_code_at": "2026-12-24T00:47:24Z",
+    "hours_since_code": 0.21,
     "last_merge_at": "2026-11-19T04:54:50Z",
-    "hours_since_merge": 835.16
+    "hours_since_merge": 836.09
   },
   "prs": [
     {
@@ -53,7 +53,7 @@
       "queued_checks": [
         "gate"
       ],
-      "oldest_queued_min": 50429.9,
+      "oldest_queued_min": 50485.7,
       "clear_at": null,
       "clear_age_h": null,
       "review": "failure",
@@ -70,7 +70,7 @@
         "replay-shadow",
         "risk-invariants"
       ],
-      "oldest_queued_min": 50127.0,
+      "oldest_queued_min": 50182.8,
       "clear_at": null,
       "clear_age_h": null,
       "review": null,
@@ -86,7 +86,7 @@
         "mt5-money-path",
         "quality"
       ],
-      "oldest_queued_min": 50093.4,
+      "oldest_queued_min": 50149.3,
       "clear_at": null,
       "clear_age_h": null,
       "review": "cancelled",
@@ -281,7 +281,7 @@
       "oldest_queued_min": null,
       "clear_at": null,
       "clear_age_h": null,
-      "review": null,
+      "review": "failure",
       "gating_green": false,
       "green_since": null
     },
@@ -293,7 +293,7 @@
       "oldest_queued_min": null,
       "clear_at": null,
       "clear_age_h": null,
-      "review": null,
+      "review": "failure",
       "gating_green": false,
       "green_since": null
     },
@@ -305,7 +305,7 @@
       "oldest_queued_min": null,
       "clear_at": null,
       "clear_age_h": null,
-      "review": null,
+      "review": "failure",
       "gating_green": false,
       "green_since": null
     },
@@ -317,7 +317,7 @@
       "oldest_queued_min": null,
       "clear_at": null,
       "clear_age_h": null,
-      "review": null,
+      "review": "failure",
       "gating_green": false,
       "green_since": null
     },
@@ -7494,8 +7494,8 @@
   },
   "coverage": {
     "open_prs": 619,
-    "checks_read": 7,
-    "unread": 612,
+    "checks_read": 11,
+    "unread": 608,
     "priority_unread": [
       133,
       166,

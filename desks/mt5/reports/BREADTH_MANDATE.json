@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T14:30:59+00:00",
+ "generated_utc": "2026-12-24T00:41:17+00:00",
  "law": "BREADTH IS MANDATORY. Every empty alpha cluster must receive at least 3 cells per sweep. ATTEMPTED AND FAILED is a measurement and is fine; NEVER ATTEMPTED is a defect. n_eff ratchets UP only.",
  "why_the_existing_floors_miss_it": "the bandit floors EXPLORATION at 40% of compute, and exploration inside an OCCUPIED cluster is still exploration -- a sweep can satisfy the floor entirely on its four-hundredth session-liquidity variant while eleven clusters get nothing. And bandit.breadth_credit prices new_mechanism at 1.2491 against combine_survivors at 0.8295, a 1.5x spread that cannot outbid a 3x declared cost difference.",
  "declared_clusters": 15,
@@ -23,21 +23,21 @@
   "volatility_transition"
  ],
  "cluster_cell_counts": {
-  "crisis_drawdown": 35466,
-  "cross_sectional_fx": 101156,
-  "cross_asset_lead_lag": 91421,
-  "UNCLASSIFIED": 1837484,
-  "macro_rates": 45960,
-  "session_liquidity": 270538,
-  "relative_value": 672538,
-  "event_surprise": 10879,
-  "fixing_roll_calendar": 53122,
-  "trend": 92824,
-  "volatility_transition": 148425,
-  "mean_reversion": 70736,
-  "positioning_flow": 1614
+  "crisis_drawdown": 38808,
+  "cross_sectional_fx": 104651,
+  "cross_asset_lead_lag": 95754,
+  "UNCLASSIFIED": 2030551,
+  "fixing_roll_calendar": 55409,
+  "macro_rates": 44450,
+  "session_liquidity": 281122,
+  "relative_value": 741280,
+  "event_surprise": 10380,
+  "trend": 97370,
+  "volatility_transition": 166780,
+  "mean_reversion": 73141,
+  "positioning_flow": 5099
  },
- "counts_basis": "3432163 docket cell(s) classified",
+ "counts_basis": "3744795 docket cell(s) classified",
  "min_cells_per_empty_cluster": 3,
  "census": {
   "ATTEMPTED": 4,
@@ -64,7 +64,7 @@
   }
  ],
  "ratchet": {
-  "n_eff": 2.704,
+  "n_eff": 2.97,
   "floor": null,
   "status": "FLOOR_SET",
   "why": "first measurement becomes the floor"
@@ -72,15 +72,15 @@
  "clusters": [
   {
    "cluster": "crisis_drawdown",
-   "cells_in_docket": 35466,
+   "cells_in_docket": 38808,
    "verdict": "ATTEMPTED",
-   "why": "35466 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "38808 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   },
   {
    "cluster": "event_surprise",
-   "cells_in_docket": 10879,
+   "cells_in_docket": 10380,
    "verdict": "ATTEMPTED",
-   "why": "10879 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "10380 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   },
   {
    "cluster": "execution_entry",
@@ -102,15 +102,15 @@
   },
   {
    "cluster": "positioning_flow",
-   "cells_in_docket": 1614,
+   "cells_in_docket": 5099,
    "verdict": "ATTEMPTED",
-   "why": "1614 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "5099 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   },
   {
    "cluster": "volatility_transition",
-   "cells_in_docket": 148425,
+   "cells_in_docket": 166780,
    "verdict": "ATTEMPTED",
-   "why": "148425 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "166780 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   }
  ],
  "steer": {
@@ -125,8 +125,8 @@
    "options_implied",
    "positioning_flow",
    "volatility_transition",
-   "cross_sectional_fx",
    "cross_asset_lead_lag",
+   "cross_sectional_fx",
    "trend",
    "fixing_roll_calendar",
    "macro_rates"
@@ -171,44 +171,44 @@
     "marginal_breadth": 1.0
    },
    {
-    "cluster": "cross_sectional_fx",
-    "share_of_book": 0.0001,
-    "marginal_breadth": 0.9999
+    "cluster": "cross_asset_lead_lag",
+    "share_of_book": 0.0004,
+    "marginal_breadth": 0.9996
    },
    {
-    "cluster": "cross_asset_lead_lag",
-    "share_of_book": 0.0002,
-    "marginal_breadth": 0.9998
+    "cluster": "cross_sectional_fx",
+    "share_of_book": 0.0004,
+    "marginal_breadth": 0.9996
    },
    {
     "cluster": "trend",
-    "share_of_book": 0.0009,
-    "marginal_breadth": 0.9991
+    "share_of_book": 0.001,
+    "marginal_breadth": 0.999
    },
    {
     "cluster": "fixing_roll_calendar",
-    "share_of_book": 0.0012,
-    "marginal_breadth": 0.9988
+    "share_of_book": 0.0011,
+    "marginal_breadth": 0.9989
    },
    {
     "cluster": "macro_rates",
-    "share_of_book": 0.0058,
-    "marginal_breadth": 0.9942
+    "share_of_book": 0.0056,
+    "marginal_breadth": 0.9944
    },
    {
     "cluster": "relative_value",
-    "share_of_book": 0.0283,
-    "marginal_breadth": 0.9717
+    "share_of_book": 0.0253,
+    "marginal_breadth": 0.9747
    },
    {
     "cluster": "mean_reversion",
-    "share_of_book": 0.03,
-    "marginal_breadth": 0.97
+    "share_of_book": 0.0317,
+    "marginal_breadth": 0.9683
    },
    {
     "cluster": "session_liquidity",
-    "share_of_book": 0.9271,
-    "marginal_breadth": 0.0729
+    "share_of_book": 0.9252,
+    "marginal_breadth": 0.0748
    }
   ],
   "rule": "generator priority x max(0.05, 1 - payer share of the live book); research ordering only, no allocator reads it"

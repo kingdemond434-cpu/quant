@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-23T23:52:26.819946+00:00",
- "live_sha": "dbfe21021c620aad6ee9330abe4d33d2944ed239",
- "code_sha": "dbfe21021c620aad6ee9330abe4d33d2944ed239",
- "parent_sha": "ffb04a5d2bda4111f3af09c361af8cfc7a4d8ed7",
- "tree_sha": "3e9fe3e64761280cdda3ee465fc77b0caeb90bf0",
+ "generated_utc": "2026-12-24T01:11:33.304782+00:00",
+ "live_sha": "92b66d0297f56a037be7c6b9afdbfcec1ba9d450",
+ "code_sha": "92b66d0297f56a037be7c6b9afdbfcec1ba9d450",
+ "parent_sha": "62fe4ad69dd2afdda2b52c1502a73676170f5db9",
+ "tree_sha": "3f722611974c1339c1ffed6e065bd29d283569e3",
  "config_hash": "e0d1bfe75cb0d2c3",
  "survivor_registry_hash": "d3f308039b71e195",
  "allocator_hash": "9f7f7f37fb22d6b6",
- "money_path_hash": "6fe6173555150689",
+ "money_path_hash": "28573a20781e27dd",
  "data_schema_version": "pit-1;features-2026-09-04.1",
  "money_path": [
   "desks/mt5/mt5desk/gateway.py",
@@ -47,7 +47,7 @@
   "desks/mt5/mt5desk/families.py": "22a23f2808515aa9",
   "desks/mt5/research/pf_allocator.py": "a44108b9ff460d6c",
   "desks/mt5/research/heat_policy.py": "09ec45796cd4f34a",
-  "desks/mt5/research/promoter.py": "d962ba87bc8d325f",
+  "desks/mt5/research/promoter.py": "7b9e897fe4b2ebf2",
   "desks/mt5/research/shadow_forward.py": "432eef9c646d5baa",
   "desks/mt5/research/scalp_shadow.py": "f9e838f7aafe8822",
   "desks/mt5/research/forward_verdict.py": "49b538184ad3e94e",
@@ -60,8 +60,8 @@
  "money_path_absent": [],
  "canon_sha256": "355aa79b27c15a1ef43273f5278fadf18fedea571f0704d4c32bf78a866c1e81",
  "immutable_manifest": {
-  "sha256_16": "cf7258d596ca0639",
-  "signed_utc": "2026-12-23T21:46:54.528075+00:00",
+  "sha256_16": "7d60c253ee8171f9",
+  "signed_utc": "2026-12-24T01:11:00.798490+00:00",
   "signed_by": "Deploy-Live (zuck 2026-12-02 instant live)",
   "n_files": 26
  },
@@ -125,17 +125,17 @@
   "desks/mt5/reports/shadow/shadow_state.json",
   "desks/mt5/reports/tier_s/ONLINE_FDR_ROWS.json"
  ],
- "immutable_hash": "cf7258d596ca0639",
- "release_id": "d44c46bd0d67",
+ "immutable_hash": "7d60c253ee8171f9",
+ "release_id": "db58427efce6",
  "sealed": true,
- "sealed_at": "2026-12-23T23:52:26.819946+00:00",
+ "sealed_at": "2026-12-24T01:11:33.304782+00:00",
  "sealed_by": "Deploy-Live",
  "ci_run_id": null,
  "tested_sha": null,
  "worktree_dirty": [],
  "worktree_dirty_scope": "release_code_paths",
- "previous_code_sha": "44c44a81c1fbf9dffa27d0c42eec4434bb5c05c7",
- "previous_release_id": "2225cc114b1c",
+ "previous_code_sha": "e2d82ceaf3ba52dba241c76d30bb611ace5db84f",
+ "previous_release_id": "db882f772117",
  "signature_algo": "hmac-sha256-v1",
- "signature": "fa64c8d1c6f128d5bd513c12c8074eb217e32ad8408db95f52a0316482f10b70"
+ "signature": "6deb4d8e86237d61b01dc1d4824e00c4d8703d62bc7f55c0957223c9530b6d87"
 }
