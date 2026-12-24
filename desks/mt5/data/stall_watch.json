@@ -1,91 +1,80 @@
 {
     "state_flow":  "FLOWING",
     "actions":  [
+                    "STACKED moat_silver: killed duplicate pid 6416 (kept oldest 6984)",
+                    "STACKED moat_silver: killed duplicate pid 30332 (kept oldest 6984)",
                     "HELD MT5-Hourly: TASK_HOLD marker, left off",
-                    "FAILING MT5-MoatRecorder: last result 1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
                     "HELD MT5-QQuantGatesCertify: TASK_HOLD marker, left off",
                     "HELD MT5-ResearchSupervisor: TASK_HOLD marker, left off",
-                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred"
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "shadow_cycle.tree2.16488":  {
-                                                   "cpu":  119.671875,
-                                                   "at":  "2026-12-24T08:58:09.3115128+01:00"
+                                                   "cpu":  168.25,
+                                                   "at":  "2026-12-24T09:30:15.1955798+01:00"
                                                },
-                  "universal_gate.tree2.15984":  {
-                                                     "cpu":  0.09375,
-                                                     "at":  "2026-12-24T08:58:09.3115128+01:00"
-                                                 },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-24T08:58:09.3115128+01:00"
+                                                "at":  "2026-12-24T09:30:15.1955798+01:00"
                                             },
-                  "external_gauntlet.tree2.18032":  {
-                                                        "cpu":  76.015625,
-                                                        "at":  "2026-12-24T08:58:09.3115128+01:00"
-                                                    },
                   "moat_silver.tree2.6984":  {
-                                                 "cpu":  3.5625,
-                                                 "at":  "2026-12-24T08:58:09.3115128+01:00"
-                                             }
+                                                 "cpu":  13.234375,
+                                                 "at":  "2026-12-24T09:30:15.1955798+01:00"
+                                             },
+                  "fail.MT5-MoatSilver":  {
+                                              "cpu":  -1,
+                                              "at":  "2026-12-24T09:30:15.1955798+01:00"
+                                          }
               },
     "alerts_line":  null,
-    "free_gb":  118.9,
+    "free_gb":  121.9,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  35581,
+                   "free_phys_mb":  62848,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  20284,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  7610,
-                                          "rss_mb":  5905
-                                      },
-                                      {
-                                          "pid":  22496,
-                                          "name":  "judge_coverage.py",
-                                          "commit_mb":  5735,
-                                          "rss_mb":  5670
-                                      },
-                                      {
-                                          "pid":  23240,
-                                          "name":  "data_axis_miner.py",
-                                          "commit_mb":  5515,
-                                          "rss_mb":  2751
+                                          "pid":  1524,
+                                          "name":  "tier_s.py",
+                                          "commit_mb":  10117,
+                                          "rss_mb":  10048
                                       },
                                       {
                                           "pid":  22196,
                                           "name":  "gh_parts.py",
-                                          "commit_mb":  4688,
-                                          "rss_mb":  242
+                                          "commit_mb":  4115,
+                                          "rss_mb":  3194
                                       },
                                       {
                                           "pid":  22992,
                                           "name":  "shadow_cycle.py",
-                                          "commit_mb":  2775,
-                                          "rss_mb":  337
+                                          "commit_mb":  3102,
+                                          "rss_mb":  975
                                       },
                                       {
-                                          "pid":  14328,
-                                          "name":  "python.exe",
-                                          "commit_mb":  2709,
-                                          "rss_mb":  991
+                                          "pid":  27116,
+                                          "name":  "forward_reconcile.py",
+                                          "commit_mb":  1792,
+                                          "rss_mb":  98
+                                      },
+                                      {
+                                          "pid":  15556,
+                                          "name":  "test_e8_certified_signals.py",
+                                          "commit_mb":  1766,
+                                          "rss_mb":  407
+                                      },
+                                      {
+                                          "pid":  9180,
+                                          "name":  "allocator_evolution.py",
+                                          "commit_mb":  1667,
+                                          "rss_mb":  132
                                       }
                                   ],
-                   "free_commit_mb":  148633
+                   "free_commit_mb":  202695
                },
     "state_flow_watch":  "FLOWING",
-    "checked_at":  "2026-12-24T08:13:27.9136089Z"
+    "checked_at":  "2026-12-24T08:36:20.4317417Z"
 }
