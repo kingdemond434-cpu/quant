@@ -12,7 +12,8 @@
                     "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "FEED LAG: 9 CLOCKED symbol(s) \u003e6h stale: AUDUSD,EURAUD,EURCAD,EURGBP,GBPAUD,US30,US500,USDCHF,XPTUSD",
                     "FEED LAG fixer: re-selected 9 symbol(s) in MarketWatch"
@@ -21,68 +22,60 @@
     "procs":  {
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-24T12:01:42.3809767+01:00"
+                                                "at":  "2026-12-24T12:31:56.6326199+01:00"
                                             },
-                  "external_gauntlet.tree2.20552":  {
-                                                        "cpu":  21.34375,
-                                                        "at":  "2026-12-24T12:01:42.3809767+01:00"
-                                                    },
-                  "universal_gate.tree2.5876":  {
-                                                    "cpu":  1.09375,
-                                                    "at":  "2026-12-24T12:01:42.3809767+01:00"
-                                                },
                   "shadow_cycle.tree2.1612":  {
-                                                  "cpu":  2.25,
-                                                  "at":  "2026-12-24T12:01:42.3809767+01:00"
+                                                  "cpu":  32.53125,
+                                                  "at":  "2026-12-24T12:31:56.6326199+01:00"
                                               }
               },
     "alerts_line":  null,
-    "free_gb":  92.9,
+    "free_gb":  86.3,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  33117,
+                   "free_phys_mb":  24887,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  9788,
-                                          "name":  "gh_big.py",
-                                          "commit_mb":  7948,
-                                          "rss_mb":  6927
-                                      },
-                                      {
-                                          "pid":  18060,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  7943,
-                                          "rss_mb":  6683
-                                      },
-                                      {
                                           "pid":  5500,
                                           "name":  "gh_parts.py",
-                                          "commit_mb":  7702,
-                                          "rss_mb":  7303
+                                          "commit_mb":  12711,
+                                          "rss_mb":  10641
+                                      },
+                                      {
+                                          "pid":  20560,
+                                          "name":  "gh_parts.py",
+                                          "commit_mb":  8763,
+                                          "rss_mb":  7829
+                                      },
+                                      {
+                                          "pid":  26976,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  7888,
+                                          "rss_mb":  11690
                                       },
                                       {
                                           "pid":  1524,
                                           "name":  "tier_s.py",
-                                          "commit_mb":  4967,
-                                          "rss_mb":  4813
+                                          "commit_mb":  6122,
+                                          "rss_mb":  5021
                                       },
                                       {
-                                          "pid":  20288,
-                                          "name":  "door60.py",
-                                          "commit_mb":  3107,
-                                          "rss_mb":  1725
+                                          "pid":  6344,
+                                          "name":  "gh_parts.py",
+                                          "commit_mb":  5162,
+                                          "rss_mb":  4806
                                       },
                                       {
-                                          "pid":  27804,
+                                          "pid":  21716,
                                           "name":  "python.exe",
-                                          "commit_mb":  2844,
-                                          "rss_mb":  1431
+                                          "commit_mb":  2827,
+                                          "rss_mb":  1470
                                       }
                                   ],
-                   "free_commit_mb":  145101
+                   "free_commit_mb":  161185
                },
     "state_flow_watch":  "FLOWING",
-    "checked_at":  "2026-12-24T11:11:20.8990547Z"
+    "checked_at":  "2026-12-24T11:38:40.0832689Z"
 }

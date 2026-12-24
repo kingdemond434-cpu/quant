@@ -1,17 +1,17 @@
 {
- "compiled_at": "2026-12-24T11:43:43+00:00",
+ "compiled_at": "2026-12-24T12:01:09+00:00",
  "freshness": {
-  "written_at": "2026-12-24T11:48:46+00:00",
+  "written_at": "2026-12-24T12:03:24+00:00",
   "max_age_s": 7200,
   "budget_s": 2100.0,
-  "elapsed_s": 302.3,
+  "elapsed_s": 135.5,
   "phase_s": {
-   "setup_s": 7.5,
-   "intake_s": 101.2,
-   "compile_s": 148.3,
-   "graph_s": 164.5,
-   "steer_s": 279.4,
-   "stamp_s": 302.3
+   "setup_s": 2.9,
+   "intake_s": 19.8,
+   "compile_s": 37.0,
+   "graph_s": 59.3,
+   "steer_s": 127.4,
+   "stamp_s": 135.5
   },
   "partial": false,
   "rows_deferred_uncompiled": 0,
@@ -103,7 +103,7 @@
   "kimi_k3_deep_forest"
  ],
  "intake": {
-  "max_rows_per_pass": 268018,
+  "max_rows_per_pass": 498902,
   "deferred_files": 0,
   "files_seen": 1,
   "bound_hit": false,
@@ -112,15 +112,15 @@
   "cursor_row_offset": 0,
   "cursor_file_size": 0,
   "cursor_prefix_sha256": null,
-  "cycle_cutoff_utc": "2026-12-17T11:43:43+00:00",
-  "files_already_compiled": 7059,
+  "cycle_cutoff_utc": "2026-12-17T12:01:09+00:00",
+  "files_already_compiled": 7038,
   "files_pending": 1,
   "rows_deferred_uncompiled": 0,
-  "pass_compiled_at": "2026-12-24T11:43:43.978068+00:00",
+  "pass_compiled_at": "2026-12-24T12:01:09.017759+00:00",
   "resumed_path": null,
   "files_unmerged_requeued": 0,
   "merge_ack_gating": true,
-  "files_unmerged": 0,
+  "files_unmerged": 1,
   "by_seat": {
    "ftmo_allocator": {
     "listed": 1,
@@ -250,19 +250,19 @@
    },
    "weather": {
     "listed": 725,
-    "already_compiled": 92,
+    "already_compiled": 91,
     "pending": 0,
     "before_cycle_unrecorded": 633,
-    "compiled_in_window": 92,
+    "compiled_in_window": 91,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "shipping": {
     "listed": 491,
-    "already_compiled": 100,
+    "already_compiled": 99,
     "pending": 0,
     "before_cycle_unrecorded": 391,
-    "compiled_in_window": 100,
+    "compiled_in_window": 99,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -270,7 +270,7 @@
     "listed": 499,
     "already_compiled": 98,
     "pending": 0,
-    "before_cycle_unrecorded": 400,
+    "before_cycle_unrecorded": 401,
     "compiled_in_window": 98,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -286,91 +286,91 @@
    },
    "fbs_tape": {
     "listed": 224,
-    "already_compiled": 39,
+    "already_compiled": 38,
     "pending": 0,
     "before_cycle_unrecorded": 185,
-    "compiled_in_window": 39,
+    "compiled_in_window": 38,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "readitrades_africa": {
     "listed": 344,
-    "already_compiled": 47,
+    "already_compiled": 46,
     "pending": 0,
     "before_cycle_unrecorded": 297,
-    "compiled_in_window": 47,
+    "compiled_in_window": 46,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "mylivefx_br": {
     "listed": 360,
-    "already_compiled": 48,
+    "already_compiled": 47,
     "pending": 0,
     "before_cycle_unrecorded": 312,
-    "compiled_in_window": 48,
+    "compiled_in_window": 47,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "amarkets": {
     "listed": 355,
-    "already_compiled": 47,
+    "already_compiled": 46,
     "pending": 0,
     "before_cycle_unrecorded": 308,
-    "compiled_in_window": 47,
+    "compiled_in_window": 46,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "roboforex_copyfx": {
     "listed": 383,
-    "already_compiled": 50,
+    "already_compiled": 49,
     "pending": 0,
     "before_cycle_unrecorded": 333,
-    "compiled_in_window": 50,
+    "compiled_in_window": 49,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "instaforex_copy": {
     "listed": 385,
-    "already_compiled": 50,
+    "already_compiled": 49,
     "pending": 0,
     "before_cycle_unrecorded": 335,
-    "compiled_in_window": 50,
+    "compiled_in_window": 49,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "share4you": {
     "listed": 387,
-    "already_compiled": 51,
+    "already_compiled": 50,
     "pending": 0,
     "before_cycle_unrecorded": 336,
-    "compiled_in_window": 51,
+    "compiled_in_window": 50,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "duplitrade": {
     "listed": 611,
-    "already_compiled": 54,
+    "already_compiled": 53,
     "pending": 0,
     "before_cycle_unrecorded": 557,
-    "compiled_in_window": 54,
+    "compiled_in_window": 53,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "litefinance": {
     "listed": 720,
-    "already_compiled": 56,
+    "already_compiled": 55,
     "pending": 0,
     "before_cycle_unrecorded": 664,
-    "compiled_in_window": 56,
+    "compiled_in_window": 55,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "trading_latam": {
     "listed": 721,
-    "already_compiled": 58,
+    "already_compiled": 57,
     "pending": 0,
     "before_cycle_unrecorded": 663,
-    "compiled_in_window": 58,
+    "compiled_in_window": 57,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -394,10 +394,10 @@
    },
    "korea": {
     "listed": 473,
-    "already_compiled": 87,
+    "already_compiled": 86,
     "pending": 0,
     "before_cycle_unrecorded": 386,
-    "compiled_in_window": 87,
+    "compiled_in_window": 86,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -405,7 +405,7 @@
     "listed": 1321,
     "already_compiled": 91,
     "pending": 0,
-    "before_cycle_unrecorded": 1229,
+    "before_cycle_unrecorded": 1230,
     "compiled_in_window": 91,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -423,7 +423,7 @@
     "listed": 1349,
     "already_compiled": 96,
     "pending": 0,
-    "before_cycle_unrecorded": 1252,
+    "before_cycle_unrecorded": 1253,
     "compiled_in_window": 96,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -432,17 +432,17 @@
     "listed": 649,
     "already_compiled": 90,
     "pending": 0,
-    "before_cycle_unrecorded": 558,
+    "before_cycle_unrecorded": 559,
     "compiled_in_window": 90,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "china": {
     "listed": 1664,
-    "already_compiled": 96,
+    "already_compiled": 95,
     "pending": 0,
     "before_cycle_unrecorded": 1568,
-    "compiled_in_window": 96,
+    "compiled_in_window": 95,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -450,7 +450,7 @@
     "listed": 447,
     "already_compiled": 103,
     "pending": 0,
-    "before_cycle_unrecorded": 343,
+    "before_cycle_unrecorded": 344,
     "compiled_in_window": 103,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -459,17 +459,17 @@
     "listed": 679,
     "already_compiled": 101,
     "pending": 0,
-    "before_cycle_unrecorded": 577,
+    "before_cycle_unrecorded": 578,
     "compiled_in_window": 101,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "correlations": {
     "listed": 1538,
-    "already_compiled": 97,
+    "already_compiled": 96,
     "pending": 0,
-    "before_cycle_unrecorded": 1441,
-    "compiled_in_window": 97,
+    "before_cycle_unrecorded": 1442,
+    "compiled_in_window": 96,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -477,7 +477,7 @@
     "listed": 854,
     "already_compiled": 96,
     "pending": 0,
-    "before_cycle_unrecorded": 757,
+    "before_cycle_unrecorded": 758,
     "compiled_in_window": 96,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -495,7 +495,7 @@
     "listed": 490,
     "already_compiled": 101,
     "pending": 0,
-    "before_cycle_unrecorded": 388,
+    "before_cycle_unrecorded": 389,
     "compiled_in_window": 101,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -925,10 +925,10 @@
    },
    "descendants": {
     "listed": 1706,
-    "already_compiled": 32,
+    "already_compiled": 31,
     "pending": 0,
     "before_cycle_unrecorded": 1674,
-    "compiled_in_window": 32,
+    "compiled_in_window": 31,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -936,7 +936,7 @@
     "listed": 72,
     "already_compiled": 12,
     "pending": 0,
-    "before_cycle_unrecorded": 59,
+    "before_cycle_unrecorded": 60,
     "compiled_in_window": 12,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -979,10 +979,10 @@
    },
    "committee_ensembles": {
     "listed": 272,
-    "already_compiled": 241,
+    "already_compiled": 239,
     "pending": 0,
-    "before_cycle_unrecorded": 30,
-    "compiled_in_window": 241,
+    "before_cycle_unrecorded": 32,
+    "compiled_in_window": 239,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -1285,10 +1285,10 @@
    },
    "propfirm_boards": {
     "listed": 1445,
-    "already_compiled": 85,
+    "already_compiled": 84,
     "pending": 0,
     "before_cycle_unrecorded": 1360,
-    "compiled_in_window": 85,
+    "compiled_in_window": 84,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -1357,19 +1357,19 @@
    },
    "index_discovery": {
     "listed": 200,
-    "already_compiled": 9,
+    "already_compiled": 8,
     "pending": 0,
     "before_cycle_unrecorded": 191,
-    "compiled_in_window": 9,
+    "compiled_in_window": 8,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
    "session_structure": {
     "listed": 87,
-    "already_compiled": 11,
+    "already_compiled": 10,
     "pending": 0,
     "before_cycle_unrecorded": 76,
-    "compiled_in_window": 11,
+    "compiled_in_window": 10,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },

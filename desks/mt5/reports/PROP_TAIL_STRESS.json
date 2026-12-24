@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T10:49:23+00:00",
+ "generated_utc": "2026-12-24T11:54:22+00:00",
  "idea_queue_row": 13,
  "report_only": true,
  "inputs": {
@@ -12,8 +12,8 @@
   "audchf": 0.56306,
   "eurchf": 0.92356,
   "legs": 2,
-  "e8_risk_per_leg": 0.00745,
-  "ftmo_risk_per_leg": 0.01302,
+  "e8_risk_per_leg": 0.0075,
+  "ftmo_risk_per_leg": 0.012466,
   "fusion_lot": 0.01,
   "slip_points": 24.13,
   "slip_basis": "1 measured E8 stop exit; placeholder until 20+ (books.sim_v3 absent)",
@@ -39,24 +39,24 @@
    "2026-12-24T05:00:00+00:00"
   ],
   "risk_basis": {
-   "E8": "MEASURED E8_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T10:45:21+00:00",
-   "FTMO": "MEASURED FTMO_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T10:43:03+00:00"
+   "E8": "MEASURED E8_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T11:45:34+00:00",
+   "FTMO": "MEASURED FTMO_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T11:43:08+00:00"
   }
  },
  "accounts": {
   "E8": {
    "name": "E8",
    "currency": "USD",
-   "daily_limit_frac_of_start": 0.02529,
-   "max_room_frac_of_start": 0.13999,
-   "state_basis": "MEASURED E8_EXEC.json at=2026-12-24T10:40:03+00:00"
+   "daily_limit_frac_of_start": 0.02527,
+   "max_room_frac_of_start": 0.13998,
+   "state_basis": "MEASURED E8_EXEC.json at=2026-12-24T11:50:03+00:00"
   },
   "FTMO": {
    "name": "FTMO",
    "currency": "USD",
-   "daily_limit_frac_of_start": 0.05238,
-   "max_room_frac_of_start": 0.06991,
-   "state_basis": "MEASURED FTMO_ACCOUNT_STATE.json at=2026-12-24T10:45:31+00:00"
+   "daily_limit_frac_of_start": 0.0523,
+   "max_room_frac_of_start": 0.06983,
+   "state_basis": "MEASURED FTMO_ACCOUNT_STATE.json at=2026-12-24T11:51:06+00:00"
   },
   "Fusion": "UNMEASURED"
  },
@@ -66,16 +66,16 @@
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.18623,
-     "pct_of_daily_limit": 736.4,
-     "pct_of_max_room": 133.0,
+     "loss_frac_of_start": 0.18748,
+     "pct_of_daily_limit": 741.8,
+     "pct_of_max_room": 133.9,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.32546,
-     "pct_of_daily_limit": 621.3,
-     "pct_of_max_room": 465.5,
+     "loss_frac_of_start": 0.31161,
+     "pct_of_daily_limit": 595.8,
+     "pct_of_max_room": 446.2,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -87,16 +87,16 @@
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.37762,
-     "pct_of_daily_limit": 1493.2,
-     "pct_of_max_room": 269.8,
+     "loss_frac_of_start": 0.38016,
+     "pct_of_daily_limit": 1504.3,
+     "pct_of_max_room": 271.6,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.65996,
-     "pct_of_daily_limit": 1259.9,
-     "pct_of_max_room": 944.0,
+     "loss_frac_of_start": 0.63188,
+     "pct_of_daily_limit": 1208.2,
+     "pct_of_max_room": 904.9,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -108,16 +108,16 @@
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.09198,
-     "pct_of_daily_limit": 363.7,
-     "pct_of_max_room": 65.7,
+     "loss_frac_of_start": 0.0926,
+     "pct_of_daily_limit": 366.4,
+     "pct_of_max_room": 66.2,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.16075,
-     "pct_of_daily_limit": 306.9,
-     "pct_of_max_room": 229.9,
+     "loss_frac_of_start": 0.15391,
+     "pct_of_daily_limit": 294.3,
+     "pct_of_max_room": 220.4,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -129,16 +129,16 @@
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.03952,
-     "pct_of_daily_limit": 156.3,
-     "pct_of_max_room": 28.2,
+     "loss_frac_of_start": 0.03979,
+     "pct_of_daily_limit": 157.4,
+     "pct_of_max_room": 28.4,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.06907,
-     "pct_of_daily_limit": 131.9,
-     "pct_of_max_room": 98.8,
+     "loss_frac_of_start": 0.06613,
+     "pct_of_daily_limit": 126.4,
+     "pct_of_max_room": 94.7,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
@@ -151,16 +151,16 @@
    "n_legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.04872,
-     "pct_of_daily_limit": 192.7,
-     "pct_of_max_room": 34.8,
+     "loss_frac_of_start": 0.04905,
+     "pct_of_daily_limit": 194.1,
+     "pct_of_max_room": 35.0,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.08515,
-     "pct_of_daily_limit": 162.6,
-     "pct_of_max_room": 121.8,
+     "loss_frac_of_start": 0.08153,
+     "pct_of_daily_limit": 155.9,
+     "pct_of_max_room": 116.7,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     },
@@ -173,16 +173,16 @@
    "n_legs": 1,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.02525,
-     "pct_of_daily_limit": 99.8,
-     "pct_of_max_room": 18.0,
-     "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
-     "verdict_vs_current_room": "SURVIVES_FULL_ROOM"
+     "loss_frac_of_start": 0.02542,
+     "pct_of_daily_limit": 100.6,
+     "pct_of_max_room": 18.2,
+     "verdict_vs_full_room": "BREACH_DAILY",
+     "verdict_vs_current_room": "BREACH_DAILY"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.04412,
-     "pct_of_daily_limit": 84.2,
-     "pct_of_max_room": 63.1,
+     "loss_frac_of_start": 0.04225,
+     "pct_of_daily_limit": 80.8,
+     "pct_of_max_room": 60.5,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
      "verdict_vs_current_room": "SURVIVES_FULL_ROOM"
     },
@@ -192,14 +192,14 @@
  },
  "breakeven": {
   "E8": {
-   "adverse_points_per_leg_to_daily": 71.02,
-   "adverse_points_per_leg_to_max": 393.15,
-   "as_pct_of_price_to_daily": 1.955
+   "adverse_points_per_leg_to_daily": 70.5,
+   "adverse_points_per_leg_to_max": 390.48,
+   "as_pct_of_price_to_daily": 1.941
   },
   "FTMO": {
-   "adverse_points_per_leg_to_daily": 84.18,
-   "adverse_points_per_leg_to_max": 112.35,
-   "as_pct_of_price_to_daily": 2.318
+   "adverse_points_per_leg_to_daily": 87.78,
+   "adverse_points_per_leg_to_max": 117.2,
+   "as_pct_of_price_to_daily": 2.417
   },
   "Fusion": "UNMEASURED"
  },
