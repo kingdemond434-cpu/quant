@@ -151543,7 +151543,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe -1.95 at correlation -0.07 to the held book",
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -155860,7 +155860,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe -1.95 at correlation -0.07 to the held book",
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -160580,7 +160580,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe -1.95 at correlation -0.07 to the held book",
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -166533,7 +166533,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe -1.95 at correlation -0.07 to the held book",
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -233426,7 +233426,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "eurcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -270678,7 +270678,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -271912,7 +271912,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -273677,7 +273677,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -313796,7 +313796,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-23T23:43:31.709249+00:00",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -371882,7 +371882,7 @@
       "admit_scan": "2026-12-23T23:43:31.709249+00:00",
       "canonical_identity": "eurcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "EURCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
@@ -468682,7 +468682,7 @@
       "admit_scan": "2026-12-23T23:43:31.709249+00:00",
       "canonical_identity": "eurcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "CADCHF.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -485975,7 +485975,7 @@
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
       "canonical_identity": "eurchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -487473,7 +487473,7 @@
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
       "canonical_identity": "eurchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -726865,7 +726865,9 @@
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
       "cell_id": "US500@M5.trend_break_sma.p=e210c5b7e60ab7b3",
       "cert_key": "external.US500@M5.trend_break_sma.p=e210c5b7e60ab7b3",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
     },
     {
       "name": "XAUUSD.exogenous_conditioner.asia#regime=high_vol_session=london_signal=bb_cover_source=evt_ust_buybacks_transform=level_z",
@@ -726906,7 +726908,9 @@
       "current_standby_reason_at": "2026-12-24T09:06:31+00:00",
       "cell_id": "XAUUSD.exogenous_conditioner.p=f658b08da805e14c",
       "cert_key": "external.XAUUSD.exogenous_conditioner.p=f658b08da805e14c",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
     }
   ]
 }
