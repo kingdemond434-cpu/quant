@@ -1,24 +1,24 @@
 {
- "at": "2026-12-24T01:11:11+00:00",
+ "at": "2026-12-24T01:51:04+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 3.28,
-   "why": "no new verdict for 3.3h (last 2026-12-23T21:54:11+00:00, gate_verdict_ledger.jsonl); limit 6h"
+   "hours": 3.95,
+   "why": "no new verdict for 3.9h (last 2026-12-23T21:54:11+00:00, gate_verdict_ledger.jsonl); limit 6h"
   },
   "first_verdicts_low": {
    "open": true,
    "first_verdicts_24h": 68312,
    "floor": 100000,
-   "age_h": 2.79,
+   "age_h": 3.46,
    "why": "68,312 cells got their first verdict in the last 24h (floor 100,000)"
   },
   "sweep_heartbeat_stale": {
    "open": false,
-   "pid": 7224,
-   "hours": 0.35,
+   "pid": 34364,
+   "hours": 0.0,
    "phase": "build_shards",
-   "why": "sweep pid 7224 heartbeat 0.3h old in phase build_shards (last 2026-12-24T00:50:22+00:00); limit 1h"
+   "why": "sweep pid 34364 heartbeat 0.0h old in phase build_shards (last 2026-12-24T01:50:53+00:00); limit 1h"
   },
   "cores_idle": {
    "open": false,
@@ -28,7 +28,7 @@
   },
   "resident_dead": {
    "open": false,
-   "why": "resident STOPPED on purpose: RESIDENT_STOP present: HOLD until the file is deleted (honoured for 0.3h)"
+   "why": "resident STOPPED on purpose: RESIDENT_STOP present: timed stop until 2026-12-24T05:50:00+00:00 (honoured for 1.0h)"
   },
   "sweep_overdue": {
    "open": false,
@@ -90,8 +90,8 @@
  },
  "resident": {
   "status": "STOPPED",
-  "pid": 15660,
-  "heartbeat_utc": "2026-12-24T01:11:05+00:00",
+  "pid": 4268,
+  "heartbeat_utc": "2026-12-24T01:50:29+00:00",
   "last_sweep_ended_utc": null,
   "last_rc": null
  },

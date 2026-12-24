@@ -1,210 +1,210 @@
 {
- "generated_utc": "2026-12-23T23:39:45+00:00",
- "at": "2026-12-23T23:39:45+00:00",
+ "generated_utc": "2026-12-24T05:24:21+00:00",
+ "at": "2026-12-24T05:24:21+00:00",
  "host": "vmi3571445",
- "trading_host": "vmi3571445",
+ "trading_host": "vmi3867018",
  "machine_id": "bd8613f9-2e5f-4bfa-863a-de86dba8e6a8",
  "host_identity": {
-  "verdict": "UNMEASURED",
+  "verdict": "OFF_BOX",
   "hostname": "vmi3571445",
   "machine_id": "bd8613f9-2e5f-4bfa-863a-de86dba8e6a8",
-  "recorded_machine_id": "UNMEASURED",
-  "trading_hostname": "vmi3571445",
-  "hostname_match": true,
-  "why": "no trading-box id is recorded in config/trading_host.json -- hostname fallback: vmi3571445 matches vmi3571445, reported, never taken as the identity",
+  "recorded_machine_id": "e75f8fda-97b8-461c-9a2a-f76b6ef5d65a",
+  "trading_hostname": "vmi3867018",
+  "hostname_match": false,
+  "why": "machine id differs from the recorded trading-box id",
   "confirmed_trading": false,
-  "may_be_trading": true
+  "may_be_trading": false
  },
  "counts_toward_done": false,
- "counts_toward_done_why": "no trading-box id is recorded in config/trading_host.json -- hostname fallback: vmi3571445 matches vmi3571445, reported, never taken as the identity",
- "n_ok": 14,
+ "counts_toward_done_why": "machine id differs from the recorded trading-box id",
+ "n_ok": 29,
  "layers": {
   "S01": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TRUTH_KERNEL.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S02": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/DATA_OS.json",
-   "age_h": 6.94,
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S03": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 6.94,
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S04": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S05": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/GENOMES.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S06": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/QD.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S07": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/GENOMES.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S08": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S09": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/RED_QUEEN.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S10": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/IMMUNE.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S11": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/ONLINE_FDR.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S12": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FIREWALL.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S13": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FAILURE_MEMORY.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S14": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/TOPOLOGY.json",
-   "age_h": 514.9,
+   "age_h": 520.64,
    "verdict": "UNMEASURED",
-   "why": "artifact 514.9h old (limit 6.0h)"
+   "why": "artifact 520.64h old (limit 6.0h)"
   },
   "S15": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/TOPOLOGY.json",
-   "age_h": 514.9,
+   "age_h": 520.64,
    "verdict": "UNMEASURED",
-   "why": "artifact 514.9h old (limit 6.0h)"
+   "why": "artifact 520.64h old (limit 6.0h)"
   },
   "S16": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 6.94,
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S17": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/THEORY.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S18": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/THEORY.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S19": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 6.94,
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S20": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/tier_s/REVIEW.json",
-   "age_h": 2.05,
+   "age_h": 7.8,
    "verdict": "UNMEASURED",
-   "why": "fresh artifact, contract not rejected"
+   "why": "artifact 7.8h old (limit 6.0h)"
   },
   "S21": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TEST_INVENTION.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S22": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/GRAMMAR.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S23": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/EXECUTION_SCIENCE.json",
-   "age_h": 1.0,
+   "age_h": 6.74,
+   "verdict": "UNMEASURED",
+   "why": "artifact 6.74h old (limit 6.0h)"
+  },
+  "S24": {
+   "ok": true,
+   "artifact": "desks/mt5/reports/tier_s/EXCHANGE.json",
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
-  "S24": {
-   "ok": false,
-   "artifact": "desks/mt5/reports/tier_s/EXCHANGE.json",
-   "age_h": 6.94,
-   "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
-  },
   "S25": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/EXCHANGE.json",
-   "age_h": 6.94,
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S26": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/PREDICTIONS.json",
-   "age_h": 796.93,
+   "age_h": 802.67,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S27": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/PREDICTIONS.json",
-   "age_h": 796.93,
+   "age_h": 802.67,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
@@ -227,39 +227,39 @@
    "why": "artifact absent on this host"
   },
   "S31": {
-   "ok": false,
-   "artifact": "desks/mt5/reports/tier_s/FORMAL_CLAIM.json",
-   "age_h": 6.94,
-   "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
-  },
-  "S32": {
    "ok": true,
-   "artifact": "desks/mt5/reports/tier_s/REVIEW.json",
-   "age_h": 2.05,
+   "artifact": "desks/mt5/reports/tier_s/FORMAL_CLAIM.json",
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
-  "S33": {
+  "S32": {
    "ok": false,
-   "artifact": "desks/mt5/reports/tier_s/RED_QUEEN.json",
-   "age_h": 6.94,
+   "artifact": "desks/mt5/reports/tier_s/REVIEW.json",
+   "age_h": 7.8,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "artifact 7.8h old (limit 6.0h)"
+  },
+  "S33": {
+   "ok": true,
+   "artifact": "desks/mt5/reports/tier_s/RED_QUEEN.json",
+   "age_h": 5.74,
+   "verdict": "UNMEASURED",
+   "why": "fresh artifact, contract not rejected"
   },
   "S34": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/IMMUNE.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S35": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/DATA_OS.json",
-   "age_h": 6.94,
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S36": {
    "ok": false,
@@ -276,80 +276,80 @@
   "S38": {
    "ok": true,
    "artifact": "desks/mt5/reports/REPLICATION.json",
-   "age_h": 0.17,
+   "age_h": 0.0,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S39": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FORMAL.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S40": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S41": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/REPLAY.json",
-   "age_h": 6.94,
+   "age_h": 12.68,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "artifact 12.68h old (limit 6.0h)"
   },
   "S42": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/CHAOS.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S43": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 6.94,
+   "age_h": 4.01,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S44": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/GRAMMAR.json",
-   "age_h": 2.58,
+   "age_h": 1.74,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S45": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FAILURE_MEMORY.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S46": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TRUTH_KERNEL.json",
-   "age_h": 6.94,
+   "age_h": 5.74,
    "verdict": "UNMEASURED",
-   "why": "artifact 6.94h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   }
  },
  "published": {
   "TIER_S": {
    "exists": true,
-   "bytes": 404,
-   "sha256": "489de24da663dcfcd9c25e46071ee4a166c4968d2a474368c40514a8a1fb35d6",
-   "stamp": "2026-12-23T21:04:41+00:00",
+   "bytes": 395,
+   "sha256": "b4c6542abc836af9be9bbb9577e20cee609d96d8096d6c789992d89915b4331f",
+   "stamp": "2026-12-24T03:40:03+00:00",
    "head": {
-    "generated_utc": "2026-12-23T21:04:41.054927+00:00",
+    "generated_utc": "2026-12-24T03:40:03.540592+00:00",
     "complete": false,
     "partial_through": "theory",
     "n_organs": 6,
     "n_seconds": 6,
-    "total_seconds": 1489.64,
+    "total_seconds": 460.1,
     "n_errors": 0
    }
   },
@@ -386,24 +386,24 @@
   },
   "ONLINE_FDR_ROWS": {
    "exists": true,
-   "bytes": 4259299,
-   "sha256": "73de3e893a0724d802fb7b6303612dab43f141fffdbc47ddddb86ded022127e5",
-   "stamp": "2026-12-23T21:04:41+00:00",
+   "bytes": 4262866,
+   "sha256": "d6cab12280899f6d28b74b518a22e18446921d22a5684f1d5ee6146bca5ced80",
+   "stamp": "2026-12-24T03:40:03+00:00",
    "head": {
-    "generated_utc": "2026-12-23T21:04:41.054927+00:00",
+    "generated_utc": "2026-12-24T03:40:03.540592+00:00",
     "n_over_budget": 364,
-    "n_certified": 11002
+    "n_certified": 11011
    }
   },
   "IMMUNE": {
    "exists": true,
-   "bytes": 8300,
-   "sha256": "75da2ba33974cafc7687d5baee2b9497cf420085bd1ef94a0eea79ab5e776830",
-   "stamp": "2026-12-23T21:04:41+00:00",
+   "bytes": 8382,
+   "sha256": "c11644a33b664bb080f2479387966a7cb6cffd5dc74eeab4cc405e848d5a28d4",
+   "stamp": "2026-12-24T03:40:03+00:00",
    "head": {
     "n_score": 6,
     "n_production": 11,
-    "judge": "reference_validator",
+    "judge": "production:54b4362cb799cab7",
     "seal": "364b38d592df1e6e55e0c4ccfec5b4a4dbe2ccc033a62b914d090bf40446a7ca",
     "n_verdict": 3,
     "power_alarm": null,
@@ -411,56 +411,26 @@
     "floor": 0.9,
     "n_validator": 20,
     "n_metric": 9,
-    "generated_utc": "2026-12-23T21:04:41.054927+00:00",
-    "seconds": 504.597
+    "generated_utc": "2026-12-24T03:40:03.540592+00:00",
+    "seconds": 327.381
    }
   },
   "allocator_tilts": {
    "exists": true,
-   "bytes": 32154,
-   "sha256": "e1201063fd10c8fc305f8925dd7b57904a0f0ff1ba2f949781e064d95574f720",
-   "stamp": "2026-12-23T16:43:30+00:00",
+   "bytes": 33435,
+   "sha256": "ec0447046364a32bd707f0f729618023f0f8d0aeacf372a25ba77f64e286da61",
+   "stamp": "2026-12-24T01:23:34+00:00",
    "head": {
     "kind": "tier_s_tilts",
-    "generated_utc": "2026-12-23T16:43:30.513994+00:00",
-    "n_sleeves": 90,
+    "generated_utc": "2026-12-24T01:23:34.418069+00:00",
+    "n_sleeves": 71,
     "freeze": false,
     "consumer": "research/pf_allocator.py via libs/portfolio/allocator_evidence.tier_s_factors"
    },
    "doc": {
     "kind": "tier_s_tilts",
-    "generated_utc": "2026-12-23T16:43:30.513994+00:00",
+    "generated_utc": "2026-12-24T01:23:34.418069+00:00",
     "sleeves": {
-     "gold_asia": {
-      "group": "XAUUSD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 0.530537,
-      "freeze_factor": 1.0,
-      "tilt": 0.530537,
-      "tilt_clipped_raw": 0.530537,
-      "heat": 0.016497,
-      "held_out": false
-     },
-     "XAUUSD_session_range_breakout_asia": {
-      "group": "XAUUSD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 0.530537,
-      "freeze_factor": 1.0,
-      "tilt": 0.530537,
-      "tilt_clipped_raw": 0.530537,
-      "heat": 0.022837,
-      "held_out": false
-     },
-     "NZDCHF.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21": {
-      "group": "NZDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 0.082735,
-      "held_out": true
-     },
      "NZDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
       "group": "NZDCHF.asia",
       "exchange_factor": 1.0,
@@ -468,868 +438,708 @@
       "freeze_factor": 1.0,
       "tilt": 1.0,
       "tilt_clipped_raw": 1.0,
-      "heat": 0.108339,
+      "heat": 0.062667,
       "held_out": true
      },
-     "AUDJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
+     "NZDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_session=london_am_side=-1_stamp_hour=23": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 0.062667,
+      "held_out": false
+     },
+     "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 0.062667,
+      "held_out": false
+     },
+     "NZDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 0.062667,
+      "held_out": false
+     },
+     "USDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['mean', 'spread', 48], 240]_hold_bars=192_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "USDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
+     },
+     "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
+      "group": "CADCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=256_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "NZDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
       "group": "AUDJPY.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 0.043906,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
+     },
+     "XAUUSD.asia@M30#rr=1.5": {
+      "group": "XAUUSD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 0.5,
+      "freeze_factor": 1.0,
+      "tilt": 0.499997,
+      "tilt_clipped_raw": 0.5,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
+      "group": "GBPCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
+      "group": "EURCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
+      "group": "GBPCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=576": {
+      "group": "AUDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "EURCHF.ensemble.asia@M30#hold_bars=12_members=[{'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=79c92792aa23d9bc', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6056b1c689844a47', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['decay', 'spread', 12], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=050f3252434ab473', 'sharpe': 0.2107}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=e3afd8baf1c7003b', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=96077f66ef5330a3', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=02a130abf24c0b3a', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=5706b4f8f132404a', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6e1609299a9f76e7', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=92874672324c0380', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=a53eedef818f3ca1', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=c13459f4f084e890', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=30694ca7a22bf540', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=3175a6097d785c81', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=49a9a96547df0067', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'mass_screen_clock', 'params': {'atr_n': 20, 'cond_feat': '', 'cond_hi': 1e+300, 'cond_lo': -1e+300, 'direction': -1, 'feat': '', 'gv': 1, 'hold': 2, 'hour': 21, 'leader': '', 'op': 'gt', 'stop_atr': 2.5, 'thr': 0.0, 'weekday': 0}, 'cell': 'GBPCAD.mass_screen_clock.p=f0b3e02916f98b97', 'sharpe': 0.1833}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=2d13954f8826c160', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9fa9e7c5c93564a0', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['ts_backfill', ['std', 'spread', 12], 3], 'hold_bars': 64, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=984ac056d8cf0309', 'sharpe': 0.1751}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9c4c89ddfecd2512', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=f6beabd0b6869252', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=812150eb7e693724', 'sharpe': 0.1746}]_session=asia_threshold=0.5_weights=[0.055669, 0.055669, 0.044519, 0.044322, 0.044322, 0.044322, 0.057431, 0.057431, 0.046513, 0.046513, 0.046513, 0.044322, 0.044322, 0.044322, 0.018304, 0.057431, 0.057431, 0.042427, 0.049406, 0.049406, 0.049406]": {
+      "group": "EURCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
+      "group": "NZDJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
+      "group": "AUDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPCAD.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=low_vol_symbol=NZDSGD": {
+      "group": "GBPCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "CADCHF.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPJPY": {
+      "group": "CADCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_oecd_cli_bci__cli_CHN:chg_z:lt:0_gap_atr=1.0_ttl_bars=64": {
+      "group": "AUDUSD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN": {
+      "group": "NZDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "audchf_formula_asia_p_8f8c306fa2da7fa6": {
+      "group": "AUDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF": {
+      "group": "AUDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
+     },
+     "GBPUSD.clock_transition.asia#label=broker_rollover_representation=event_stamp_hour=23": {
+      "group": "GBPUSD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "CADCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_session=asia_stamp_hour=0": {
+      "group": "CADCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64": {
+      "group": "GBPCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=asia_side=1_stamp_hour=1": {
+      "group": "AUDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "CADCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=high_vol_representation=macro": {
+      "group": "CADCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPCHF.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=month_end_session=asia_symbol=NZDSGD": {
+      "group": "GBPCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDCAD.overnight_gap_decay.asia#representation=price_only_session=overlap": {
+      "group": "AUDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCAD.overnight_gap_decay.asia#regime=low_vol_representation=macro": {
+      "group": "NZDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_session=london_am_side=-1_stamp_hour=23": {
+      "group": "GBPNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
+     },
+     "EURCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
+      "group": "EURCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "XAUUSD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1": {
+      "group": "XAUUSD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 0.5,
+      "freeze_factor": 1.0,
+      "tilt": 0.499997,
+      "tilt_clipped_raw": 0.5,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "XAUEUR.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_symbol=NZDSGD": {
+      "group": "XAUEUR.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "EURCHF.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=NZDSGD": {
+      "group": "EURCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "USDCAD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro": {
+      "group": "USDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
+     },
+     "NZDCHF.clock_transition.asia@M30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "USDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
+      "group": "USDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
+      "group": "NZDJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "EURGBP.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=month_end_symbol=NZDSGD": {
+      "group": "EURGBP.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=16": {
+      "group": "GBPCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "XAUUSD.exogenous_conditioner.asia#signal=bb_cover_source=evt_ust_buybacks_transform=level_z": {
+      "group": "XAUUSD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 0.5,
+      "freeze_factor": 1.0,
+      "tilt": 0.499997,
+      "tilt_clipped_raw": 0.5,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCHF.overnight_gap_decay.asia#conditioner=alt:fred_cb_relative_stance_eurusd:rel_resid_pct:gt:0.5_regime=low_vol_representation=macro": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
+     },
+     "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=1": {
+      "group": "GBPCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
+      "group": "CHFJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCHF.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=month_end_session=asia_symbol=NZDSGD": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPAUD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "GBPAUD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "EURCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16": {
+      "group": "EURCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "GBPNZD.triangle.asia@M30#conditioner=alt:cz_season_GBPNZD:season_pct:gt:0.5_leg_b_symbol=GBPUSD_leg_c_symbol=NZDUSD_representation=seasonality_session=ny_sign_b=1_sign_c=-1": {
+      "group": "GBPNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
+     },
+     "AUDJPY.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
+      "group": "AUDJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "AUDNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDNZD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1": {
+      "group": "AUDNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
      },
      "GBPCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23": {
       "group": "GBPCAD.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 0.099269,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "XAUUSD.asia": {
-      "group": "XAUUSD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 0.530537,
-      "freeze_factor": 1.0,
-      "tilt": 0.530537,
-      "tilt_clipped_raw": 0.530537,
-      "heat": 0.007638,
-      "held_out": false
-     },
-     "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-      "group": "EURCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 0.052132,
-      "held_out": false
-     },
-     "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'LTCUSD', 'BTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32": {
-      "group": "GBPCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-      "group": "EURCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
-      "group": "EURCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-      "group": "GBPCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-      "group": "AUDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
-      "group": "GBPCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-      "group": "CADJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
-      "group": "AUDCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-      "group": "GBPJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-      "group": "AUDJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-      "group": "EURGBP.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-      "group": "NZDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-      "group": "NZDJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-      "group": "CADCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-      "group": "EURCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "GBPCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_regime=month_end_session=asia_spike_pct=0.95": {
-      "group": "GBPCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-      "group": "NZDCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
-      "group": "AUDNZD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
-      "group": "EURCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
-      "group": "GBPCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
-      "group": "AUDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
-      "group": "NZDJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDCHF.jump.asia@M30#session=london_side_mode=revert": {
-      "group": "NZDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
-      "group": "GBPJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
-      "group": "GBPNZD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['min', 'vol', 8]_hold_bars=24_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0": {
-      "group": "GBPNZD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "USDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": {
-      "group": "USDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
-      "group": "CHFJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active": {
-      "group": "NZDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "CADCHF.relative_value.asia@M15#peer_symbol=AUDNZD_session=asia": {
-      "group": "CADCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-      "group": "AUDNZD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "CADCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
-      "group": "CADCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16": {
-      "group": "AUDCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1": {
-      "group": "NZDCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1": {
-      "group": "NZDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
-      "group": "AUDCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURCHF.cross_asset_residual.asia@M15#factor_symbols=['BTCUSD']_regime=high_vol_session=asia": {
-      "group": "EURCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0": {
-      "group": "USDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
-      "group": "AUDJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1": {
-      "group": "GBPCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1": {
-      "group": "GBPAUD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
-      "group": "CADJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURGBP.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
-      "group": "EURGBP.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "BTCUSD.monday_gap.asia#regime=low_vol_selector=asia": {
-      "group": "BTCUSD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high": {
-      "group": "XAUUSD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 0.530537,
-      "freeze_factor": 1.0,
-      "tilt": 0.530537,
-      "tilt_clipped_raw": 0.530537,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
-      "group": "GBPAUD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDCAD.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active": {
-      "group": "NZDCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "EURGBP.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm": {
-      "group": "EURGBP.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURCAD.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1_state_band=active": {
-      "group": "EURCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURUSD.overnight_gap_decay.asia@M15#atr_n=14_gap_atr=1.0_rr=1.5_stop_atr=1.8_ttl_bars=10": {
+     "EURUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_oecd_cli_bci__cli_AUS:chg_z:lt:0_selector=asia_session=asia": {
       "group": "EURUSD.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "CADCHF.monday_gap.asia#atr_n=20_min_gap_atr=0.2_mode=fade_rr=1.8_session=asia_ttl_bars=48": {
-      "group": "CADCHF.asia",
+     "AUDNZD.overnight_gap_decay.asia#regime=low_vol_session=asia": {
+      "group": "AUDNZD.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "EURCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=64": {
+     "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "CADJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "AUDNZD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK": {
+      "group": "AUDNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=1.0_thr=0.0_weekday=4": {
       "group": "EURCHF.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "CADCHF.joint_genome.asia@M30#atr_n=20_base_family=formula_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_state_band=active_stop_atr=2.0": {
-      "group": "CADCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active": {
-      "group": "GBPJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "audchf_overnight_gap_decay_asia_p_44136fa355b3678a": {
-      "group": "AUDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=128": {
-      "group": "AUDUSD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-      "group": "EURNZD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0": {
-      "group": "AUDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95": {
-      "group": "EURCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURCHF.mass_screen_cond.asia@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_1_gv=1_hold=2_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.53191_weekday=-1": {
-      "group": "EURCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-      "group": "EURAUD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK": {
-      "group": "AUDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "XAUUSD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": {
-      "group": "XAUUSD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 0.530537,
-      "freeze_factor": 1.0,
-      "tilt": 0.530537,
-      "tilt_clipped_raw": 0.530537,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK": {
-      "group": "NZDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1": {
-      "group": "AUDCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.0,
-      "freeze_factor": 1.0,
-      "tilt": 1.0,
-      "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
-      "held_out": true
-     },
-     "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0": {
+     "GBPNZD.cross_asset_residual.asia#beta_win=240_conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_regime=low_vol_side_mode=revert_ttl_bars=8": {
       "group": "GBPNZD.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "CADJPY.joint_genome.asia@M30#base_family=clock_transition_hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm": {
-      "group": "CADJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "XAUAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": {
-      "group": "XAUAUD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "AUDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF": {
-      "group": "AUDCAD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1": {
-      "group": "CADJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active": {
-      "group": "GBPCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0": {
-      "group": "GBPJPY.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=afternoon_stop_atr=2.5_thr=0.0_weekday=0": {
-      "group": "GBPCHF.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16": {
+     "XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_session=asia_spread_gate=False_trend_filter=none_ttl_bars=192_vol_filter=all_wait_bars=16": {
       "group": "XAUEUR.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_session=afternoon_ttl_bars=1": {
-      "group": "GBPCHF.asia",
+     "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1": {
+      "group": "GBPJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=london_am_stop_atr=2.5_thr=0.0_weekday=0": {
+      "group": "NZDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.000133,
+      "freeze_factor": 1.0,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
+      "held_out": false
+     },
+     "CADCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0": {
+      "group": "CADCHF.asia",
       "exchange_factor": 1.0,
       "capture_factor": 1.0,
       "freeze_factor": 1.0,
       "tilt": 1.0,
       "tilt_clipped_raw": 1.0,
-      "heat": 3.9e-05,
+      "heat": 1.6e-05,
       "held_out": true
      },
-     "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1": {
-      "group": "AUDNZD.asia",
+     "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1": {
+      "group": "GBPNZD.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "AUDCAD.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=False_expansion_mult=1.25_session=asia": {
-      "group": "AUDCAD.asia",
+     "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0": {
+      "group": "NZDJPY.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "AUDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1": {
-      "group": "AUDCAD.asia",
+     "XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_session=asia_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16": {
+      "group": "XAUEUR.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "AUDNZD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR": {
-      "group": "AUDNZD.asia",
+     "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1": {
+      "group": "GBPCAD.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.000133,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
+      "tilt": 1.000127,
+      "tilt_clipped_raw": 1.000133,
+      "heat": 1.6e-05,
       "held_out": false
      },
-     "EURAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1": {
-      "group": "EURAUD.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "EURCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_symbol=GBPNOK": {
+     "EURCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=high_vol_representation=macro": {
       "group": "EURCHF.asia",
       "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
+      "capture_factor": 1.0,
       "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
-     },
-     "XAGEUR.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": {
-      "group": "XAGEUR.asia",
-      "exchange_factor": 1.0,
-      "capture_factor": 1.111602,
-      "freeze_factor": 1.0,
-      "tilt": 1.111602,
-      "tilt_clipped_raw": 1.111602,
-      "heat": 3.9e-05,
-      "held_out": false
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 1.6e-05,
+      "held_out": true
      }
     },
     "freeze": false,
@@ -1380,17 +1190,17 @@
   },
   "PROMOTION_FREEZE": {
    "exists": true,
-   "bytes": 388,
-   "sha256": "cdc61fccb7a6382d57b70fcd653e0d8bd8d048b1bcb05d0938b5ca9e52180f6d",
-   "stamp": "2026-12-23T21:12:11+00:00",
+   "bytes": 404,
+   "sha256": "9aec335af9b6aad1c63185c18ef9eb0ae93931c4aaf714f9a4fc50a01acc6c8b",
+   "stamp": "2026-12-24T03:45:53+00:00",
    "head": {
     "verdict": "OK",
     "why": null,
-    "at": "2026-12-23T21:04:41.054927+00:00",
-    "judge": "reference_validator",
+    "at": "2026-12-24T03:40:03.540592+00:00",
+    "judge": "production:54b4362cb799cab7",
     "consumer": "research/promoter.py tier_s_block (libs/tiers/promotion_authority.py): a production-judged DROP withholds new live rows",
-    "immune_score": 0.9019047619047619,
-    "seal": "364b38d592df1e6e55e0c4ccfec5b4a4dbe2ccc033a62b914d090bf40446a7ca|reference_validator"
+    "immune_score": 0.9891050583657588,
+    "seal": "364b38d592df1e6e55e0c4ccfec5b4a4dbe2ccc033a62b914d090bf40446a7ca|production:54b4362cb799cab7"
    }
   },
   "RELEASE_STOP": {
@@ -1398,11 +1208,11 @@
   },
   "REPLICATION": {
    "exists": true,
-   "bytes": 49784,
-   "sha256": "96d679e2cf9f09c437455d50c1f2d184b5d6ad8c030a270e401660178df40a3e",
-   "stamp": "2026-12-23T23:29:30+00:00",
+   "bytes": 21256,
+   "sha256": "3a71637cb6ae4bc6d383977e2349a1439c45b15e8029144186601ea5c6756caa",
+   "stamp": "2026-12-24T05:24:17+00:00",
    "head": {
-    "at": "2026-12-23T23:29:30+00:00",
+    "at": "2026-12-24T05:24:17+00:00",
     "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
     "dry_run": false,
     "sharpe_metric_version": "daily-r-per-period-v2",
@@ -1410,14 +1220,14 @@
     "n": 16,
     "n_counts": 3,
     "n_verdicts": 16,
-    "n_quarantined": 8,
-    "n_unmeasured": 0,
+    "n_quarantined": 3,
+    "n_unmeasured": 12,
     "n_recorded": 1,
-    "n_cursor": 3,
+    "n_cursor": 1,
     "n_notes": 1,
     "n_independence": 3,
-    "seconds": 106.7,
-    "slowest_item_s": 37.66,
+    "seconds": 5.5,
+    "slowest_item_s": 0.77,
     "reserve_s": 600.0
    }
   }
