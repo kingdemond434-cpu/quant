@@ -1,9 +1,8 @@
 {
     "state_flow":  "FLOWING",
     "actions":  [
-                    "STALLED moat_silver: pid 25204 alive 70m, TREE CPU +0s in 40m -- killed; next trigger resumes",
                     "HELD MT5-Hourly: TASK_HOLD marker, left off",
-                    "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
+                    "FAILING MT5-MoatRecorder: last result 1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
                     "HELD MT5-QQuantGatesCertify: TASK_HOLD marker, left off",
                     "HELD MT5-ResearchSupervisor: TASK_HOLD marker, left off",
                     "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
@@ -19,70 +18,74 @@
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.7888":  {
-                                                  "cpu":  124.359375,
-                                                  "at":  "2026-12-24T08:36:06.5963993+01:00"
-                                              },
-                  "fail.MT5-UniversalGate":  {
-                                                 "cpu":  -1,
-                                                 "at":  "2026-12-24T08:36:06.5963993+01:00"
-                                             },
+                  "shadow_cycle.tree2.16488":  {
+                                                   "cpu":  119.671875,
+                                                   "at":  "2026-12-24T08:58:09.3115128+01:00"
+                                               },
+                  "universal_gate.tree2.15984":  {
+                                                     "cpu":  0.09375,
+                                                     "at":  "2026-12-24T08:58:09.3115128+01:00"
+                                                 },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-24T08:36:06.5963993+01:00"
+                                                "at":  "2026-12-24T08:58:09.3115128+01:00"
                                             },
-                  "fail.MT5-MoatSilver":  {
-                                              "cpu":  -1,
-                                              "at":  "2026-12-24T08:36:06.5963993+01:00"
-                                          }
+                  "external_gauntlet.tree2.18032":  {
+                                                        "cpu":  76.015625,
+                                                        "at":  "2026-12-24T08:58:09.3115128+01:00"
+                                                    },
+                  "moat_silver.tree2.6984":  {
+                                                 "cpu":  3.5625,
+                                                 "at":  "2026-12-24T08:58:09.3115128+01:00"
+                                             }
               },
     "alerts_line":  null,
-    "free_gb":  121.2,
+    "free_gb":  118.9,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  44760,
+                   "free_phys_mb":  35581,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
+                                          "pid":  20284,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  7610,
+                                          "rss_mb":  5905
+                                      },
+                                      {
                                           "pid":  22496,
                                           "name":  "judge_coverage.py",
-                                          "commit_mb":  5666,
-                                          "rss_mb":  5658
+                                          "commit_mb":  5735,
+                                          "rss_mb":  5670
                                       },
                                       {
                                           "pid":  23240,
                                           "name":  "data_axis_miner.py",
-                                          "commit_mb":  4863,
-                                          "rss_mb":  1771
+                                          "commit_mb":  5515,
+                                          "rss_mb":  2751
                                       },
                                       {
-                                          "pid":  20284,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  4607,
-                                          "rss_mb":  1544
-                                      },
-                                      {
-                                          "pid":  9808,
-                                          "name":  "layout_parity.py",
-                                          "commit_mb":  2810,
-                                          "rss_mb":  1145
+                                          "pid":  22196,
+                                          "name":  "gh_parts.py",
+                                          "commit_mb":  4688,
+                                          "rss_mb":  242
                                       },
                                       {
                                           "pid":  22992,
                                           "name":  "shadow_cycle.py",
-                                          "commit_mb":  2588,
-                                          "rss_mb":  1194
+                                          "commit_mb":  2775,
+                                          "rss_mb":  337
                                       },
                                       {
-                                          "pid":  19984,
-                                          "name":  "plandry2_short_check.py",
-                                          "commit_mb":  2433,
-                                          "rss_mb":  2332
+                                          "pid":  14328,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2709,
+                                          "rss_mb":  991
                                       }
                                   ],
-                   "free_commit_mb":  166725
+                   "free_commit_mb":  148633
                },
     "state_flow_watch":  "FLOWING",
-    "checked_at":  "2026-12-24T07:51:36.8459412Z"
+    "checked_at":  "2026-12-24T08:13:27.9136089Z"
 }
