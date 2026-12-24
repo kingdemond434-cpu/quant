@@ -6,67 +6,69 @@
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
                     "HELD MT5-QQuantGatesCertify: TASK_HOLD marker, left off",
                     "HELD MT5-ResearchSupervisor: TASK_HOLD marker, left off",
-                    "FEED LAG: 3 CLOCKED symbol(s) \u003e6h stale: AUDUSD,EURAUD,EURCAD",
-                    "FEED LAG fixer: re-selected 3 symbol(s) in MarketWatch"
+                    "STATE FLOW PAGED: BOX STATE METER SILENT (verdict changed; delivered 1 of  armed)",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.2h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: FLOWING -- origin carries box state 0.1h old",
+                    "FEED LAG: 10 CLOCKED symbol(s) \u003e6h stale: AUDUSD,EURAUD,EURCAD,EURGBP,GBPAUD,US2000,US30,US500,USDCHF,XPTUSD",
+                    "FEED LAG fixer: re-selected 10 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "shadow_cycle.tree2.6860":  {
+                                                  "cpu":  33.6875,
+                                                  "at":  "2026-12-24T11:01:06.5328935+01:00"
+                                              },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-24T10:30:51.3473323+01:00"
-                                            },
-                  "shadow_cycle.tree2.12964":  {
-                                                   "cpu":  154.828125,
-                                                   "at":  "2026-12-24T10:30:51.3473323+01:00"
-                                               }
+                                                "at":  "2026-12-24T11:01:06.5328935+01:00"
+                                            }
               },
     "alerts_line":  null,
-    "free_gb":  98.1,
+    "free_gb":  96.9,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  57705,
+                   "free_phys_mb":  56432,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  1524,
                                           "name":  "tier_s.py",
-                                          "commit_mb":  11073,
-                                          "rss_mb":  9897
+                                          "commit_mb":  4967,
+                                          "rss_mb":  3957
                                       },
                                       {
-                                          "pid":  17768,
-                                          "name":  "fast_admission.py",
-                                          "commit_mb":  3135,
-                                          "rss_mb":  2677
+                                          "pid":  22076,
+                                          "name":  "gh_parts.py",
+                                          "commit_mb":  4826,
+                                          "rss_mb":  4078
                                       },
                                       {
-                                          "pid":  17004,
+                                          "pid":  28280,
                                           "name":  "shadow_cycle.py",
-                                          "commit_mb":  2693,
-                                          "rss_mb":  1324
+                                          "commit_mb":  2350,
+                                          "rss_mb":  948
                                       },
                                       {
-                                          "pid":  3820,
+                                          "pid":  9300,
                                           "name":  "producer.py",
-                                          "commit_mb":  2063,
-                                          "rss_mb":  1979
+                                          "commit_mb":  2309,
+                                          "rss_mb":  2293
                                       },
                                       {
-                                          "pid":  2924,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  1719,
-                                          "rss_mb":  1600
+                                          "pid":  9252,
+                                          "name":  "candidate_queue.py",
+                                          "commit_mb":  2201,
+                                          "rss_mb":  447
                                       },
                                       {
                                           "pid":  9180,
                                           "name":  "allocator_evolution.py",
                                           "commit_mb":  1683,
-                                          "rss_mb":  244
+                                          "rss_mb":  232
                                       }
                                   ],
-                   "free_commit_mb":  199371
+                   "free_commit_mb":  205383
                },
-    "state_flow_watch":  "FLOWING",
-    "checked_at":  "2026-12-24T09:33:56.4958883Z"
+    "state_flow_watch":  "METER_SILENT",
+    "checked_at":  "2026-12-24T10:04:13.0962571Z"
 }
