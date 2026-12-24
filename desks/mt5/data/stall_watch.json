@@ -6,69 +6,77 @@
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
                     "HELD MT5-QQuantGatesCertify: TASK_HOLD marker, left off",
                     "HELD MT5-ResearchSupervisor: TASK_HOLD marker, left off",
-                    "STATE FLOW PAGED: BOX STATE METER SILENT (verdict changed; delivered 1 of  armed)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.2h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: FLOWING -- origin carries box state 0.1h old",
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "FEED LAG: 10 CLOCKED symbol(s) \u003e6h stale: AUDUSD,EURAUD,EURCAD,EURGBP,GBPAUD,US2000,US30,US500,USDCHF,XPTUSD",
                     "FEED LAG fixer: re-selected 10 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.6860":  {
-                                                  "cpu":  33.6875,
-                                                  "at":  "2026-12-24T11:01:06.5328935+01:00"
-                                              },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-24T11:01:06.5328935+01:00"
-                                            }
+                                                "at":  "2026-12-24T11:31:29.1880869+01:00"
+                                            },
+                  "shadow_cycle.tree2.12436":  {
+                                                   "cpu":  40.25,
+                                                   "at":  "2026-12-24T11:31:29.1880869+01:00"
+                                               }
               },
     "alerts_line":  null,
-    "free_gb":  96.9,
+    "free_gb":  97.3,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  56432,
+                   "free_phys_mb":  35953,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
+                                          "pid":  5056,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  7609,
+                                          "rss_mb":  11407
+                                      },
+                                      {
                                           "pid":  1524,
                                           "name":  "tier_s.py",
                                           "commit_mb":  4967,
-                                          "rss_mb":  3957
+                                          "rss_mb":  4456
                                       },
                                       {
-                                          "pid":  22076,
-                                          "name":  "gh_parts.py",
-                                          "commit_mb":  4826,
-                                          "rss_mb":  4078
+                                          "pid":  8588,
+                                          "name":  "mft_sizes.py",
+                                          "commit_mb":  4194,
+                                          "rss_mb":  3589
                                       },
                                       {
-                                          "pid":  28280,
-                                          "name":  "shadow_cycle.py",
-                                          "commit_mb":  2350,
-                                          "rss_mb":  948
+                                          "pid":  25296,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  3622,
+                                          "rss_mb":  2515
                                       },
                                       {
-                                          "pid":  9300,
-                                          "name":  "producer.py",
-                                          "commit_mb":  2309,
-                                          "rss_mb":  2293
+                                          "pid":  17040,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2812,
+                                          "rss_mb":  1353
                                       },
                                       {
-                                          "pid":  9252,
-                                          "name":  "candidate_queue.py",
-                                          "commit_mb":  2201,
-                                          "rss_mb":  447
-                                      },
-                                      {
-                                          "pid":  9180,
-                                          "name":  "allocator_evolution.py",
-                                          "commit_mb":  1683,
-                                          "rss_mb":  232
+                                          "pid":  4504,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2768,
+                                          "rss_mb":  1326
                                       }
                                   ],
-                   "free_commit_mb":  205383
+                   "free_commit_mb":  155638
                },
-    "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-24T10:04:13.0962571Z"
+    "state_flow_watch":  "FLOWING",
+    "checked_at":  "2026-12-24T10:41:33.6894566Z"
 }

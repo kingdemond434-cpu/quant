@@ -1,31 +1,31 @@
 {
- "pid": 25296,
- "create_time": 1798107991.082523,
+ "pid": 23712,
+ "create_time": 1798110760.736123,
  "status": "RUNNING",
- "started_utc": "2026-12-24T10:26:35+00:00",
- "beat_utc": "2026-12-24T10:50:42+00:00",
- "beats": 46,
+ "started_utc": "2026-12-24T11:12:47+00:00",
+ "beat_utc": "2026-12-24T11:25:02+00:00",
+ "beats": 23,
  "beat_every_s": 30.0,
  "phase": "merge_and_publish",
- "phase_started_utc": "2026-12-24T10:46:42+00:00",
- "phase_elapsed_s": 240.8,
+ "phase_started_utc": "2026-12-24T11:21:03+00:00",
+ "phase_elapsed_s": 239.5,
  "phases_done": {
-  "plan": 392.1,
-  "prewarm": 13.4,
-  "build_shards": 673.4,
-  "collect_and_cut": 15.3,
-  "rule_shards": 96.4
+  "plan": 215.7,
+  "prewarm": 2.5,
+  "build_shards": 179.4,
+  "collect_and_cut": 5.8,
+  "rule_shards": 80.8
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
-  "run_deadline_utc": "2026-12-25T04:26:35+00:00",
+  "run_deadline_utc": "2026-12-25T05:12:47+00:00",
   "phase_s": 64800.0,
-  "phase_deadline_utc": "2026-12-25T04:46:42+00:00",
+  "phase_deadline_utc": "2026-12-25T05:21:03+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
- "run_deadline_utc": "2026-12-25T04:26:35+00:00",
+ "run_deadline_utc": "2026-12-25T05:12:47+00:00",
  "slow": [],
  "shards": {
   "phase": "rule",
@@ -38,29 +38,29 @@
   "retrying": 0,
   "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-24T10:45:08+00:00",
+  "wave_started_utc": "2026-12-24T11:19:42+00:00",
   "admission": {
-   "floor": 8,
-   "widest": 9,
+   "floor": 1,
+   "widest": 10,
    "last": {
-    "running": 8,
-    "available_mb": 41301.9,
-    "wave_rss_mb": 5865.3,
-    "estimate_mb": 3888.2,
-    "estimate_basis": "historic_peak",
-    "room_mb": 12173.4,
+    "running": 9,
+    "available_mb": 28682.7,
+    "wave_rss_mb": 151.0,
+    "estimate_mb": 839.0,
+    "estimate_basis": "this_wave_peak_x_margin",
+    "room_mb": 20443.7,
     "reserve_mb": 9829.8,
     "admitted": true
    }
   }
  },
  "tree": {
-  "procs": 14,
-  "rss_mb": 15907.6,
-  "cpu_s": 1962.2
+  "procs": 4,
+  "rss_mb": 4954.8,
+  "cpu_s": 350.5
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-24T10:50:42+00:00",
+ "last_progress_utc": "2026-12-24T11:25:02+00:00",
  "idle_s": 0.0,
  "progress_gaps": 0
 }

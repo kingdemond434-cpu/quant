@@ -1,14 +1,8 @@
 {
- "at": "2026-12-24T10:31:49+00:00",
+ "at": "2026-12-24T11:16:06+00:00",
  "screened": 1500,
- "set_aside": 7,
+ "set_aside": 3,
  "rows": [
-  {
-   "sym": "EUSTX50",
-   "family": "drawdown_conditional",
-   "twin": "EUSTX50@M5.drawdown_conditional.p=8b9555cf20744e02",
-   "why": "exact cell identity: this IS EUSTX50@M5.drawdown_conditional.p=8b9555cf20744e02 (judged), already in the library. Re-testing it spends a trial on an answered qu"
-  },
   {
    "sym": "US500",
    "family": "dow_effect",
@@ -16,34 +10,16 @@
    "why": "exact cell identity: this IS US500@M5.dow_effect.p=b12e19045610153e (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
-   "sym": "XAUAUD",
-   "family": "monday_gap",
-   "twin": "XAUAUD@M5.monday_gap.p=87a4245e4c3b0116",
-   "why": "exact cell identity: this IS XAUAUD@M5.monday_gap.p=87a4245e4c3b0116 (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "XBRUSD",
-   "family": "carry",
-   "twin": "XBRUSD.carry.p=51ff9920f3946cb8",
-   "why": "exact cell identity: this IS XBRUSD.carry.p=51ff9920f3946cb8 (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "XBRUSD",
-   "family": "carry",
-   "twin": "XBRUSD.carry.p=8e9543425a970fa5",
-   "why": "exact cell identity: this IS XBRUSD.carry.p=8e9543425a970fa5 (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "XBRUSD",
-   "family": "carry",
-   "twin": "XBRUSD.carry.p=2081e37df7210fc8",
-   "why": "exact cell identity: this IS XBRUSD.carry.p=2081e37df7210fc8 (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
    "sym": "XBRUSD",
    "family": "carry",
    "twin": "XBRUSD.carry.p=44596a4f6f57d832",
    "why": "exact cell identity: this IS XBRUSD.carry.p=44596a4f6f57d832 (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "XAUAUD",
+   "family": "monday_gap",
+   "twin": "XAUAUD@M5.monday_gap.p=87a4245e4c3b0116",
+   "why": "exact cell identity: this IS XAUAUD@M5.monday_gap.p=87a4245e4c3b0116 (judged), already in the library. Re-testing it spends a trial on an answered question"
   }
  ],
  "rule": "REDUNDANT on every measurable economic dimension, twin named"
