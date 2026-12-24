@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-24T09:31:58+00:00",
+ "generated_utc": "2026-12-24T10:50:16+00:00",
  "idea_queue_row": 199,
  "report_only": true,
  "e8_risk_per_leg": 0.00745,
- "ftmo_risk_per_leg": 0.015145,
+ "ftmo_risk_per_leg": 0.013049,
  "rules": {
   "E8": {
    "daily": 0.025,
@@ -41,7 +41,7 @@
  "p17_row207_headline": {
   "day_r": 3.5,
   "e8_loss_frac_of_start": 0.02608,
-  "ftmo_loss_frac_of_start": 0.05301
+  "ftmo_loss_frac_of_start": 0.04567
  },
  "bootstrap": {
   "block_days": 5,
@@ -60,7 +60,7 @@
   "flag_p_fail": 0.005,
   "accounts": {
    "E8": {
-    "state_basis": "MEASURED E8_EXEC.json at=2026-12-24T09:25:03+00:00",
+    "state_basis": "MEASURED E8_EXEC.json at=2026-12-24T10:40:03+00:00",
     "risk_per_leg": 0.00745,
     "horizon_days": 30,
     "scenarios": {
@@ -102,36 +102,36 @@
     },
     "worst_slip_on_every_stop": {
      "today": {
-      "p_fail": 0.25375,
+      "p_fail": 0.25425,
       "added": 0.0,
       "above_flag": true,
       "already_breached": false,
       "risk_holding_todays_odds": 0.00745
      },
      "daily_cut_20pct": {
-      "p_fail": 0.82175,
+      "p_fail": 0.82225,
       "added": 0.568,
       "above_flag": true,
       "already_breached": false,
       "risk_holding_todays_odds": 0.00596
      },
      "max_cut_20pct": {
-      "p_fail": 0.36575,
+      "p_fail": 0.36625,
       "added": 0.112,
       "above_flag": true,
       "already_breached": false,
       "risk_holding_todays_odds": 0.00596
      },
      "both_cut_20pct": {
-      "p_fail": 0.82925,
+      "p_fail": 0.82975,
       "added": 0.5755,
       "above_flag": true,
       "already_breached": false,
       "risk_holding_todays_odds": 0.00596
      },
      "both_cut_40pct": {
-      "p_fail": 0.963,
-      "added": 0.70925,
+      "p_fail": 0.96425,
+      "added": 0.71,
       "above_flag": true,
       "already_breached": false,
       "risk_holding_todays_odds": 0.00447
@@ -139,81 +139,81 @@
     }
    },
    "FTMO": {
-    "state_basis": "MEASURED FTMO_ACCOUNT_STATE.json at=2026-12-24T09:30:31+00:00",
-    "risk_per_leg": 0.015145,
+    "state_basis": "MEASURED FTMO_ACCOUNT_STATE.json at=2026-12-24T10:45:31+00:00",
+    "risk_per_leg": 0.013049,
     "horizon_days": 30,
     "scenarios": {
      "today": {
-      "p_fail": 0.272,
+      "p_fail": 0.21075,
       "added": 0.0,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.01514
+      "risk_holding_todays_odds": 0.01305
      },
      "daily_cut_20pct": {
-      "p_fail": 0.272,
+      "p_fail": 0.21075,
       "added": 0.0,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.01514
+      "risk_holding_todays_odds": 0.01305
      },
      "max_cut_20pct": {
-      "p_fail": 0.439,
-      "added": 0.167,
+      "p_fail": 0.37,
+      "added": 0.15925,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.0106
+      "risk_holding_todays_odds": 0.00913
      },
      "both_cut_20pct": {
-      "p_fail": 0.439,
-      "added": 0.167,
+      "p_fail": 0.37,
+      "added": 0.15925,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.0106
+      "risk_holding_todays_odds": 0.00913
      },
      "both_cut_40pct": {
-      "p_fail": 0.64475,
-      "added": 0.37275,
+      "p_fail": 0.6075,
+      "added": 0.39675,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.00606
+      "risk_holding_todays_odds": 0.00522
      }
     },
     "worst_slip_on_every_stop": {
      "today": {
-      "p_fail": 0.894,
+      "p_fail": 0.87325,
       "added": 0.0,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.01514
+      "risk_holding_todays_odds": 0.01305
      },
      "daily_cut_20pct": {
-      "p_fail": 0.95075,
-      "added": 0.05675,
+      "p_fail": 0.882,
+      "added": 0.00875,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.01363
+      "risk_holding_todays_odds": 0.01174
      },
      "max_cut_20pct": {
-      "p_fail": 0.92675,
-      "added": 0.03275,
+      "p_fail": 0.9195,
+      "added": 0.04625,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.00909
+      "risk_holding_todays_odds": 0.00913
      },
      "both_cut_20pct": {
-      "p_fail": 0.959,
-      "added": 0.065,
+      "p_fail": 0.925,
+      "added": 0.05175,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.00909
+      "risk_holding_todays_odds": 0.00913
      },
      "both_cut_40pct": {
-      "p_fail": 0.98375,
-      "added": 0.08975,
+      "p_fail": 0.989,
+      "added": 0.11575,
       "above_flag": true,
       "already_breached": false,
-      "risk_holding_todays_odds": 0.00606
+      "risk_holding_todays_odds": 0.00522
      }
     }
    }
@@ -320,7 +320,7 @@
     },
     "p_both_given_e8": "UNMEASURED",
     "e8_daily_threshold_r": 3.356,
-    "ftmo_daily_threshold_r": 3.301
+    "ftmo_daily_threshold_r": 3.832
    },
    "same_day_daily_breach_lag0.1r": {
     "e8": {
@@ -346,26 +346,26 @@
     },
     "p_both_given_e8": "UNMEASURED",
     "e8_daily_threshold_r": 3.356,
-    "ftmo_daily_threshold_r": 3.301
+    "ftmo_daily_threshold_r": 3.832
    },
    "paths": {
     "21": {
      "p_e8_fail": 0.0005,
-     "p_ftmo_fail": 0.07825,
+     "p_ftmo_fail": 0.04775,
      "p_both_fail": 0.0005,
-     "p_either_fail": 0.07825,
+     "p_either_fail": 0.04775,
      "p_both_daily_same_day": 0.0,
-     "p_both_given_either": 0.006389776357827476,
+     "p_both_given_either": 0.010471204188481676,
      "paths": 4000,
      "horizon_days": 21
     },
     "30": {
      "p_e8_fail": 0.002,
-     "p_ftmo_fail": 0.12425,
+     "p_ftmo_fail": 0.08125,
      "p_both_fail": 0.002,
-     "p_either_fail": 0.12425,
+     "p_either_fail": 0.08125,
      "p_both_daily_same_day": 0.0,
-     "p_both_given_either": 0.01609657947686117,
+     "p_both_given_either": 0.024615384615384615,
      "paths": 4000,
      "horizon_days": 30
     }
@@ -469,7 +469,7 @@
     "0.1": 0.014
    },
    "check_ftmo_live_fraction": {
-    "ftmo_risk": 0.015145,
+    "ftmo_risk": 0.013049,
     "row": null,
     "within_target": "UNMEASURED"
    }
@@ -488,22 +488,22 @@
      "note": "observed"
     },
     "ftmo": {
-     "days": 2,
+     "days": 0,
      "of": 1869,
-     "p_per_day": 0.001070090957731407,
-     "p_per_day_upper95": null,
-     "note": "observed"
+     "p_per_day": null,
+     "p_per_day_upper95": 0.0016051364365971107,
+     "note": "0 observed: bound only"
     },
     "both": {
-     "days": 2,
+     "days": 0,
      "of": 1869,
-     "p_per_day": 0.001070090957731407,
-     "p_per_day_upper95": null,
-     "note": "observed"
+     "p_per_day": null,
+     "p_per_day_upper95": 0.0016051364365971107,
+     "note": "0 observed: bound only"
     },
-    "p_both_given_e8": 1.0,
+    "p_both_given_e8": 0.0,
     "e8_daily_threshold_r": 3.356,
-    "ftmo_daily_threshold_r": 3.301
+    "ftmo_daily_threshold_r": 3.832
    },
    "same_day_daily_breach_lag0.1r": {
     "e8": {
@@ -514,41 +514,41 @@
      "note": "observed"
     },
     "ftmo": {
-     "days": 6,
+     "days": 0,
      "of": 1869,
-     "p_per_day": 0.0032102728731942215,
-     "p_per_day_upper95": null,
-     "note": "observed"
+     "p_per_day": null,
+     "p_per_day_upper95": 0.0016051364365971107,
+     "note": "0 observed: bound only"
     },
     "both": {
-     "days": 2,
+     "days": 0,
      "of": 1869,
-     "p_per_day": 0.001070090957731407,
-     "p_per_day_upper95": null,
-     "note": "observed"
+     "p_per_day": null,
+     "p_per_day_upper95": 0.0016051364365971107,
+     "note": "0 observed: bound only"
     },
-    "p_both_given_e8": 1.0,
+    "p_both_given_e8": 0.0,
     "e8_daily_threshold_r": 3.356,
-    "ftmo_daily_threshold_r": 3.301
+    "ftmo_daily_threshold_r": 3.832
    },
    "paths": {
     "21": {
      "p_e8_fail": 0.30375,
-     "p_ftmo_fail": 0.70675,
-     "p_both_fail": 0.30225,
-     "p_either_fail": 0.70825,
-     "p_both_daily_same_day": 0.01325,
-     "p_both_given_either": 0.42675608895164135,
+     "p_ftmo_fail": 0.6425,
+     "p_both_fail": 0.298,
+     "p_either_fail": 0.64825,
+     "p_both_daily_same_day": 0.0,
+     "p_both_given_either": 0.45969919012726573,
      "paths": 4000,
      "horizon_days": 21
     },
     "30": {
      "p_e8_fail": 0.50275,
-     "p_ftmo_fail": 0.807,
-     "p_both_fail": 0.499,
-     "p_either_fail": 0.81075,
-     "p_both_daily_same_day": 0.0135,
-     "p_both_given_either": 0.6154794942954055,
+     "p_ftmo_fail": 0.7725,
+     "p_both_fail": 0.498,
+     "p_either_fail": 0.77725,
+     "p_both_daily_same_day": 0.0,
+     "p_both_given_either": 0.6407204889031843,
      "paths": 4000,
      "horizon_days": 30
     }
@@ -652,7 +652,7 @@
     "0.1": null
    },
    "check_ftmo_live_fraction": {
-    "ftmo_risk": 0.015145,
+    "ftmo_risk": 0.013049,
     "row": null,
     "within_target": "UNMEASURED"
    }
@@ -671,22 +671,22 @@
      "note": "observed"
     },
     "ftmo": {
-     "days": 179,
+     "days": 136,
      "of": 1869,
-     "p_per_day": 0.09577314071696094,
+     "p_per_day": 0.07276618512573568,
      "p_per_day_upper95": null,
      "note": "observed"
     },
     "both": {
-     "days": 169,
+     "days": 136,
      "of": 1869,
-     "p_per_day": 0.09042268592830391,
+     "p_per_day": 0.07276618512573568,
      "p_per_day_upper95": null,
      "note": "observed"
     },
-    "p_both_given_e8": 1.0,
+    "p_both_given_e8": 0.8047337278106509,
     "e8_daily_threshold_r": 3.356,
-    "ftmo_daily_threshold_r": 3.301
+    "ftmo_daily_threshold_r": 3.832
    },
    "same_day_daily_breach_lag0.1r": {
     "e8": {
@@ -697,41 +697,41 @@
      "note": "observed"
     },
     "ftmo": {
-     "days": 202,
+     "days": 145,
      "of": 1869,
-     "p_per_day": 0.10807918673087212,
+     "p_per_day": 0.07758159443552702,
      "p_per_day_upper95": null,
      "note": "observed"
     },
     "both": {
-     "days": 169,
+     "days": 145,
      "of": 1869,
-     "p_per_day": 0.09042268592830391,
+     "p_per_day": 0.07758159443552702,
      "p_per_day_upper95": null,
      "note": "observed"
     },
-    "p_both_given_e8": 1.0,
+    "p_both_given_e8": 0.8579881656804734,
     "e8_daily_threshold_r": 3.356,
-    "ftmo_daily_threshold_r": 3.301
+    "ftmo_daily_threshold_r": 3.832
    },
    "paths": {
     "21": {
      "p_e8_fail": 0.8575,
-     "p_ftmo_fail": 0.8795,
-     "p_both_fail": 0.82025,
-     "p_either_fail": 0.91675,
-     "p_both_daily_same_day": 0.67775,
-     "p_both_given_either": 0.8947368421052632,
+     "p_ftmo_fail": 0.8405,
+     "p_both_fail": 0.79825,
+     "p_either_fail": 0.89975,
+     "p_both_daily_same_day": 0.591,
+     "p_both_given_either": 0.8871908863573215,
      "paths": 4000,
      "horizon_days": 21
     },
     "30": {
      "p_e8_fail": 0.92925,
-     "p_ftmo_fail": 0.9175,
-     "p_both_fail": 0.88375,
-     "p_either_fail": 0.963,
-     "p_both_daily_same_day": 0.70275,
-     "p_both_given_either": 0.917705088265836,
+     "p_ftmo_fail": 0.908,
+     "p_both_fail": 0.882,
+     "p_either_fail": 0.95525,
+     "p_both_daily_same_day": 0.62425,
+     "p_both_given_either": 0.9233185030096833,
      "paths": 4000,
      "horizon_days": 30
     }
@@ -835,14 +835,14 @@
     "0.1": null
    },
    "check_ftmo_live_fraction": {
-    "ftmo_risk": 0.015145,
+    "ftmo_risk": 0.013049,
     "row": null,
     "within_target": "UNMEASURED"
    }
   }
  },
  "risk_basis": {
-  "E8": "MEASURED E8_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T09:29:34+00:00",
-  "FTMO": "MEASURED FTMO_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T09:30:08+00:00"
+  "E8": "MEASURED E8_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T10:45:21+00:00",
+  "FTMO": "MEASURED FTMO_ALLOCATOR.json executable.gold_asia generated_at=2026-12-24T10:48:31+00:00"
  }
 }

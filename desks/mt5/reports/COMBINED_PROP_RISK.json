@@ -2,14 +2,15 @@
  "artifact": "COMBINED_PROP_RISK",
  "schema_version": 1,
  "report_only": true,
- "generated_at": "2026-12-24T09:30:35.036304+00:00",
+ "generated_at": "2026-12-24T10:48:51.479271+00:00",
  "source": "desks/mt5/research/combined_prop_risk.py",
  "idea_queue_row": 207,
  "status": "PARTIAL",
  "gaps": [
   "E8 state UNMEASURED",
   "FTMO state UNMEASURED",
-  "FTMO reset clock UNMEASURED"
+  "FTMO reset clock UNMEASURED",
+  "FUSION state STALE"
  ],
  "assumptions": [
   "worst case headline = 2 legs x 1R + 1.5R gap (3.5R); 3R (each stop slips to 1.5R) and clean 2R are published beside it",
@@ -33,7 +34,7 @@
     "tz": "America/New_York",
     "local_hour": 17,
     "next_reset_utc": "2026-12-24T22:00:00+00:00",
-    "hours_to_reset": 12.49,
+    "hours_to_reset": 11.19,
     "source": "desks/mt5/prop/e8_guard.py SERVER_ANCHOR_TZ: midnight server time = 17:00 US Eastern, confirmed 2026-09-13 from E8's help centre",
     "note": "E8 server midnight (UTC+2 winter / UTC+3 summer) is 17:00 New York"
    },
@@ -184,15 +185,15 @@
     "tz": "UTC",
     "local_hour": 0,
     "next_reset_utc": "2026-12-25T00:00:00+00:00",
-    "hours_to_reset": 14.49,
+    "hours_to_reset": 13.19,
     "source": "desks/mt5/proposals/fusion_deadman.py: day_start = 00:00 UTC",
     "note": "the desk's own rail clock, not a broker rule"
    },
    "state": {
-    "status": "MEASURED",
+    "status": "STALE",
     "equity": "read",
     "state_at": "2026-12-24T03:45:02+00:00",
-    "state_age_h": 5.76,
+    "state_age_h": 7.06,
     "today_pnl": "read",
     "peak_equity": "read",
     "peak_equity_at": "2026-12-24T01:15:39+00:00"
