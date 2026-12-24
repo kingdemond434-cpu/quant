@@ -311142,7 +311142,7 @@
         "joined": "joined on 'audchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.52 at correlation +0.06 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T01:06:24+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -311161,8 +311161,8 @@
         "stamp_hour": 23
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.15 at correlation +0.68 to the held book",
-      "current_standby_reason_at": "2026-12-21T20:26:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.52 at correlation +0.06 to the held book",
+      "current_standby_reason_at": "2026-12-24T09:41:17+00:00",
       "cell_id": "AUDCHF.clock_transition.p=cc7629f4faa911ea",
       "cert_key": "external.AUDCHF.clock_transition.p=cc7629f4faa911ea",
       "cell_id_how": "forward clock key",
@@ -311182,9 +311182,7 @@
       "m20_probe_cap": 0.004576,
       "demoted_at": "2026-12-24T00:01:24+00:00",
       "demote_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.52 at correlation +0.06 to the held book",
-      "excluded_at": "2026-12-24T00:03:25+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to 'AUDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' (n=9, cum R -1.0868), which stands as this record's one probe candidate"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -726936,7 +726934,9 @@
       "current_standby_reason_at": "2026-12-24T09:36:19+00:00",
       "cell_id": "NAS100@M5.trend_break_sma.p=bebead4ef6de5b74",
       "cert_key": "external.NAS100@M5.trend_break_sma.p=bebead4ef6de5b74",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
     },
     {
       "name": "NAS100.trend_break_sma.asia@M5#exit=trail",
@@ -726973,7 +726973,9 @@
       "current_standby_reason_at": "2026-12-24T09:36:19+00:00",
       "cell_id": "NAS100@M5.trend_break_sma.p=9a374f869d456f34",
       "cert_key": "external.NAS100@M5.trend_break_sma.p=9a374f869d456f34",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
     },
     {
       "name": "NAS100.trend_break_sma.asia@M5#exit=close",
@@ -727010,7 +727012,9 @@
       "current_standby_reason_at": "2026-12-24T09:36:19+00:00",
       "cell_id": "NAS100@M5.trend_break_sma.p=6f6b51e1f9cb0398",
       "cert_key": "external.NAS100@M5.trend_break_sma.p=6f6b51e1f9cb0398",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
     },
     {
       "name": "NAS100.trend_break_sma.asia@M5#atr=wilder_exit=close",
@@ -727048,7 +727052,9 @@
       "current_standby_reason_at": "2026-12-24T09:36:19+00:00",
       "cell_id": "NAS100@M5.trend_break_sma.p=b4c94481643a0c97",
       "cert_key": "external.NAS100@M5.trend_break_sma.p=b4c94481643a0c97",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-23T23:43:31.709249+00:00"
     }
   ]
 }
