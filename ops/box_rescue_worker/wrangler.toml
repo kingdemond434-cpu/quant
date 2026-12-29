@@ -1,0 +1,31 @@
+# Off-box rescuer for the trading box (ops/box/box_recover.ps1 beats here every 5 minutes).
+# Deploy: Cloudflare dashboard -> Workers & Pages -> Create -> Import a repository, root directory
+# ops/box_rescue_worker. Secrets (Settings -> Variables and Secrets, type Secret, never in this
+# file -- the repository is public): CONTABO_CLIENT_ID, CONTABO_CLIENT_SECRET, CONTABO_API_USER,
+# CONTABO_API_PASSWORD. Nothing else is needed: the box's address is learned from its own beat.
+name = "quant-box-rescue"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[durable_objects.bindings]]
+name = "RESCUE"
+class_name = "Rescue"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Rescue"]
+
+[vars]
+# minutes without a beat before the box counts as silent
+SILENT_MIN = "30"
+# minutes to wait after a restart before another one (boot + task delay + first beat)
+GAP_MIN = "45"
+# at most this many restarts per rolling 24 h, and this many in a row with no beat in between
+MAX_PER_DAY = "3"
+MAX_IN_A_ROW = "3"
+# set to "1" in the dashboard to stop all restarts without redeploying
+PAUSED = "0"
