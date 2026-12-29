@@ -1,0 +1,27 @@
+{
+  "_doc": "Config for ops/box/box_recover.ps1 (task Quant-BoxRecover). Relative paths are under desk_root. kick = tasks run when the beat is stale; they already exist on the box.",
+  "desk_root": "C:\\opt\\quant",
+  "boot_grace_min": 45,
+  "kick_gap_min": 20,
+  "kicks_per_day": 6,
+  "commit_free_min_pct": 3.0,
+  "phys_free_min_mb": 1024,
+  "disk_free_min_gb": 5.0,
+  "mem_strikes": 3,
+  "desktop_strikes": 3,
+  "wedged_strikes": 6,
+  "min_reboot_gap_h": 6,
+  "max_reboots_7d": 3,
+  "terminals_min": 2,
+  "terminal_kick": ["MT5-TerminalBoot", "MT5-FTMO-TerminalBoot"],
+  "beats": [
+    {"name": "stall_watch", "path": "desks\\mt5\\data\\stall_watch.json", "max_age_min": 30, "critical": true, "market_only": false, "kick": ["MT5-StallWatch"]},
+    {"name": "gateway", "path": "desks\\mt5\\reports\\DESK_STALE.json", "max_age_min": 30, "critical": true, "market_only": true, "kick": ["MT5-GatewayResident"]},
+    {"name": "claude_bridge", "path": "C:\\ProgramData\\ClaudeBridge\\logs\\bridge_watchdog.json", "max_age_min": 15, "critical": false, "market_only": false, "kick": ["Claude-Bridge-Watchdog", "Claude-KeepAlive"]}
+  ],
+  "tasks": [
+    {"name": "QuantForge-DashPush", "max_since_run_min": 20},
+    {"name": "Claude-KeepAlive", "max_since_run_min": 30},
+    {"name": "MT5-BoxHeartbeat", "max_since_run_min": 30}
+  ]
+}
